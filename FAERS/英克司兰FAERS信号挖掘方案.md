@@ -136,3 +136,73 @@ ROR 95%CI = exp(ln(ROR) ± 1.96 × sqrt(1/A + 1/B + 1/C + 1/D))
 参考实现（本地审查副本）：
 - `C:\Users\yang\AppData\Local\Temp\opencode\faers_candidates\faers`（R 包；`R/meddra.R`、`R/athena.R`、`inst/script/example.R`）
 - `C:\Users\yang\AppData\Local\Temp\opencode\faers_candidates\faersdbstats`（SQL；`drug_mapping/`、`reference_and_mapping_data/`、`handle_duplicate_cases/`、`standardized_output/`）
+
+## 七、数据获取与词表准备（可执行）
+
+| 资源 | 获取方式 | 存放位置 |
+|---|---|---|
+| FAERS 季度 ASCII 包 | `https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip`（`download_select.py` 已实现按季度下载+7 表解压） | `FAERS-data-toolkit/FAERSdata/` |
+| MedDRA 26.1 英文版 | 需通过 MedDRA 官方授权渠道取得并解压；**不能用 Python 包代替** | 任意本地目录，传给 R 包 `meddra_path=` |
+| OHDSI OMOP vocabulary | https://athena.ohdsi.org/ 注册登录 → Vocabulary Download → 勾选 RxNorm / SNOMED / MedDRA → 下载 `CONCEPT.csv`、`CONCEPT_SYNONYM.csv`、`CONCEPT_ANCESTOR.csv` | `FAERS-data-toolkit/Norm/`（当前只有 `readme.txt`） |
+
+> 注意：OHDSI 的 MedDRA 子词表同样受 MedDRA 许可约束；正式发表前确认授权范围。
+
+## 八、PT→SOC 抽取片段与文件级实施清单（路线 B 落地）
+
+### 8.1 从 OHDSI vocabulary 抽 PT→SOC
+
+```sql
+-- 在 OMOP CDM v5 词表库上执行（faersdbstats 的 cdmv5 schema）
+SELECT pt.concept_id   AS pt_id,
+       pt.concept_name AS pt_name,
+       soc.concept_id  AS soc_code,
+       soc.concept_name AS soc_name
+FROM cdmv5.concept pt
+JOIN cdmv5.concept_ancestor ca ON ca.descendant_concept_id = pt.concept_id
+JOIN cdmv5.concept soc ON soc.concept_id = ca.ancestor_concept_id
+WHERE pt.vocabulary_id = 'MedDRA' AND pt.concept_class_id = 'PT'
+  AND soc.vocabulary_id = 'MedDRA' AND soc.concept_class_id = 'SOC'
+  AND pt.invalid_reason IS NULL AND soc.invalid_reason IS NULL;
+```
+
+替换现有 `faersReactionNormalize.py` 的 `pt_id` 映射后，把 `soc_code/soc_name` 合并回 DRUG–REAC 宽表；这样 `ror_inclisiran.py` 可直接按 `soc_name` 分组出四格表。
+
+**局限**：OHDSI 的 `CONCEPT` 不含 MedDRA 的 `primary_soc_fg`（主要 SOC 标记）。路线 B 下同一 PT 可能落入多个 SOC，需：① 默认列出全部归属并注明多重计数；② 若需主要 SOC，仍须从 MedDRA 官方层级文件补 `pt_soc_code + primary_soc_fg`。
+
+### 8.2 文件级改造清单
+
+| 文件 | 改造内容 |
+|---|---|
+| `FAERS-data-toolkit/Norm/` | 放入三张 OHDSI 词表 CSV |
+| `FAERS-data-toolkit/faersDrugNormalize.py` | `error_bad_lines=False` → `on_bad_lines='skip'`；输出 `drug_id` |
+| `FAERS-data-toolkit/faersReactionNormalize.py` | 同上；输出 `pt_id` |
+| 新增 `FAERS/soc_mapping.py` | 抽 PT→SOC，输出 `soc_mapping.csv`，并报告未匹配 PT |
+| `FAERS/ror_inclisiran.py` | 增加 `--by soc`，复用现有四格表与 ROR/PRR/χ² 函数 |
+| `FAERS/case_context.py` | 严重结局/报告人/适应症按 SOC 再汇总一层 |
+| `FAERS/tto_analysis.py` | 可选：按 SOC 汇总 TTO（样本量小的 SOC 只报 n 不报中位数） |
+
+## 九、QC、信号判据与进度估计
+
+### 9.1 质控检查（每步都要留痕）
+
+1. **映射覆盖率**：标准化前后唯一 PT 数、成功映射数、未匹配数及原因；不能静默丢弃未匹配记录（现有 Normalize 脚本会直接删除未匹配行，必须先改成保留并标记）。
+2. **SOC 归属**：每个 PT 至少 1 个 SOC；若取主要 SOC，检查 `primary_soc_fg='Y'` 是否唯一；输出多重归属清单。
+3. **去重影响**：报告 `caseid` 去重 vs 复合键去重前后的报告数、a/b/c/d 差异，作为敏感性分析。
+4. **跨路线一致性**：同一季度分别用 R 包路线和 Python 路线跑，对比 Top PT / SOC 的 ROR 与排序，差异大时回溯映射与去重规则。
+5. **版本记录**：MedDRA 26.1、OHDSI vocabulary 版本与下载日期、FAERS 季度、去重规则，写入报告头部。
+
+### 9.2 SOC 级信号判据
+
+沿用 PT 级口径：`a≥3` 且 ROR 95%CI 下限 > 1 判 ROR 信号；`a≥3`、`PRR≥2`、`χ²(Yates)≥4` 判 PRR 信号。SOC 数量约 27 个，属多重比较，报告时补 **FDR (Benjamini–Hochberg) 校正后的 q 值**（或注明用了 Bonferroni），并明确信号为报告比例失衡、非发生率或因果。
+
+### 9.3 进度估计
+
+| 步骤 | 时间 |
+|---|---|
+| 词表获取与放置（MedDRA 授权 / OHDSI 注册下载） | 0.5 天（不含审批等待） |
+| 路线 A（R 包标准化 + SOC 信号） | 1–2 天 |
+| 路线 B（Python 映射 + SOC 信号） | 2–3 天 |
+| QC 与跨路线核对 | 0.5–1 天 |
+| 报告撰写 | 0.5 天 |
+
+> 当前状态：方案文档已成稿；**SOC 映射尚未实际执行**——等词表到位后按第八节清单实施，产出第九节 QC 报告才算闭环。
