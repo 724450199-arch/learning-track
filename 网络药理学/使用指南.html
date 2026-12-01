@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>tcm-network-pharmacology · 详细使用指南</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1f2328; --muted:#57606a; --line:#e1e4e8;
+    --accent:#1a7f5a; --accent-bg:#e8f5ef; --warn:#b35900; --warn-bg:#fff4e6;
+    --code-bg:#f6f8fa; --code-fg:#cf222e;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei",Segoe UI,Roboto,sans-serif;
+    line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:820px;margin:0 auto;padding:28px 20px 64px;}
+  h1{font-size:25px;margin:0 0 6px;}
+  .sub{color:var(--muted);font-size:14px;margin:0 0 26px;
+    border-bottom:1px solid var(--line);padding-bottom:16px;}
+  h2{font-size:20px;margin:34px 0 12px;padding-left:10px;
+    border-left:4px solid var(--accent);}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--accent);}
+  p{margin:10px 0;}
+  ul,ol{padding-left:22px;margin:10px 0;}
+  li{margin:6px 0;}
+  code{background:var(--code-bg);color:var(--code-fg);padding:2px 6px;
+    border-radius:5px;font-size:13.5px;font-family:"SFMono-Regular",Consolas,Menlo,monospace;}
+  pre{background:var(--code-bg);border:1px solid var(--line);border-radius:8px;
+    padding:14px 16px;overflow-x:auto;font-size:13px;line-height:1.6;}
+  pre code{background:none;color:var(--fg);padding:0;}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14px;}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;}
+  th{background:var(--accent-bg);color:var(--accent);font-weight:600;}
+  .note{background:var(--warn-bg);border-left:4px solid var(--warn);
+    padding:12px 16px;border-radius:6px;margin:16px 0;font-size:14.5px;}
+  .ok{background:var(--accent-bg);border-left:4px solid var(--accent);
+    padding:12px 16px;border-radius:6px;margin:16px 0;font-size:14.5px;}
+  .tag{display:inline-block;background:var(--accent-bg);color:var(--accent);
+    font-size:12px;padding:2px 8px;border-radius:20px;margin-right:6px;}
+  .sec-num{color:var(--muted);font-size:13px;}
+  hr{border:none;border-top:1px solid var(--line);margin:30px 0;}
+  .foot{color:var(--muted);font-size:13px;margin-top:40px;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>tcm-network-pharmacology · 详细使用指南</h1>
+<p class="sub">原"药小希"专家的能力沉淀 ｜ 能做什么 / 怎么用 ｜ 配套速查见 README.md，方法论见 SKILL.md</p>
+
+<h2><span class="sec-num">一、</span>这个 Skill 具体能做什么</h2>
+<p>它不是"自动跑完所有分析"的黑盒，而是一个<b>方法论 + 方案生成器</b>：你给问题，它给可落地的路线、参数、工具选择和数据衔接方式。按真实任务拆成 8 类能力：</p>
+
+<h3>1. 从零规划完整分析流程</h3>
+<p>给「药名 + 疾病」，输出<b>分阶段路线图表格</b>，每阶段带：推荐工具/数据库、关键参数、预期产出、预期图表。</p>
+<ul>
+  <li><code>--depth standard</code>：阶段 1–7（成分筛选→靶点预测→疾病靶点→交集→PPI→富集→分子对接）</li>
+  <li><code>--depth advanced</code>（默认）：阶段 1–10，额外含<b>分子动力学模拟、多组学整合、实验验证指导</b></li>
+</ul>
+
+<h3>2. 给你"该用哪个工具、参数怎么设"</h3>
+<p>内置 <code>references/tools-reference.md</code>（30+ 数据库/软件速查表）：TCMSP/BATMAN-TCM/SwissADME 的筛选阈值、SwissTargetPrediction/PharmMapper/STITCH、GeneCards/OMIM/DisGeNET/TTD、STRING/Cytoscape、AutoDock Vina/GROMACS、DAVID/Metascape 等。</p>
+
+<h3>3. 帮你"读懂"分析结果</h3>
+<ul>
+  <li><b>PPI 拓扑</b>：Degree / Betweenness / Closeness 中心性怎么看核心靶点</li>
+  <li><b>富集结果</b>：GO 三大类（BP/CC/MF）+ KEGG 通路怎么挑有意义条目</li>
+  <li><b>分子对接</b>：结合能 &lt; -5 kcal/mol（较好）/ &lt; -7（优秀）的判读</li>
+</ul>
+
+<h3>4. 规划多组学整合路线</h3>
+<p>给"网络药理学 × 组学"的联合策略（阶段 9）：转录组、蛋白质组、代谢组、共表达（WGCNA）、核心基因筛选（LASSO/SVM-RFE/RF）、免疫浸润（CIBERSORT），以及与网药结果<b>交叉验证</b>的切入点。</p>
+
+<h3>5. 图表规范查表</h3>
+<p><code>references/figure-standards.md</code> 列出 11 种常用图的<b>软件、配色、学术规范</b>：韦恩图、PPI 网络图、气泡图、火山图、热图、RMSD 曲线、免疫浸润堆叠图等——写结果部分前可对照查。</p>
+
+<h3>6. 一键生成可落地的方案文档</h3>
+<p><code>scripts/plan_generator.py</code> 把方法论渲染成 Markdown 表格，可直接当：课题立项方案草稿、论文<b>方法部分（Methods）</b>骨架、组会汇报路线图。</p>
+
+<h3>7. 衔接你手上已有的真实数据 <span class="tag">最实用</span></h3>
+<p>若已跑完部分步骤，把结果反填进去，脚本会：自动标注<b>哪些阶段可跳过</b>（1/2/3）；在同时提供「药物靶点 + 疾病靶点」时，<b>自动算交集靶点</b>并标出「执行起点：阶段 5」——直接从 PPI 干起。</p>
+
+<h3>8. 借鉴真实文献案例</h3>
+<p><code>references/case-studies.md</code> 收录 <b>6 篇 2026 年</b>中药网络药理学论文的真实流程（地黄-麻黄→HFpEF、补阳还五汤→缺血性脑卒中、石菖蒲-远志→卒中后抑郁、鳖甲煎丸→肝癌、六味药食同源→结直肠癌、参芪刺五→急性高山病）。加 <code>--match-case</code> 即按关键词自动推荐最相似一篇。</p>
+
+<div class="note"><b>边界（避免误用）：</b>不联网抓取数据库、不做湿实验、不跑 MD/组学计算、不保证靶点/成分绝对正确。结论<b>必须实验验证</b>——单靠计算预测不足以发表。</div>
+
+<h2><span class="sec-num">二、</span>怎么用（两种入口）</h2>
+
+<h3>入口 A：对话里直接说（自动触发）</h3>
+<p>检测到以下信号会自动加载本 Skill：</p>
+<ul>
+  <li>句式："为 <b>XX 复方/药对</b> 治疗 <b>XX 疾病</b> 设计一套网络药理学分析流程"</li>
+  <li>关键词：网络药理学、药小希、成分筛选、靶点预测、PPI、富集分析、分子对接、分子动力学、多组学整合、D-C-T-D 网络</li>
+  <li>明确给「药名 + 疾病」并要方案时，自动调用 <code>plan_generator.py</code></li>
+</ul>
+<p><b>对话示例：</b><code>"用网络药理学 skill 给补阳还五汤设计一个治疗缺血性脑卒中的分析流程，要完整版，并推荐相似文献案例。"</code></p>
+
+<h3>入口 B：命令行直跑脚本</h3>
+<pre><code>python scripts/plan_generator.py [参数]</code></pre>
+<p>可用 Python：本机 <code>C:\ProgramData\WorkBuddy\users\d303965\.workbuddy\binaries\python\envs\default\Scripts\python.exe</code>，或任意 PATH 中的 <code>python3</code>。脚本<b>只用标准库，无需 pip install</b>。</p>
+
+<h2><span class="sec-num">三、</span>命令行参数详解</h2>
+<table>
+  <tr><th>参数</th><th>必填</th><th>说明</th></tr>
+  <tr><td><code>--drug</code></td><td>✅</td><td>中药/药对/复方名，如 <code>"补阳还五汤"</code></td></tr>
+  <tr><td><code>--disease</code></td><td>✅</td><td>目标疾病，如 <code>"缺血性脑卒中"</code></td></tr>
+  <tr><td><code>--depth</code></td><td>否</td><td><code>standard</code>=阶段1–7；<code>advanced</code>=阶段1–10（默认）</td></tr>
+  <tr><td><code>--out</code></td><td>否</td><td>输出 Markdown 路径；不填则打印到终端</td></tr>
+  <tr><td><code>--match-case</code></td><td>否</td><td>从案例库推荐最相似的已有研究</td></tr>
+  <tr><td><code>--compounds</code></td><td>否</td><td>已有药物成分：文件路径(每行一个) 或 逗号分隔</td></tr>
+  <tr><td><code>--drug-targets</code></td><td>否</td><td>已有药物靶点：文件路径(每行一个,可带评分) 或 逗号分隔</td></tr>
+  <tr><td><code>--disease-targets</code></td><td>否</td><td>已有疾病靶点：文件路径(每行一个,可带评分) 或 逗号分隔</td></tr>
+</table>
+<p><b>列表格式（文件 或 逗号字符串均可）：</b>文件每行一个，<code>#</code> 开头为注释，支持带评分 <code>AKT1\t0.98</code> 或 <code>AKT1,0.95</code>（只取第一列）；字符串逗号分隔如 <code>"AKT1,TLR4,IL6"</code>。</p>
+
+<h2><span class="sec-num">四、</span>6 个真实使用场景</h2>
+
+<h3>场景 1：从零设计完整方案 + 案例推荐</h3>
+<pre><code>python scripts/plan_generator.py --drug "补阳还五汤" --disease "缺血性脑卒中" \
+  --depth advanced --match-case --out plan.md</code></pre>
+<p>预期：10 阶段路线图 + 「推荐参考案例：Case 4 补阳还五汤→缺血性脑卒中」及代表流程。</p>
+
+<h3>场景 2：只要标准流程</h3>
+<pre><code>python scripts/plan_generator.py --drug "地黄-麻黄药对" --disease "HFpEF" \
+  --depth standard --out plan_std.md</code></pre>
+<p>预期：阶段 1–7 表格，不含 MD 模拟与多组学整合。</p>
+
+<h3>场景 3：手上有真实靶点 → 反填 + 算交集 <span class="tag">最常用</span></h3>
+<pre><code>python scripts/plan_generator.py --drug "XX复方" --disease "神经炎症" \
+  --depth advanced \
+  --drug-targets drug_targets.txt \
+  --disease-targets disease_targets.txt \
+  --out plan.md</code></pre>
+<p><code>drug_targets.txt</code> 示例：</p>
+<pre><code># SwissTargetPrediction 结果
+AKT1	0.98
+PI3K	0.91
+TLR4	0.87
+TNF	0.80
+IL6	0.76</code></pre>
+<p>预期：标注阶段 2/3 跳过；<b>自动算交集靶点</b>（如 AKT1/TLR4/IL6）；标题标「执行起点：阶段 5」。</p>
+
+<h3>场景 4：成分也已知 → 跳过阶段 1/2/3</h3>
+<pre><code>python scripts/plan_generator.py --drug "XX方" --disease "YY病" \
+  --compounds "化合物A,化合物B,化合物C" \
+  --drug-targets targets.txt --disease-targets disease.txt --out plan.md</code></pre>
+<p>预期：阶段 1/2/3 全跳过，执行起点推到阶段 5。</p>
+
+<h3>场景 5：规划多组学整合（只出策略）</h3>
+<pre><code>python scripts/plan_generator.py --drug "开郁降浊方" --disease "糖脂代谢紊乱" \
+  --depth advanced --match-case --out multiomics_plan.md</code></pre>
+<p>预期：阶段 9 给出整合路线的具体软件与衔接点。</p>
+
+<h3>场景 6：起草论文方法部分 / 组会汇报</h3>
+<pre><code>python scripts/plan_generator.py --drug "石菖蒲-远志药对" --disease "卒中后抑郁" --depth standard</code></pre>
+<p>不传 <code>--out</code> 直接打印，复制即可进论文 Methods 或作幻灯片骨架。</p>
+
+<h2><span class="sec-num">五、</span>输出节选</h2>
+<pre><code># 网络药理学分析方案：XX复方 治疗 神经炎症
+
+> **执行起点：阶段5**（已反填 0 成分 / 5 药物靶点 / 5 疾病靶点）
+
+## 阶段路线图
+| 阶段 | 分析步骤 | 推荐工具/数据库 | 关键参数 | 预期产出 | 预期图表 |
+| 5 | PPI 网络构建 | STRING + Cytoscape | confidence>0.4 | 核心靶点列表 | PPI 网络图 |
+...
+
+## 已有数据反填
+- 药物靶点：5 个 → 阶段2 可跳过
+- 疾病靶点：5 个 → 阶段3 可跳过
+- 交集靶点（药物∩疾病）：3 个 → AKT1 / TLR4 / IL6
+→ 阶段2–4 已完成，建议从阶段5（PPI 网络构建）直接开始。</code></pre>
+
+<h2><span class="sec-num">六、</span>三个 references 文件怎么查</h2>
+<table>
+  <tr><th>文件</th><th>什么时候查</th><th>怎么用</th></tr>
+  <tr><td><code>tools-reference.md</code></td><td>不确定某工具怎么用、参数设多少</td><td>按工具名速查 URL/用途/参数/使用频率</td></tr>
+  <tr><td><code>case-studies.md</code></td><td>想照已发表论文配流程</td><td>按疾病/药物定位 Case，复制 Phase 配置</td></tr>
+  <tr><td><code>figure-standards.md</code></td><td>写结果部分前确认图表规范</td><td>按图类型查软件+配色+学术注意点</td></tr>
+</table>
+
+<h2><span class="sec-num">七、</span>注意事项与坑</h2>
+<ul>
+  <li><b>TCMSP 需旧版 URL</b>：<code>https://old.tcmspe.com/tcmsp.php</code></li>
+  <li><b>SwissTargetPrediction 必须 SMILES 输入</b>，不能用化合物名称</li>
+  <li><b>GeneCards 结果多</b>：取 relevance score > 中位数或 Top 10%</li>
+  <li><b>公共数据库更新不统一</b>：建议注明查询日期</li>
+  <li><b>DAVID 版本会变</b>：比较实验需记录版本号</li>
+  <li><b>结论必须实验验证</b>：单靠计算预测不足以发表</li>
+  <li>本 Skill <b>完全自包含</b>，不依赖任何本地路径，可随意拷贝/分享</li>
+</ul>
+
+<div class="ok">一句话总结：给你"药名+疾病"或"已有数据"，它吐出能直接用的分析方案、参数与图表规划——把方法论变成可执行的草稿。</div>
+
+<p class="foot">tcm-network-pharmacology · 由"药小希"专家方法论沉淀而来</p>
+
+</div>
+</body>
+</html>
