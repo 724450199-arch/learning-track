@@ -1,0 +1,9 @@
+# Raw FAERS data and derived merges are large; regenerate with download_select.py
+FAERS-data-toolkit/FAERSsrc/
+FAERS-data-toolkit/FAERSdata/
+FAERS-data-toolkit/FAERSdataMerge/
+faers-toolkit/*.sqlite
+faers-toolkit/output/
+__pycache__/
+*.pyc
+*.pyo

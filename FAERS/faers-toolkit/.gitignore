@@ -1,0 +1,6 @@
+*.zip
+*.sqlite
+*.sqlite-journal
+*.journal
+.vscode/
+data-1/
