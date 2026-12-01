@@ -18,7 +18,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 URL_FILE = os.path.join(BASE_DIR, "FaersFilesWebUrls.txt")
 SRC_DIR = os.path.join(BASE_DIR, "FAERSsrc")
 DATA_DIR = os.path.join(BASE_DIR, "FAERSdata")
-KEEP_PREFIXES = ("DEMO", "DRUG", "REAC")  # files consumed by faersPreprocess.py
+KEEP_PREFIXES = ("DEMO", "DRUG", "REAC", "OUTC", "THER", "RPSR", "INDI")  # all 7 FAERS ASCII tables
 
 
 def load_urls(path):
@@ -80,7 +80,7 @@ def extract(zip_path, data_dir, clean):
             extracted.append((base, os.path.getsize(target)))
 
     if not extracted:
-        raise RuntimeError("No DEMO/DRUG/REAC txt files found in zip")
+        raise RuntimeError("No FAERS ASCII txt files found in zip")
     for name, size in extracted:
         print("Extracted %-24s %.1f MB" % (name, size / 1024 / 1024), flush=True)
     return extracted

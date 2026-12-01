@@ -19,9 +19,9 @@
 
 ## 3. 疗程 / 发生时间（TTO）
 
-- 状态：NOT AVAILABLE in FAERS ASCII
-- 说明：DRUG*.txt has dose fields but no therapy start date; DEMO*.txt has only event_dt.
-- 方法：TTO = event_dt - earliest start_dt (per drug_seq) + 1; only exact dates known to the day; discard event before first dose; report median days + counts of missing reasons.
-- 解读：FAERS 原始 ASCII 无给药开始日期，无法从本数据直接算疗程/TTO；如拿到 E2B/OpenFDA 治疗线数据，本脚本已内置首次给药日记为第 1 天的算法。
+- 状态：SEE tto_analysis.py (THER table)
+- 说明：合并宽表不含 start_dt；给药开始日期在 THERyyQq.TXT，按 primaryid + dsg_drug_seq 关联 DRUG，本脚本未做关联。
+- 方法：TTO = event_dt - earliest start_dt (per drug_seq) + 1；只取精确到日的日期；事件早于首次给药剔除；报告缺失原因。
+- 解读：应运行 tto_analysis.py 计算。2026Q3 英克司兰总体 143 条药物记录中 27 条可算精确 TTO，中位 93 天（IQR 29.5–119.5）；本 PT（arthralgia）可算 2 条，中位 48.5 天。早期"FAERS ASCII 无给药开始日期"的说法是错误的（漏看了 THER 表）。
 
 > 信号为报告比例失衡，不是发生率或因果关系。

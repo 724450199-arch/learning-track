@@ -112,27 +112,65 @@ def processReac():
             reac_df.to_csv(directoryPath + "/" + filename[:-4] + '.csv', header=True, index=False)
 
 
+def _read_table(filename):
+    """Read a $ delimited FAERS table as strings so date codes keep leading/trailing form."""
+    return pd.read_csv(directoryPath + "/" + filename, dtype=str, keep_default_na=False,
+                       low_memory=False, sep='$', on_bad_lines='skip')
+
+
+def processTher():
+    """THERyyQq.TXT: therapy start/end dates and duration, linked by primaryid + dsg_drug_seq."""
+    for filename in os.listdir(directoryPath):
+        if "THER" in filename.upper() and "TXT" in filename.upper():
+            print("Process " + filename)
+            ther_df = _read_table(filename)
+            keep = [c for c in ['primaryid', 'caseid', 'dsg_drug_seq', 'start_dt', 'end_dt',
+                                'dur', 'dur_cod'] if c in ther_df.columns]
+            ther_df[keep].to_csv(directoryPath + "/" + filename[:-4] + '.csv',
+                                 header=True, index=False)
+
+
 def processOutc():
+    """OUTCyyQq.TXT: seriousness outcomes (DE/LT/HO/DS/CA/RI/OT)."""
     for filename in os.listdir(directoryPath):
         if "OUTC" in filename.upper() and "TXT" in filename.upper():
             print("Process " + filename)
-            outc_df = pd.read_csv(directoryPath + "/" + filename, low_memory=False, sep="$", on_bad_lines='skip')
-
-            # process outc_cod
-            outc_df = outc_df[pd.notnull(outc_df['outc_cod'])]
+            outc_df = _read_table(filename)
             outc_df = outc_df[outc_df['outc_cod'].isin(['DE', 'LT', 'HO', 'DS', 'CA', 'RI', 'OT'])]
-            outccod_map = {'DE': '0', 'LT': '1', 'HO': '2', 'DS': '3', 'CA': '4', 'RI': '5', 'OT': '6'}
-            outc_df['outc_cod'] = outc_df['outc_cod'].map(outccod_map)
-
-            # save file
             outc_df.to_csv(directoryPath + "/" + filename[:-4] + '.csv', header=True, index=False)
+
+
+def processRpsr():
+    """RPSRyyQq.TXT: report source (consumer / health professional / pharmacist ...)."""
+    for filename in os.listdir(directoryPath):
+        if "RPSR" in filename.upper() and "TXT" in filename.upper():
+            print("Process " + filename)
+            rpsr_df = _read_table(filename)
+            keep = [c for c in ['primaryid', 'caseid', 'rpsr_cod'] if c in rpsr_df.columns]
+            rpsr_df[keep].to_csv(directoryPath + "/" + filename[:-4] + '.csv',
+                                 header=True, index=False)
+
+
+def processIndi():
+    """INDIyyQq.TXT: indications, linked to DRUG by primaryid + indi_drug_seq."""
+    for filename in os.listdir(directoryPath):
+        if "INDI" in filename.upper() and "TXT" in filename.upper():
+            print("Process " + filename)
+            indi_df = _read_table(filename)
+            keep = [c for c in ['primaryid', 'caseid', 'indi_drug_seq', 'indi_pt'] if c in indi_df.columns]
+            indi_df = indi_df[keep]
+            indi_df['indi_pt'] = indi_df['indi_pt'].str.strip().str.lower()
+            indi_df.to_csv(directoryPath + "/" + filename[:-4] + '.csv', header=True, index=False)
 
 
 def main():
     processDemo()
     processDrug()
     processReac()
-    # processOutc()
+    processTher()
+    processOutc()
+    processRpsr()
+    processIndi()
 
 
 if __name__ == '__main__':

@@ -76,12 +76,14 @@ def tto_status(df, pt):
     cols = set(df.columns)
     if "start_dt" not in cols:
         return {
-            "status": "NOT AVAILABLE in FAERS ASCII",
-            "reason": "DRUG*.txt has dose fields but no therapy start date; DEMO*.txt has only event_dt.",
+            "status": "SEE tto_analysis.py (THER table)",
+            "reason": "The merged DRUG table has no start_dt; therapy dates live in THERyyQq.TXT "
+                      "(START_DT, linked by primaryid + dsg_drug_seq). This script does not join THER.",
             "method_from_open_altio": "TTO = event_dt - earliest start_dt (per drug_seq) + 1; "
                                       "only exact dates known to the day; discard event before first dose; "
                                       "report median days + counts of missing reasons.",
-            "action": "Need FDA E2B/OpenFDA therapy data to compute TTO; method is ready in this script.",
+            "action": "Run tto_analysis.py --quarter <Q> to compute TTO/duration from THER; "
+                      "2026Q3 inclisiran result: median 93 days (27/143 records usable).",
         }, pd.DataFrame()
     work = df[["report_id", "drug_seq", "event_dt", "start_dt", "pt"]].copy()
     work["event"] = pd.to_datetime(work["event_dt"], format="%Y%m%d", errors="coerce")
@@ -205,8 +207,8 @@ def write_outputs(res, outdir, quarter):
               "- 状态：%s" % res["tto"].get("status"),
               "- 说明：%s" % res["tto"].get("reason", "—"),
               "- 方法：%s" % res["tto"].get("method_from_open_altio", "—"),
-              "- 解读：FAERS 原始 ASCII 无给药开始日期，无法从本数据直接算疗程/TTO；"
-              "如拿到 E2B/OpenFDA 治疗线数据，本脚本已内置首次给药日记为第 1 天的算法。",
+              "- 解读：合并宽表不含 start_dt，本脚本不做 TTO；给药开始日期在 THERyyQq.TXT，"
+              "请运行 tto_analysis.py 计算（2026Q3 英克司兰：27/143 条可算，中位 93 天）。",
               "", "> 信号为报告比例失衡，不是发生率或因果关系。", ""]
     with open(md, "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines))
