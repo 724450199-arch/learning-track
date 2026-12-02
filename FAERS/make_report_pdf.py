@@ -134,6 +134,20 @@ def forest_svg(items, title, xmin=0.2, xmax=25.0, label_w=250, plot_w=360,
     return "".join(parts)
 
 
+def nice_ticks(vmax, target=5):
+    """0..vmax using a 1-2-5 step, so the axis has ~target ticks."""
+    vmax = max(1.0, float(vmax))
+    raw = vmax / max(1, target)
+    exp = math.floor(math.log10(raw))
+    f = raw / (10 ** exp)
+    step = next(m for m in (1, 2, 5, 10) if f <= m) * (10 ** exp)
+    ticks, v = [], 0.0
+    while v <= vmax + 1e-9:
+        ticks.append(v)
+        v += step
+    return ticks
+
+
 def hist_svg(values, title, bin_width=30, width=640, height=240):
     vmax = max(values) if values else 0
     nbins = int(math.ceil(vmax / bin_width)) if vmax else 1
@@ -152,12 +166,12 @@ def hist_svg(values, title, bin_width=30, width=640, height=240):
              'viewBox="0 0 %d %d" font-family="Microsoft YaHei, Arial, sans-serif">'
              % (width, height, width, height)]
     parts.append('<text x="0" y="16" font-size="10.5" fill="#444">%s</text>' % esc(title))
-    for i in range(ymax + 1):
-        y = top + plot_h - i / scale * plot_h
+    for v in nice_ticks(ymax):
+        y = top + plot_h - v / scale * plot_h
         parts.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="#eee"/>'
                      % (left, y, width - right, y))
         parts.append('<text x="%d" y="%.1f" font-size="7.6" text-anchor="end" fill="#777">%d</text>'
-                     % (left - 6, y + 2.6, i))
+                     % (left - 6, y + 2.6, round(v)))
     for i, c in enumerate(counts):
         x = left + i * bw + 2
         h = c / scale * plot_h
@@ -184,9 +198,8 @@ def bar_svg(labels, values, title, width=640, height=220):
              'viewBox="0 0 %d %d" font-family="Microsoft YaHei, Arial, sans-serif">'
              % (width, height, width, height)]
     parts.append('<text x="0" y="16" font-size="10.5" fill="#444">%s</text>' % esc(title))
-    for i in range(5):
-        v = ymax * i / 4
-        y = top + plot_h - plot_h * i / 4
+    for v in nice_ticks(ymax):
+        y = top + plot_h - v / ymax * plot_h
         parts.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="#eee"/>'
                      % (left, y, width - right, y))
         parts.append('<text x="%d" y="%.1f" font-size="7.4" text-anchor="end" fill="#777">%d</text>'
