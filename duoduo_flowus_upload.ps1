@@ -14,6 +14,7 @@
 .PARAMETER Mastery        未掌握/需巩固/已掌握
 .PARAMETER Cause          粗心/概念不清/审题不清/计算失误/方法不会（做对了留空）
 .PARAMETER Subject        语文/数学/英语/其他，默认数学
+.PARAMETER Grade          年级，默认一年级（仅重点难点库使用）
 .EXAMPLE
   .\duoduo_flowus_upload.ps1 -ImagePath "E:\临时文件\多多错题\数独类.png" -Title "3x3填数..." -Attr "..." -Note "..." -Mastery 已掌握
 #>
@@ -28,6 +29,7 @@ param(
   [string]$Mastery = "需巩固",
   [string]$Cause = "",
   [string]$Subject = "数学",
+  [string]$Grade = "一年级",
   [string]$OutFile = "C:\Users\yang\AppData\Local\Temp\opencode\duoduo_upload_result.txt"
 )
 
@@ -105,6 +107,7 @@ if (-not $skipCreate) {
     "掌握情况" = @{ type="select"; select=@{ name=$Mastery } }
     "学科" = @{ type="select"; select=@{ name=$Subject } }
   }
+  if ($TargetDb -ne "ao" -and $Grade) { $props["年级"] = @{ type="select"; select=@{ name=$Grade } } }
   if ($Cause) { $props["错因分析"] = @{ type="select"; select=@{ name=$Cause } } }
   $c = Req "POST" "/pages" (Json @{ parent=@{database_id=$dbId}; properties=$props }) "application/json; charset=utf-8" $null
   if (-not $c.ok) { throw "创建条目失败: $($c.text)" }
