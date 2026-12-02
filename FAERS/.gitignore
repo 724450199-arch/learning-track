@@ -7,3 +7,11 @@ faers-toolkit/output/
 __pycache__/
 *.pyc
 *.pyo
+
+# multi-quarter pipeline artefacts (regenerate with download_multi.py + build_db.py)
+raw/
+FAERSsrc/
+duckdb_tmp/
+*.duckdb
+*.duckdb.wal
+output/test/
