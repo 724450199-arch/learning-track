@@ -18,7 +18,7 @@
   .\duoduo_flowus_upload.ps1 -ImagePath "E:\临时文件\多多错题\数独类.png" -Title "3x3填数..." -Attr "..." -Note "..." -Mastery 已掌握
 #>
 param(
-  [Parameter(Mandatory=$true)][string]$ImagePath,
+  [string]$ImagePath = "",
   [string]$TargetDb = "mistake",
   [Parameter(Mandatory=$true)][string]$Title,
   [string]$Attr = "",
@@ -67,11 +67,15 @@ function Req($method, $path, $bodyBytes, $ctype, $hdrs) {
 function Json($o) { [Text.Encoding]::UTF8.GetBytes(($o | ConvertTo-Json -Compress -Depth 30)) }
 function RichArr($t) { if ([string]::IsNullOrEmpty($t)) { return @() } else { return ,@(@{ type="text"; text=@{ content=$t } }) } }
 
-if (-not (Test-Path -LiteralPath $ImagePath)) { throw "图片不存在: $ImagePath" }
-$fileBytes = [IO.File]::ReadAllBytes($ImagePath)
-$fileName = [IO.Path]::GetFileName($ImagePath)
-$contentType = switch ([IO.Path]::GetExtension($fileName).ToLower()) { ".jpg" { "image/jpeg" } ".jpeg" { "image/jpeg" } ".gif" { "image/gif" } default { "image/png" } }
-$out += "题目图片: $fileName ($($fileBytes.Length) bytes) contentType=$contentType"
+$hasImage = (-not [string]::IsNullOrWhiteSpace($ImagePath)) -and (Test-Path -LiteralPath $ImagePath)
+if ($hasImage) {
+  $fileBytes = [IO.File]::ReadAllBytes($ImagePath)
+  $fileName = [IO.Path]::GetFileName($ImagePath)
+  $contentType = switch ([IO.Path]::GetExtension($fileName).ToLower()) { ".jpg" { "image/jpeg" } ".jpeg" { "image/jpeg" } ".gif" { "image/gif" } default { "image/png" } }
+  $out += "题目图片: $fileName ($($fileBytes.Length) bytes) contentType=$contentType"
+} else {
+  $out += "未提供题目图片，按纯文字记录"
+}
 
 # --- 0) 防重复：查库中是否有相同标题的活跃条目 ---
 $q = Req "POST" "/databases/$dbId/query" (Json @{page_size=100}) "application/json; charset=utf-8" $null
@@ -111,18 +115,22 @@ if (-not $skipCreate) {
 }
 
 # --- 2) 上传题目图片（图片块，不是文件卡片）---
-$u = Req "POST" "/files/upload-url" (Json @{ filename=$fileName; content_type=$contentType; content_length=$fileBytes.Length; parent=@{page_id=$pageId} }) "application/json; charset=utf-8" $null
-if (-not $u.ok) { throw "获取上传地址失败: $($u.text)" }
-$ju = $u.text | ConvertFrom-Json
-$hdrs = @{}
-if ($ju.headers) { foreach ($hp in $ju.headers.PSObject.Properties) { $hdrs[$hp.Name] = $hp.Value } }
-$up = Req $ju.method $ju.upload_url $fileBytes $contentType $hdrs
-if (-not ($up.ok -or ($up.status -ge 200 -and $up.status -lt 300))) { throw "图片字节上传失败: $($up.text)" }
-$out += "图片字节已上传 (oss_name=$($ju.oss_name))"
+if ($hasImage) {
+  $u = Req "POST" "/files/upload-url" (Json @{ filename=$fileName; content_type=$contentType; content_length=$fileBytes.Length; parent=@{page_id=$pageId} }) "application/json; charset=utf-8" $null
+  if (-not $u.ok) { throw "获取上传地址失败: $($u.text)" }
+  $ju = $u.text | ConvertFrom-Json
+  $hdrs = @{}
+  if ($ju.headers) { foreach ($hp in $ju.headers.PSObject.Properties) { $hdrs[$hp.Name] = $hp.Value } }
+  $up = Req $ju.method $ju.upload_url $fileBytes $contentType $hdrs
+  if (-not ($up.ok -or ($up.status -ge 200 -and $up.status -lt 300))) { throw "图片字节上传失败: $($up.text)" }
+  $out += "图片字节已上传 (oss_name=$($ju.oss_name))"
 
-$blk = Req "PATCH" "/blocks/$pageId/children" (Json @{ children=@(@{ object="block"; type="image"; image=@{ type="file"; file=@{ oss_name=$ju.oss_name; size=[int]$ju.size } } }) }) "application/json; charset=utf-8" $null
-if (-not $blk.ok) { throw "添加图片块失败: $($blk.text)" }
-$out += "已添加图片块到页面"
+  $blk = Req "PATCH" "/blocks/$pageId/children" (Json @{ children=@(@{ object="block"; type="image"; image=@{ type="file"; file=@{ oss_name=$ju.oss_name; size=[int]$ju.size } } }) }) "application/json; charset=utf-8" $null
+  if (-not $blk.ok) { throw "添加图片块失败: $($blk.text)" }
+  $out += "已添加图片块到页面"
+} else {
+  $out += "跳过图片上传（无图片）"
+}
 
 # --- 3) 验证 ---
 $v = Req "GET" "/blocks/$pageId/children?page_size=100" $null $null $null
