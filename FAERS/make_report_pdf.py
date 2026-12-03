@@ -91,7 +91,7 @@ def load_chinese_maps():
 def forest_svg(items, title, xmin=0.2, xmax=25.0, label_w=250, plot_w=360,
                row_h=22, font=8.6):
     n = len(items)
-    top, bottom = 30, 36
+    top, bottom = (30 if title else 12), 36
     width = label_w + plot_w + 105
     height = top + bottom + n * row_h
     x0, x1 = label_w, label_w + plot_w
@@ -104,7 +104,8 @@ def forest_svg(items, title, xmin=0.2, xmax=25.0, label_w=250, plot_w=360,
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
              'viewBox="0 0 %d %d" font-family="Microsoft YaHei, Arial, sans-serif">'
              % (width, height, width, height)]
-    parts.append('<text x="0" y="15" font-size="10.5" fill="#444">%s</text>' % esc(title))
+    if title:
+        parts.append('<text x="0" y="15" font-size="10.5" fill="#444">%s</text>' % esc(title))
     for t in [0.25, 0.5, 1, 2, 5, 10, 20]:
         if not (xmin <= t <= xmax):
             continue
@@ -118,8 +119,8 @@ def forest_svg(items, title, xmin=0.2, xmax=25.0, label_w=250, plot_w=360,
     for i, it in enumerate(items):
         y = top + i * row_h + row_h / 2
         label = it["label"]
-        if len(label) > 30:
-            label = label[:29] + "…"
+        if len(label) > 42:
+            label = label[:41] + "…"
         parts.append('<text x="0" y="%.1f" font-size="%.1f" fill="#333">%s</text>'
                      % (y + 2.8, font, esc(label)))
         lo, hi, est = float(it["lo"]), float(it["hi"]), float(it["est"])
@@ -156,7 +157,7 @@ def hist_svg(values, title, bin_width=30, width=640, height=240):
     for v in values:
         i = min(nbins - 1, int(v // bin_width))
         counts[i] += 1
-    left, right, top, bottom = 46, 16, 34, 46
+    left, right, top, bottom = 46, 16, (34 if title else 14), 46
     plot_w = width - left - right
     plot_h = height - top - bottom
     bw = plot_w / nbins
@@ -165,7 +166,8 @@ def hist_svg(values, title, bin_width=30, width=640, height=240):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
              'viewBox="0 0 %d %d" font-family="Microsoft YaHei, Arial, sans-serif">'
              % (width, height, width, height)]
-    parts.append('<text x="0" y="16" font-size="10.5" fill="#444">%s</text>' % esc(title))
+    if title:
+        parts.append('<text x="0" y="16" font-size="10.5" fill="#444">%s</text>' % esc(title))
     for v in nice_ticks(ymax):
         y = top + plot_h - v / scale * plot_h
         parts.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="#eee"/>'
@@ -190,14 +192,15 @@ def hist_svg(values, title, bin_width=30, width=640, height=240):
 
 
 def bar_svg(labels, values, title, width=640, height=220):
-    left, right, top, bottom = 44, 14, 34, 42
+    left, right, top, bottom = 44, 14, (34 if title else 14), 42
     plot_w, plot_h = width - left - right, height - top - bottom
     ymax = max(values) or 1
     bw = plot_w / max(1, len(values))
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
              'viewBox="0 0 %d %d" font-family="Microsoft YaHei, Arial, sans-serif">'
              % (width, height, width, height)]
-    parts.append('<text x="0" y="16" font-size="10.5" fill="#444">%s</text>' % esc(title))
+    if title:
+        parts.append('<text x="0" y="16" font-size="10.5" fill="#444">%s</text>' % esc(title))
     for v in nice_ticks(ymax):
         y = top + plot_h - v / ymax * plot_h
         parts.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="#eee"/>'

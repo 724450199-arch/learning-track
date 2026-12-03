@@ -47,6 +47,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--tag", default="2021Q1_2026Q3")
     ap.add_argument("--scale", type=int, default=2)
+    ap.add_argument("--no-title", action="store_true", help="omit the in-figure title (for Word captions)")
     args = ap.parse_args()
     tag = args.tag
     figdir = os.path.join(OUT, "figures")
@@ -66,28 +67,32 @@ def main():
     tto_median = float(tto_overall["median_days"])
 
     figures = {}
+    t1 = "" if args.no_title else "Figure 1  Top 15 PT by report count: ROR and 95% CI (red = ROR signal)"
     figures["fig1_PT_ROR"] = forest_svg(
         [{"label": r["PT"], "est": r["ROR"], "lo": r["ROR_CI_low"],
           "hi": r["ROR_CI_high"], "signal": bool(r["signal_ROR"])}
          for _, r in ror.sort_values("a", ascending=False).head(15).iterrows()],
-        "Figure 1  Top 15 PT by report count: ROR and 95% CI (red = ROR signal)")
+        t1)
+    t2 = "" if args.no_title else "Figure 2  Top 15 SOC by report count: ROR and 95% CI (red = ROR signal)"
     figures["fig2_SOC_ROR"] = forest_svg(
         [{"label": soc_cn.get(str(r["SOC_name"]).strip().lower(), r["SOC_name"]),
           "est": r["ROR"], "lo": r["ROR_CI_low"], "hi": r["ROR_CI_high"],
           "signal": bool(r["signal_ROR"])}
          for _, r in soc.sort_values("a", ascending=False).head(15).iterrows()],
-        "Figure 2  Top 15 SOC by report count: ROR and 95% CI (red = ROR signal)")
+        t2)
+    t3 = "" if args.no_title else ("Figure 3  Time-to-onset distribution (n=%d, median %.1f days)" % (len(tto_vals), tto_median))
     figures["fig3_TTO_distribution"] = hist_svg(
-        tto_vals, "Figure 3  Time-to-onset distribution (n=%d, median %.1f days)"
-        % (len(tto_vals), tto_median))
+        tto_vals, t3)
+    t4 = "" if args.no_title else "Figure 4  Inclisiran reports by year"
     figures["fig4_reports_by_year"] = bar_svg(
         [str(int(float(y))) for y in year_df["year"].tolist()],
         [int(v) for v in year_df["reports"].tolist()],
-        "Figure 4  Inclisiran reports by year")
+        t4)
 
+    suffix = "_docx" if args.no_title else ""
     for name, svg in figures.items():
-        svg_path = os.path.join(figdir, "%s.svg" % name)
-        png_path = os.path.join(figdir, "%s@%dx.png" % (name, args.scale))
+        svg_path = os.path.join(figdir, "%s%s.svg" % (name, suffix))
+        png_path = os.path.join(figdir, "%s%s@%dx.png" % (name, suffix, args.scale))
         with open(svg_path, "w", encoding="utf-8") as f:
             f.write(svg)
         render_png(svg_path, png_path, args.scale)
