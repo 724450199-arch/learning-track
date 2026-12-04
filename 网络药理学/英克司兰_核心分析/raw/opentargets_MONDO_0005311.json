@@ -1,0 +1,1413 @@
+{
+  "data": {
+    "disease": {
+      "id": "MONDO_0005311",
+      "name": "atherosclerosis",
+      "associatedTargets": {
+        "count": 6166,
+        "rows": [
+          {
+            "score": 0.6880955257085029,
+            "target": {
+              "approvedSymbol": "LDLR",
+              "approvedName": "low density lipoprotein receptor"
+            }
+          },
+          {
+            "score": 0.6858606980839185,
+            "target": {
+              "approvedSymbol": "PCSK9",
+              "approvedName": "proprotein convertase subtilisin/kexin type 9"
+            }
+          },
+          {
+            "score": 0.6101571006806096,
+            "target": {
+              "approvedSymbol": "ABCG8",
+              "approvedName": "ATP binding cassette subfamily G member 8"
+            }
+          },
+          {
+            "score": 0.5998752231799331,
+            "target": {
+              "approvedSymbol": "APOE",
+              "approvedName": "apolipoprotein E"
+            }
+          },
+          {
+            "score": 0.5944102826005748,
+            "target": {
+              "approvedSymbol": "HMGCR",
+              "approvedName": "3-hydroxy-3-methylglutaryl-CoA reductase"
+            }
+          },
+          {
+            "score": 0.5812190649344839,
+            "target": {
+              "approvedSymbol": "SORT1",
+              "approvedName": "sortilin 1"
+            }
+          },
+          {
+            "score": 0.5770395749511328,
+            "target": {
+              "approvedSymbol": "CETP",
+              "approvedName": "cholesteryl ester transfer protein"
+            }
+          },
+          {
+            "score": 0.5761559679392138,
+            "target": {
+              "approvedSymbol": "LPA",
+              "approvedName": "lipoprotein(a)"
+            }
+          },
+          {
+            "score": 0.5755486599870845,
+            "target": {
+              "approvedSymbol": "SH2B3",
+              "approvedName": "SH2B adaptor protein 3"
+            }
+          },
+          {
+            "score": 0.5727166204073895,
+            "target": {
+              "approvedSymbol": "EDNRA",
+              "approvedName": "endothelin receptor type A"
+            }
+          },
+          {
+            "score": 0.5707575451583055,
+            "target": {
+              "approvedSymbol": "LPL",
+              "approvedName": "lipoprotein lipase"
+            }
+          },
+          {
+            "score": 0.5600693852084764,
+            "target": {
+              "approvedSymbol": "ABCG5",
+              "approvedName": "ATP binding cassette subfamily G member 5"
+            }
+          },
+          {
+            "score": 0.5600232643393044,
+            "target": {
+              "approvedSymbol": "GRIN1",
+              "approvedName": "glutamate ionotropic receptor NMDA type subunit 1"
+            }
+          },
+          {
+            "score": 0.5596161719558425,
+            "target": {
+              "approvedSymbol": "CELSR2",
+              "approvedName": "cadherin EGF LAG seven-pass G-type receptor 2"
+            }
+          },
+          {
+            "score": 0.5594226970754417,
+            "target": {
+              "approvedSymbol": "GRIN2D",
+              "approvedName": "glutamate ionotropic receptor NMDA type subunit 2D"
+            }
+          },
+          {
+            "score": 0.5590993147025926,
+            "target": {
+              "approvedSymbol": "GRIN2A",
+              "approvedName": "glutamate ionotropic receptor NMDA type subunit 2A"
+            }
+          },
+          {
+            "score": 0.5587297348479079,
+            "target": {
+              "approvedSymbol": "GRIN2B",
+              "approvedName": "glutamate ionotropic receptor NMDA type subunit 2B"
+            }
+          },
+          {
+            "score": 0.5587297348479079,
+            "target": {
+              "approvedSymbol": "GRIN3A",
+              "approvedName": "glutamate ionotropic receptor NMDA type subunit 3A"
+            }
+          },
+          {
+            "score": 0.5587297348479079,
+            "target": {
+              "approvedSymbol": "GRIN2C",
+              "approvedName": "glutamate ionotropic receptor NMDA type subunit 2C"
+            }
+          },
+          {
+            "score": 0.5587297348479079,
+            "target": {
+              "approvedSymbol": "GRIN3B",
+              "approvedName": "glutamate ionotropic receptor NMDA type subunit 3B"
+            }
+          },
+          {
+            "score": 0.5582309250692451,
+            "target": {
+              "approvedSymbol": "ANGPTL4",
+              "approvedName": "angiopoietin like 4"
+            }
+          },
+          {
+            "score": 0.5572843414929438,
+            "target": {
+              "approvedSymbol": "FES",
+              "approvedName": "FES proto-oncogene, tyrosine kinase"
+            }
+          },
+          {
+            "score": 0.5519055128929806,
+            "target": {
+              "approvedSymbol": "HNF1A",
+              "approvedName": "HNF1 homeobox A"
+            }
+          },
+          {
+            "score": 0.5500507835290849,
+            "target": {
+              "approvedSymbol": "JCAD",
+              "approvedName": "junctional cadherin 5 associated"
+            }
+          },
+          {
+            "score": 0.5393735971640673,
+            "target": {
+              "approvedSymbol": "ADAMTS7",
+              "approvedName": "ADAM metallopeptidase with thrombospondin type 1 motif 7"
+            }
+          },
+          {
+            "score": 0.5344583100988118,
+            "target": {
+              "approvedSymbol": "HHIPL1",
+              "approvedName": "HHIP like 1"
+            }
+          },
+          {
+            "score": 0.530203209336155,
+            "target": {
+              "approvedSymbol": "ZC3HC1",
+              "approvedName": "zinc finger C3HC-type containing 1"
+            }
+          },
+          {
+            "score": 0.5299507355994434,
+            "target": {
+              "approvedSymbol": "PHACTR1",
+              "approvedName": "phosphatase and actin regulator 1"
+            }
+          },
+          {
+            "score": 0.5279097127072897,
+            "target": {
+              "approvedSymbol": "CDKN2A",
+              "approvedName": "cyclin dependent kinase inhibitor 2A"
+            }
+          },
+          {
+            "score": 0.5270814150060668,
+            "target": {
+              "approvedSymbol": "COL4A1",
+              "approvedName": "collagen type IV alpha 1 chain"
+            }
+          },
+          {
+            "score": 0.5228982560011026,
+            "target": {
+              "approvedSymbol": "CDH13",
+              "approvedName": "cadherin 13"
+            }
+          },
+          {
+            "score": 0.5184121774338182,
+            "target": {
+              "approvedSymbol": "TGFB1",
+              "approvedName": "transforming growth factor beta 1"
+            }
+          },
+          {
+            "score": 0.5149753613609,
+            "target": {
+              "approvedSymbol": "COL4A2",
+              "approvedName": "collagen type IV alpha 2 chain"
+            }
+          },
+          {
+            "score": 0.5139375134581468,
+            "target": {
+              "approvedSymbol": "FN1",
+              "approvedName": "fibronectin 1"
+            }
+          },
+          {
+            "score": 0.5138308757499,
+            "target": {
+              "approvedSymbol": "ADRB1",
+              "approvedName": "adrenoceptor beta 1"
+            }
+          },
+          {
+            "score": 0.5123481090859655,
+            "target": {
+              "approvedSymbol": "SMOC1",
+              "approvedName": "SPARC related modular calcium binding 1"
+            }
+          },
+          {
+            "score": 0.508693093636407,
+            "target": {
+              "approvedSymbol": "TCF7L2",
+              "approvedName": "transcription factor 7 like 2"
+            }
+          },
+          {
+            "score": 0.5085058440653505,
+            "target": {
+              "approvedSymbol": "IL6",
+              "approvedName": "interleukin 6"
+            }
+          },
+          {
+            "score": 0.5067377956215137,
+            "target": {
+              "approvedSymbol": "IL6R",
+              "approvedName": "interleukin 6 receptor"
+            }
+          },
+          {
+            "score": 0.5030844549217602,
+            "target": {
+              "approvedSymbol": "SMAD3",
+              "approvedName": "SMAD family member 3"
+            }
+          },
+          {
+            "score": 0.5020646950852954,
+            "target": {
+              "approvedSymbol": "FTO",
+              "approvedName": "FTO alpha-ketoglutarate dependent dioxygenase"
+            }
+          },
+          {
+            "score": 0.5006346926848936,
+            "target": {
+              "approvedSymbol": "TCF21",
+              "approvedName": "transcription factor 21"
+            }
+          },
+          {
+            "score": 0.49854720961399873,
+            "target": {
+              "approvedSymbol": "ACLY",
+              "approvedName": "ATP citrate lyase"
+            }
+          },
+          {
+            "score": 0.49699864851341113,
+            "target": {
+              "approvedSymbol": "CDKN2B",
+              "approvedName": "cyclin dependent kinase inhibitor 2B"
+            }
+          },
+          {
+            "score": 0.4952518987576176,
+            "target": {
+              "approvedSymbol": "REST",
+              "approvedName": "RE1 silencing transcription factor"
+            }
+          },
+          {
+            "score": 0.4952308895043412,
+            "target": {
+              "approvedSymbol": "NPC1L1",
+              "approvedName": "NPC1 like intracellular cholesterol transporter 1"
+            }
+          },
+          {
+            "score": 0.49304361080374054,
+            "target": {
+              "approvedSymbol": "TWIST1",
+              "approvedName": "twist family bHLH transcription factor 1"
+            }
+          },
+          {
+            "score": 0.4920853377853796,
+            "target": {
+              "approvedSymbol": "SLC22A1",
+              "approvedName": "solute carrier family 22 member 1"
+            }
+          },
+          {
+            "score": 0.48781083010122356,
+            "target": {
+              "approvedSymbol": "ABCA1",
+              "approvedName": "ATP binding cassette subfamily A member 1"
+            }
+          },
+          {
+            "score": 0.4866427671696646,
+            "target": {
+              "approvedSymbol": "CDKN1A",
+              "approvedName": "cyclin dependent kinase inhibitor 1A"
+            }
+          },
+          {
+            "score": 0.48372437878482905,
+            "target": {
+              "approvedSymbol": "ABO",
+              "approvedName": "ABO, alpha 1-3-N-acetylgalactosaminyltransferase and alpha 1-3-galactosyltransferase"
+            }
+          },
+          {
+            "score": 0.48305148284878663,
+            "target": {
+              "approvedSymbol": "PLPP3",
+              "approvedName": "phospholipid phosphatase 3"
+            }
+          },
+          {
+            "score": 0.48233062594083626,
+            "target": {
+              "approvedSymbol": "SCARB1",
+              "approvedName": "scavenger receptor class B member 1"
+            }
+          },
+          {
+            "score": 0.4802929714139186,
+            "target": {
+              "approvedSymbol": "APOB",
+              "approvedName": "apolipoprotein B"
+            }
+          },
+          {
+            "score": 0.4767679624727539,
+            "target": {
+              "approvedSymbol": "ARHGAP42",
+              "approvedName": "Rho GTPase activating protein 42"
+            }
+          },
+          {
+            "score": 0.4717219017909749,
+            "target": {
+              "approvedSymbol": "GUCY1A1",
+              "approvedName": "guanylate cyclase 1 soluble subunit alpha 1"
+            }
+          },
+          {
+            "score": 0.4708663778459123,
+            "target": {
+              "approvedSymbol": "ADRB2",
+              "approvedName": "adrenoceptor beta 2"
+            }
+          },
+          {
+            "score": 0.46844131772480685,
+            "target": {
+              "approvedSymbol": "APOA5",
+              "approvedName": "apolipoprotein A5"
+            }
+          },
+          {
+            "score": 0.46713420452658044,
+            "target": {
+              "approvedSymbol": "RAB23",
+              "approvedName": "RAB23, member RAS oncogene family"
+            }
+          },
+          {
+            "score": 0.46677339258332146,
+            "target": {
+              "approvedSymbol": "WWP2",
+              "approvedName": "WW domain containing E3 ubiquitin protein ligase 2"
+            }
+          },
+          {
+            "score": 0.466573526929672,
+            "target": {
+              "approvedSymbol": "LIPA",
+              "approvedName": "lipase A, lysosomal acid type"
+            }
+          },
+          {
+            "score": 0.4656487445003414,
+            "target": {
+              "approvedSymbol": "MIA3",
+              "approvedName": "MIA SH3 domain ER export factor 3"
+            }
+          },
+          {
+            "score": 0.46527612536869356,
+            "target": {
+              "approvedSymbol": "SERPINA1",
+              "approvedName": "serpin family A member 1"
+            }
+          },
+          {
+            "score": 0.46417630520362896,
+            "target": {
+              "approvedSymbol": "SMAD7",
+              "approvedName": "SMAD family member 7"
+            }
+          },
+          {
+            "score": 0.46399184917478475,
+            "target": {
+              "approvedSymbol": "SERPINH1",
+              "approvedName": "serpin family H member 1"
+            }
+          },
+          {
+            "score": 0.46056001200828306,
+            "target": {
+              "approvedSymbol": "SLC22A3",
+              "approvedName": "solute carrier family 22 member 3"
+            }
+          },
+          {
+            "score": 0.4438099135380462,
+            "target": {
+              "approvedSymbol": "PRKCE",
+              "approvedName": "protein kinase C epsilon"
+            }
+          },
+          {
+            "score": 0.4430146856323015,
+            "target": {
+              "approvedSymbol": "TRIB1",
+              "approvedName": "tribbles pseudokinase 1"
+            }
+          },
+          {
+            "score": 0.4418704965513617,
+            "target": {
+              "approvedSymbol": "CTAGE1",
+              "approvedName": "cutaneous T cell lymphoma-associated antigen 1"
+            }
+          },
+          {
+            "score": 0.43701997223875927,
+            "target": {
+              "approvedSymbol": "CHRNA5",
+              "approvedName": "cholinergic receptor nicotinic alpha 5 subunit"
+            }
+          },
+          {
+            "score": 0.4363936447972281,
+            "target": {
+              "approvedSymbol": "TNS1",
+              "approvedName": "tensin 1"
+            }
+          },
+          {
+            "score": 0.4343611870982655,
+            "target": {
+              "approvedSymbol": "SLC2A12",
+              "approvedName": "solute carrier family 2 member 12"
+            }
+          },
+          {
+            "score": 0.42820842426024375,
+            "target": {
+              "approvedSymbol": "PCCB",
+              "approvedName": "propionyl-CoA carboxylase subunit beta"
+            }
+          },
+          {
+            "score": 0.4232330305601078,
+            "target": {
+              "approvedSymbol": "FURIN",
+              "approvedName": "furin, paired basic amino acid cleaving enzyme"
+            }
+          },
+          {
+            "score": 0.42124522837971795,
+            "target": {
+              "approvedSymbol": "TBX5",
+              "approvedName": "T-box transcription factor 5"
+            }
+          },
+          {
+            "score": 0.41766649507010606,
+            "target": {
+              "approvedSymbol": "PRDM16",
+              "approvedName": "PR/SET domain 16"
+            }
+          },
+          {
+            "score": 0.4151692002865883,
+            "target": {
+              "approvedSymbol": "FHL1",
+              "approvedName": "four and a half LIM domains 1"
+            }
+          },
+          {
+            "score": 0.41401005382996303,
+            "target": {
+              "approvedSymbol": "PLD5",
+              "approvedName": "phospholipase D family member 5"
+            }
+          },
+          {
+            "score": 0.4135513449341516,
+            "target": {
+              "approvedSymbol": "BEGAIN",
+              "approvedName": "brain enriched guanylate kinase associated"
+            }
+          },
+          {
+            "score": 0.4123224879501425,
+            "target": {
+              "approvedSymbol": "HTRA1",
+              "approvedName": "HtrA serine peptidase 1"
+            }
+          },
+          {
+            "score": 0.40994414823311015,
+            "target": {
+              "approvedSymbol": "HDGFL1",
+              "approvedName": "HDGF like 1"
+            }
+          },
+          {
+            "score": 0.4092995069687075,
+            "target": {
+              "approvedSymbol": "KCNK5",
+              "approvedName": "potassium two pore domain channel subfamily K member 5"
+            }
+          },
+          {
+            "score": 0.4048726622636303,
+            "target": {
+              "approvedSymbol": "ATP1B1",
+              "approvedName": "ATPase Na+/K+ transporting subunit beta 1"
+            }
+          },
+          {
+            "score": 0.4041053567565876,
+            "target": {
+              "approvedSymbol": "MAP3K4",
+              "approvedName": "mitogen-activated protein kinase kinase kinase 4"
+            }
+          },
+          {
+            "score": 0.4022474727460294,
+            "target": {
+              "approvedSymbol": "POLR2C",
+              "approvedName": "RNA polymerase II subunit C"
+            }
+          },
+          {
+            "score": 0.4005362786382242,
+            "target": {
+              "approvedSymbol": "SEMA5A",
+              "approvedName": "semaphorin 5A"
+            }
+          },
+          {
+            "score": 0.3978409721878904,
+            "target": {
+              "approvedSymbol": "ZNF652",
+              "approvedName": "zinc finger protein 652"
+            }
+          },
+          {
+            "score": 0.39678695577176654,
+            "target": {
+              "approvedSymbol": "DDI1",
+              "approvedName": "DDI proteasomal shuttling factor 1"
+            }
+          },
+          {
+            "score": 0.3940183533620262,
+            "target": {
+              "approvedSymbol": "MAP1S",
+              "approvedName": "microtubule associated protein 1S"
+            }
+          },
+          {
+            "score": 0.39388976472349174,
+            "target": {
+              "approvedSymbol": "MTAP",
+              "approvedName": "methylthioadenosine phosphorylase"
+            }
+          },
+          {
+            "score": 0.38823360201259877,
+            "target": {
+              "approvedSymbol": "MMP12",
+              "approvedName": "matrix metallopeptidase 12"
+            }
+          },
+          {
+            "score": 0.387358004281915,
+            "target": {
+              "approvedSymbol": "PDE3A",
+              "approvedName": "phosphodiesterase 3A"
+            }
+          },
+          {
+            "score": 0.3869203081375974,
+            "target": {
+              "approvedSymbol": "STN1",
+              "approvedName": "STN1 subunit of CST complex"
+            }
+          },
+          {
+            "score": 0.3860458337469028,
+            "target": {
+              "approvedSymbol": "CCM2",
+              "approvedName": "CCM2 scaffold protein"
+            }
+          },
+          {
+            "score": 0.3838852158939085,
+            "target": {
+              "approvedSymbol": "PLG",
+              "approvedName": "plasminogen"
+            }
+          },
+          {
+            "score": 0.3825657717407731,
+            "target": {
+              "approvedSymbol": "MRAS",
+              "approvedName": "muscle RAS oncogene homolog"
+            }
+          },
+          {
+            "score": 0.38066338779272463,
+            "target": {
+              "approvedSymbol": "UBASH3B",
+              "approvedName": "ubiquitin associated and SH3 domain containing B"
+            }
+          },
+          {
+            "score": 0.37842628496358127,
+            "target": {
+              "approvedSymbol": "PECAM1",
+              "approvedName": "platelet and endothelial cell adhesion molecule 1"
+            }
+          },
+          {
+            "score": 0.37609643747410226,
+            "target": {
+              "approvedSymbol": "APOC1",
+              "approvedName": "apolipoprotein C1"
+            }
+          },
+          {
+            "score": 0.37575650128993143,
+            "target": {
+              "approvedSymbol": "LIPC",
+              "approvedName": "lipase C, hepatic type"
+            }
+          },
+          {
+            "score": 0.37429682571120665,
+            "target": {
+              "approvedSymbol": "ARHGAP15",
+              "approvedName": "Rho GTPase activating protein 15"
+            }
+          },
+          {
+            "score": 0.37421394892109444,
+            "target": {
+              "approvedSymbol": "INPP5B",
+              "approvedName": "inositol polyphosphate-5-phosphatase B"
+            }
+          },
+          {
+            "score": 0.3727754261681146,
+            "target": {
+              "approvedSymbol": "SOS2",
+              "approvedName": "SOS Ras/Rho guanine nucleotide exchange factor 2"
+            }
+          },
+          {
+            "score": 0.3699251110726193,
+            "target": {
+              "approvedSymbol": "ATP2B1",
+              "approvedName": "ATPase plasma membrane Ca2+ transporting 1"
+            }
+          },
+          {
+            "score": 0.36690390724435257,
+            "target": {
+              "approvedSymbol": "PPARG",
+              "approvedName": "peroxisome proliferator activated receptor gamma"
+            }
+          },
+          {
+            "score": 0.36666146671076194,
+            "target": {
+              "approvedSymbol": "DOCK5",
+              "approvedName": "dedicator of cytokinesis 5"
+            }
+          },
+          {
+            "score": 0.36632972180568085,
+            "target": {
+              "approvedSymbol": "CTRB1",
+              "approvedName": "chymotrypsinogen B1"
+            }
+          },
+          {
+            "score": 0.366242075758829,
+            "target": {
+              "approvedSymbol": "PLAU",
+              "approvedName": "plasminogen activator, urokinase"
+            }
+          },
+          {
+            "score": 0.362353764863711,
+            "target": {
+              "approvedSymbol": "PALLD",
+              "approvedName": "palladin, cytoskeletal associated protein"
+            }
+          },
+          {
+            "score": 0.3620628197259957,
+            "target": {
+              "approvedSymbol": "TSPAN14",
+              "approvedName": "tetraspanin 14"
+            }
+          },
+          {
+            "score": 0.36147072457831414,
+            "target": {
+              "approvedSymbol": "UMPS",
+              "approvedName": "uridine monophosphate synthetase"
+            }
+          },
+          {
+            "score": 0.35886853098183,
+            "target": {
+              "approvedSymbol": "ZEB2",
+              "approvedName": "zinc finger E-box binding homeobox 2"
+            }
+          },
+          {
+            "score": 0.35742499180289317,
+            "target": {
+              "approvedSymbol": "LRP1",
+              "approvedName": "LDL receptor related protein 1"
+            }
+          },
+          {
+            "score": 0.3574160311224159,
+            "target": {
+              "approvedSymbol": "ITGB5",
+              "approvedName": "integrin subunit beta 5"
+            }
+          },
+          {
+            "score": 0.35683926154488266,
+            "target": {
+              "approvedSymbol": "SLC16A9",
+              "approvedName": "solute carrier family 16 member 9"
+            }
+          },
+          {
+            "score": 0.35665698389812217,
+            "target": {
+              "approvedSymbol": "PDGFD",
+              "approvedName": "platelet derived growth factor D"
+            }
+          },
+          {
+            "score": 0.35543024864394984,
+            "target": {
+              "approvedSymbol": "MMP3",
+              "approvedName": "matrix metallopeptidase 3"
+            }
+          },
+          {
+            "score": 0.3546747155211897,
+            "target": {
+              "approvedSymbol": "IGF2R",
+              "approvedName": "insulin like growth factor 2 receptor"
+            }
+          },
+          {
+            "score": 0.35449302601436183,
+            "target": {
+              "approvedSymbol": "PML",
+              "approvedName": "PML nuclear body scaffold"
+            }
+          },
+          {
+            "score": 0.3544706282288345,
+            "target": {
+              "approvedSymbol": "AGTR1",
+              "approvedName": "angiotensin II receptor type 1"
+            }
+          },
+          {
+            "score": 0.35327327093626,
+            "target": {
+              "approvedSymbol": "GALNT2",
+              "approvedName": "polypeptide N-acetylgalactosaminyltransferase 2"
+            }
+          },
+          {
+            "score": 0.35160277461605977,
+            "target": {
+              "approvedSymbol": "WNT3",
+              "approvedName": "Wnt family member 3"
+            }
+          },
+          {
+            "score": 0.35121214641565424,
+            "target": {
+              "approvedSymbol": "TSHZ3",
+              "approvedName": "teashirt zinc finger homeobox 3"
+            }
+          },
+          {
+            "score": 0.3511380756205741,
+            "target": {
+              "approvedSymbol": "MASP1",
+              "approvedName": "MBL associated serine protease 1"
+            }
+          },
+          {
+            "score": 0.35075759569621023,
+            "target": {
+              "approvedSymbol": "CHRNA4",
+              "approvedName": "cholinergic receptor nicotinic alpha 4 subunit"
+            }
+          },
+          {
+            "score": 0.34996334002681173,
+            "target": {
+              "approvedSymbol": "MCF2L",
+              "approvedName": "MCF.2 cell line derived transforming sequence like"
+            }
+          },
+          {
+            "score": 0.3493797685473084,
+            "target": {
+              "approvedSymbol": "ZFHX3",
+              "approvedName": "zinc finger homeobox 3"
+            }
+          },
+          {
+            "score": 0.34878009583186864,
+            "target": {
+              "approvedSymbol": "GLP1R",
+              "approvedName": "glucagon like peptide 1 receptor"
+            }
+          },
+          {
+            "score": 0.345231030463835,
+            "target": {
+              "approvedSymbol": "AFAP1",
+              "approvedName": "actin filament associated protein 1"
+            }
+          },
+          {
+            "score": 0.3439507678747043,
+            "target": {
+              "approvedSymbol": "MPDZ",
+              "approvedName": "multiple PDZ domain crumbs cell polarity complex component"
+            }
+          },
+          {
+            "score": 0.3432519193789809,
+            "target": {
+              "approvedSymbol": "SLC5A2",
+              "approvedName": "solute carrier family 5 member 2"
+            }
+          },
+          {
+            "score": 0.3426666855057316,
+            "target": {
+              "approvedSymbol": "SVEP1",
+              "approvedName": "sushi, von Willebrand factor type A, EGF and pentraxin domain containing 1"
+            }
+          },
+          {
+            "score": 0.3409042491070703,
+            "target": {
+              "approvedSymbol": "LOXL4",
+              "approvedName": "lysyl oxidase like 4"
+            }
+          },
+          {
+            "score": 0.33996001997865793,
+            "target": {
+              "approvedSymbol": "MMP14",
+              "approvedName": "matrix metallopeptidase 14"
+            }
+          },
+          {
+            "score": 0.33954307213161994,
+            "target": {
+              "approvedSymbol": "PRIM1",
+              "approvedName": "DNA primase subunit 1"
+            }
+          },
+          {
+            "score": 0.33894279071185646,
+            "target": {
+              "approvedSymbol": "ADAM19",
+              "approvedName": "ADAM metallopeptidase domain 19"
+            }
+          },
+          {
+            "score": 0.33790243350066484,
+            "target": {
+              "approvedSymbol": "CXCL12",
+              "approvedName": "C-X-C motif chemokine ligand 12"
+            }
+          },
+          {
+            "score": 0.3373301759814294,
+            "target": {
+              "approvedSymbol": "CNTNAP2",
+              "approvedName": "contactin associated protein 2"
+            }
+          },
+          {
+            "score": 0.3373155103904126,
+            "target": {
+              "approvedSymbol": "ST3GAL1",
+              "approvedName": "ST3 beta-galactoside alpha-2,3-sialyltransferase 1"
+            }
+          },
+          {
+            "score": 0.33639041614369825,
+            "target": {
+              "approvedSymbol": "FBN2",
+              "approvedName": "fibrillin 2"
+            }
+          },
+          {
+            "score": 0.3319211511324677,
+            "target": {
+              "approvedSymbol": "GRHL2",
+              "approvedName": "grainyhead like transcription factor 2"
+            }
+          },
+          {
+            "score": 0.3314787566079822,
+            "target": {
+              "approvedSymbol": "TENT5A",
+              "approvedName": "terminal nucleotidyltransferase 5A"
+            }
+          },
+          {
+            "score": 0.33051942705014514,
+            "target": {
+              "approvedSymbol": "MYO9B",
+              "approvedName": "myosin IXB"
+            }
+          },
+          {
+            "score": 0.32958403990459095,
+            "target": {
+              "approvedSymbol": "GMDS",
+              "approvedName": "GDP-mannose 4,6-dehydratase"
+            }
+          },
+          {
+            "score": 0.3279677178382685,
+            "target": {
+              "approvedSymbol": "ARHGEF26",
+              "approvedName": "Rho guanine nucleotide exchange factor 26"
+            }
+          },
+          {
+            "score": 0.3276517647346093,
+            "target": {
+              "approvedSymbol": "CRTAC1",
+              "approvedName": "cartilage acidic protein 1"
+            }
+          },
+          {
+            "score": 0.32690741725978995,
+            "target": {
+              "approvedSymbol": "HHAT",
+              "approvedName": "hedgehog acyltransferase"
+            }
+          },
+          {
+            "score": 0.32676005176191225,
+            "target": {
+              "approvedSymbol": "CTRB2",
+              "approvedName": "chymotrypsinogen B2"
+            }
+          },
+          {
+            "score": 0.32438155644059163,
+            "target": {
+              "approvedSymbol": "NFAT5",
+              "approvedName": "nuclear factor of activated T cells 5"
+            }
+          },
+          {
+            "score": 0.32371252137383993,
+            "target": {
+              "approvedSymbol": "FGD5",
+              "approvedName": "FYVE, RhoGEF and PH domain containing 5"
+            }
+          },
+          {
+            "score": 0.3233823728491141,
+            "target": {
+              "approvedSymbol": "FKBP1A",
+              "approvedName": "FKBP prolyl isomerase 1A"
+            }
+          },
+          {
+            "score": 0.3226429324062983,
+            "target": {
+              "approvedSymbol": "DRD1",
+              "approvedName": "dopamine receptor D1"
+            }
+          },
+          {
+            "score": 0.32123868454262894,
+            "target": {
+              "approvedSymbol": "CYP4V2",
+              "approvedName": "cytochrome P450 family 4 subfamily V member 2"
+            }
+          },
+          {
+            "score": 0.32093662549974256,
+            "target": {
+              "approvedSymbol": "IGF2BP1",
+              "approvedName": "insulin like growth factor 2 mRNA binding protein 1"
+            }
+          },
+          {
+            "score": 0.3202168066276666,
+            "target": {
+              "approvedSymbol": "CYTL1",
+              "approvedName": "cytokine like 1"
+            }
+          },
+          {
+            "score": 0.3195102713188524,
+            "target": {
+              "approvedSymbol": "ZNF827",
+              "approvedName": "zinc finger protein 827"
+            }
+          },
+          {
+            "score": 0.31886288157556,
+            "target": {
+              "approvedSymbol": "PID1",
+              "approvedName": "phosphotyrosine interaction domain containing 1"
+            }
+          },
+          {
+            "score": 0.3186989767715461,
+            "target": {
+              "approvedSymbol": "DOCK9",
+              "approvedName": "dedicator of cytokinesis 9"
+            }
+          },
+          {
+            "score": 0.3182668296615798,
+            "target": {
+              "approvedSymbol": "SLITRK1",
+              "approvedName": "SLIT and NTRK like family member 1"
+            }
+          },
+          {
+            "score": 0.31736433683639487,
+            "target": {
+              "approvedSymbol": "ZNF479",
+              "approvedName": "zinc finger protein 479"
+            }
+          },
+          {
+            "score": 0.3173280235510403,
+            "target": {
+              "approvedSymbol": "CUX1",
+              "approvedName": "cut like homeobox 1"
+            }
+          },
+          {
+            "score": 0.31580301657657306,
+            "target": {
+              "approvedSymbol": "REN",
+              "approvedName": "renin"
+            }
+          },
+          {
+            "score": 0.31563768515771967,
+            "target": {
+              "approvedSymbol": "DOK7",
+              "approvedName": "docking protein 7"
+            }
+          },
+          {
+            "score": 0.31549903667126133,
+            "target": {
+              "approvedSymbol": "CDC123",
+              "approvedName": "cell division cycle 123"
+            }
+          },
+          {
+            "score": 0.3154794209620354,
+            "target": {
+              "approvedSymbol": "PGR",
+              "approvedName": "progesterone receptor"
+            }
+          },
+          {
+            "score": 0.3153516743248035,
+            "target": {
+              "approvedSymbol": "GUCY1B1",
+              "approvedName": "guanylate cyclase 1 soluble subunit beta 1"
+            }
+          },
+          {
+            "score": 0.3145957245017124,
+            "target": {
+              "approvedSymbol": "ZNF32",
+              "approvedName": "zinc finger protein 32"
+            }
+          },
+          {
+            "score": 0.3138434618209628,
+            "target": {
+              "approvedSymbol": "MFGE8",
+              "approvedName": "milk fat globule EGF and factor V/VIII domain containing"
+            }
+          },
+          {
+            "score": 0.31364199725961067,
+            "target": {
+              "approvedSymbol": "ZC3H15",
+              "approvedName": "zinc finger CCCH-type containing 15"
+            }
+          },
+          {
+            "score": 0.31304183803015917,
+            "target": {
+              "approvedSymbol": "DCLRE1B",
+              "approvedName": "DNA cross-link repair 1B"
+            }
+          },
+          {
+            "score": 0.31150067829387285,
+            "target": {
+              "approvedSymbol": "ADAMTS9",
+              "approvedName": "ADAM metallopeptidase with thrombospondin type 1 motif 9"
+            }
+          },
+          {
+            "score": 0.31149997286713516,
+            "target": {
+              "approvedSymbol": "KIF1A",
+              "approvedName": "kinesin family member 1A"
+            }
+          },
+          {
+            "score": 0.3114344595848461,
+            "target": {
+              "approvedSymbol": "LRATD2",
+              "approvedName": "LRAT domain containing 2"
+            }
+          },
+          {
+            "score": 0.31129098681835365,
+            "target": {
+              "approvedSymbol": "OPRM1",
+              "approvedName": "opioid receptor mu 1"
+            }
+          },
+          {
+            "score": 0.310411183529402,
+            "target": {
+              "approvedSymbol": "MAML3",
+              "approvedName": "mastermind like transcriptional coactivator 3"
+            }
+          },
+          {
+            "score": 0.30911987381814143,
+            "target": {
+              "approvedSymbol": "WNT2",
+              "approvedName": "Wnt family member 2"
+            }
+          },
+          {
+            "score": 0.3085384390045916,
+            "target": {
+              "approvedSymbol": "NR3C1",
+              "approvedName": "nuclear receptor subfamily 3 group C member 1"
+            }
+          },
+          {
+            "score": 0.30624835426968894,
+            "target": {
+              "approvedSymbol": "FLT1",
+              "approvedName": "fms related receptor tyrosine kinase 1"
+            }
+          },
+          {
+            "score": 0.3049154910307675,
+            "target": {
+              "approvedSymbol": "PSRC1",
+              "approvedName": "proline and serine rich coiled-coil 1"
+            }
+          },
+          {
+            "score": 0.3048139917883378,
+            "target": {
+              "approvedSymbol": "MYH11",
+              "approvedName": "myosin heavy chain 11"
+            }
+          },
+          {
+            "score": 0.30465057462388856,
+            "target": {
+              "approvedSymbol": "HOPX",
+              "approvedName": "HOP homeobox"
+            }
+          },
+          {
+            "score": 0.30457571446669623,
+            "target": {
+              "approvedSymbol": "ST3GAL4",
+              "approvedName": "ST3 beta-galactoside alpha-2,3-sialyltransferase 4"
+            }
+          },
+          {
+            "score": 0.3045412903624777,
+            "target": {
+              "approvedSymbol": "SLC28A3",
+              "approvedName": "solute carrier family 28 member 3"
+            }
+          },
+          {
+            "score": 0.3025159141876801,
+            "target": {
+              "approvedSymbol": "OSR1",
+              "approvedName": "odd-skipped related transcription factor 1"
+            }
+          },
+          {
+            "score": 0.30140972261292015,
+            "target": {
+              "approvedSymbol": "MAFB",
+              "approvedName": "MAF bZIP transcription factor B"
+            }
+          },
+          {
+            "score": 0.30091736797222607,
+            "target": {
+              "approvedSymbol": "TTC29",
+              "approvedName": "tetratricopeptide repeat domain 29"
+            }
+          },
+          {
+            "score": 0.30022468319446566,
+            "target": {
+              "approvedSymbol": "ABR",
+              "approvedName": "ABR activator of RhoGEF and GTPase"
+            }
+          },
+          {
+            "score": 0.29932119907886273,
+            "target": {
+              "approvedSymbol": "IRAG1",
+              "approvedName": "inositol 1,4,5-triphosphate receptor associated 1"
+            }
+          },
+          {
+            "score": 0.2984835375948612,
+            "target": {
+              "approvedSymbol": "PLTP",
+              "approvedName": "phospholipid transfer protein"
+            }
+          },
+          {
+            "score": 0.2984108564702569,
+            "target": {
+              "approvedSymbol": "ACE",
+              "approvedName": "angiotensin I converting enzyme"
+            }
+          },
+          {
+            "score": 0.29811816902762894,
+            "target": {
+              "approvedSymbol": "BTBD16",
+              "approvedName": "BTB domain containing 16"
+            }
+          },
+          {
+            "score": 0.29795783551256083,
+            "target": {
+              "approvedSymbol": "TMEM41B",
+              "approvedName": "transmembrane protein 41B"
+            }
+          },
+          {
+            "score": 0.2977237015273095,
+            "target": {
+              "approvedSymbol": "MYT1",
+              "approvedName": "myelin transcription factor 1"
+            }
+          },
+          {
+            "score": 0.29709890219120855,
+            "target": {
+              "approvedSymbol": "WNT9B",
+              "approvedName": "Wnt family member 9B"
+            }
+          },
+          {
+            "score": 0.29687474006403675,
+            "target": {
+              "approvedSymbol": "ZBTB46",
+              "approvedName": "zinc finger and BTB domain containing 46"
+            }
+          },
+          {
+            "score": 0.2966159463807264,
+            "target": {
+              "approvedSymbol": "TIAM1",
+              "approvedName": "TIAM Rac1 associated GEF 1"
+            }
+          },
+          {
+            "score": 0.29564361576880416,
+            "target": {
+              "approvedSymbol": "TCF7L1",
+              "approvedName": "transcription factor 7 like 1"
+            }
+          },
+          {
+            "score": 0.29493846200186435,
+            "target": {
+              "approvedSymbol": "CDON",
+              "approvedName": "cell adhesion associated, oncogene regulated"
+            }
+          },
+          {
+            "score": 0.2930611149656187,
+            "target": {
+              "approvedSymbol": "PTGS2",
+              "approvedName": "prostaglandin-endoperoxide synthase 2"
+            }
+          },
+          {
+            "score": 0.29219439371931955,
+            "target": {
+              "approvedSymbol": "PPL",
+              "approvedName": "periplakin"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

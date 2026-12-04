@@ -1,0 +1,19 @@
+{
+  "drug": "Inclisiran (GalNAc-conjugated siRNA)",
+  "sense_strand_21nt": "CUAGACCUGUTUUGCUUUUGU",
+  "antisense_strand_23nt": "ACAAAAGCAAAACAGGUCUAGAA",
+  "guide_complementary_region": "ACAAAAGCAAAACAGGUCUAG",
+  "seed_region_nt2_8": "CAAAAGC",
+  "target_mrna": "PCSK9 NM_174936.4",
+  "mrna_length_nt": 3637,
+  "target_site_1based": 3531,
+  "target_sequence_mrna": "CUAGACCUGUUUUGCUUUUGU",
+  "perfect_match": true,
+  "gc_percent_guide": 38.1,
+  "tm_nn_C": 62.3,
+  "tm_wallace_C": 58.0,
+  "dg_antisense_mrna_kcal_mol": -33.6,
+  "dg_sense_antisense_kcal_mol": -33.6,
+  "mrna_context": "GCCAACUUUUCUAGACCUGUUUUGCUUUUGUAACUUGAAGA",
+  "mrna_context_start_1based": 3521
+}

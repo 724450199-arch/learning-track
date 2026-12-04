@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-04",
+  "drug": "英克司兰（Inclisiran）",
+  "drug_target": "PCSK9",
+  "disease_genes": 2045,
+  "drug_side_genes": 29,
+  "intersection_genes": [
+    "ABCG5",
+    "ANGPTL3",
+    "ANXA2",
+    "APOA1",
+    "APOB",
+    "APOC3",
+    "APOE",
+    "CELSR2",
+    "CETP",
+    "EGFR",
+    "HMGCR",
+    "LDLR",
+    "LDLRAP1",
+    "LPA",
+    "MMP2",
+    "NPC1L1",
+    "PCSK5",
+    "PCSK9",
+    "PSRC1",
+    "SORT1",
+    "SREBF1",
+    "SREBF2",
+    "VLDLR"
+  ],
+  "ppi_nodes": 23,
+  "ppi_edges": 145,
+  "top_hubs": [
+    {
+      "gene": "PCSK9",
+      "degree": 22,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "LDLR",
+      "degree": 20,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "APOE",
+      "degree": 20,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "APOB",
+      "degree": 19,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "HMGCR",
+      "degree": 18,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "CETP",
+      "degree": 18,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "APOA1",
+      "degree": 16,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "APOC3",
+      "degree": 15,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "NPC1L1",
+      "degree": 14,
+      "in_drug_side": true,
+      "in_disease": true
+    },
+    {
+      "gene": "ABCG5",
+      "degree": 13,
+      "in_drug_side": true,
+      "in_disease": true
+    }
+  ],
+  "enrichment_count": 270
+}

@@ -1,0 +1,801 @@
+﻿disease_id,disease,disease_cn,gene,gene_name,score,source
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LDLR,low density lipoprotein receptor,0.8472872765917199,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PCSK9,proprotein convertase subtilisin/kexin type 9,0.8256891915401418,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOB,apolipoprotein B,0.8118786187501537,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HMGCR,3-hydroxy-3-methylglutaryl-CoA reductase,0.7488181785680491,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,NPC1L1,NPC1 like intracellular cholesterol transporter 1,0.7334474785213917,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ABCG8,ATP binding cassette subfamily G member 8,0.6838531118550246,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ABCG5,ATP binding cassette subfamily G member 5,0.6256631091121191,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOE,apolipoprotein E,0.6212794276857928,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ANGPTL3,angiopoietin like 3,0.5998325004863697,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SORT1,sortilin 1,0.5913099387162516,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LPL,lipoprotein lipase,0.5840378742384463,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LIPC,"lipase C, hepatic type",0.581386570311278,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HP,haptoglobin,0.5813724770167693,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOA5,apolipoprotein A5,0.5794992206739404,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CELSR2,cadherin EGF LAG seven-pass G-type receptor 2,0.5784017774605065,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ABCA1,ATP binding cassette subfamily A member 1,0.5713711856330882,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PPARA,peroxisome proliferator activated receptor alpha,0.5686693136404755,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HPR,haptoglobin-related protein,0.563725683690093,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CYP7A1,cytochrome P450 family 7 subfamily A member 1,0.5510481396298089,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TIMD4,T cell immunoglobulin and mucin domain containing 4,0.542209668098855,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SLC22A1,solute carrier family 22 member 1,0.540308965802882,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ABO,"ABO, alpha 1-3-N-acetylgalactosaminyltransferase and alpha 1-3-galactosyltransferase",0.539168965368749,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,FUT2,fucosyltransferase 2 (H blood group),0.5386654330564288,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,GCKR,glucokinase regulator,0.5356355858966327,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LPA,lipoprotein(a),0.5338773745375038,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ACLY,ATP citrate lyase,0.5321616310133234,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MTTP,microsomal triglyceride transfer protein,0.5303160951275706,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TRIB1,tribbles pseudokinase 1,0.5296720889748816,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,P4HB,prolyl 4-hydroxylase subunit beta,0.52908772414018,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TM6SF2,transmembrane 6 superfamily member 2,0.5287946489703266,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOC3,apolipoprotein C3,0.5225783757775203,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HNF1A,HNF1 homeobox A,0.5197067344712086,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,FTO,FTO alpha-ketoglutarate dependent dioxygenase,0.5194865569189425,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CETP,cholesteryl ester transfer protein,0.5181225185967051,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ABCA6,ATP binding cassette subfamily A member 6,0.5132622653292738,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TCF7L2,transcription factor 7 like 2,0.5109249021767494,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SCARB1,scavenger receptor class B member 1,0.5103454997267377,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LIPG,"lipase G, endothelial type",0.5085337947069634,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TRPS1,transcriptional repressor GATA binding 1,0.5045471608562053,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HGFAC,HGF activator,0.5026672819113955,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,RGL3,ral guanine nucleotide dissociation stimulator like 3,0.5009893780037427,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOH,apolipoprotein H,0.5009458503928053,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,DNAH11,dynein axonemal heavy chain 11,0.4988768475948473,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PNPLA3,"patatin like domain 3, 1-acylglycerol-3-phosphate O-acyltransferase ",0.4945394970936865,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CACNA1C,calcium voltage-gated channel subunit alpha1 C,0.49155147283772793,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CACNA1F,calcium voltage-gated channel subunit alpha1 F,0.49071991816468735,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CACNA1S,calcium voltage-gated channel subunit alpha1 S,0.49071991816468735,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CACNA1D,calcium voltage-gated channel subunit alpha1 D,0.49071991816468735,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ST3GAL4,"ST3 beta-galactoside alpha-2,3-sialyltransferase 4",0.48294392032067873,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ASGR2,asialoglycoprotein receptor 2,0.48116676697175925,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LDLRAP1,low density lipoprotein receptor adaptor protein 1,0.4643101553914018,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOC1,apolipoprotein C1,0.46116401280808633,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ASGR1,asialoglycoprotein receptor 1,0.4608024257730607,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SLC22A3,solute carrier family 22 member 3,0.45427782213601703,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,GAS6,growth arrest specific 6,0.4501149753035746,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,N4BP2L1,NEDD4 binding protein 2 like 1,0.44898990297429686,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ANGPTL4,angiopoietin like 4,0.44811291823793664,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,INSIG2,insulin induced gene 2,0.4473247043466171,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HBS1L,HBS1 like translational GTPase,0.4447833660569729,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,UBASH3B,ubiquitin associated and SH3 domain containing B,0.44201557435166045,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ABCA5,ATP binding cassette subfamily A member 5,0.4413113183493353,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,IRS1,insulin receptor substrate 1,0.44066541350159477,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PNLIPRP2,pancreatic lipase related protein 2 (gene/pseudogene),0.4404813070548967,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PLG,plasminogen,0.4387885251066064,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,UGT2B17,UDP glucuronosyltransferase family 2 member B17,0.43831124525000076,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KCNJ12,potassium inwardly rectifying channel subfamily J member 12,0.4354118038001076,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,BNC2,basonuclin zinc finger protein 2,0.43520992689458277,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MAFB,MAF bZIP transcription factor B,0.434058445059935,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MYLIP,myosin regulatory light chain interacting protein,0.4320554501380178,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,USP24,ubiquitin specific peptidase 24,0.4246398860072635,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,FADS1,fatty acid desaturase 1,0.4241911115803173,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MLXIPL,MLX interacting protein like,0.4220791959377731,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,USP3,ubiquitin specific peptidase 3,0.41132511531593186,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOA1,apolipoprotein A1,0.40938191005423424,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PPARG,peroxisome proliferator activated receptor gamma,0.4089754762555022,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CYP26A1,cytochrome P450 family 26 subfamily A member 1,0.40677360536187773,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PRKCE,protein kinase C epsilon,0.4008730074809166,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,AGTR1,angiotensin II receptor type 1,0.3992948448875219,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,FDFT1,farnesyl-diphosphate farnesyltransferase 1,0.397775419087219,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PMFBP1,polyamine modulated factor 1 binding protein 1,0.3952403935487011,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,DOK7,docking protein 7,0.3938496454637514,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HBB,hemoglobin subunit beta,0.3874950113421065,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,FAM20A,FAM20A golgi associated secretory pathway pseudokinase,0.38735461183507336,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PTGDR,prostaglandin D2 receptor,0.3865853467851514,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TRAM2,translocation associated membrane protein 2,0.386279226687495,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,FANCL,FA complementation group L,0.386219534482827,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,VMO1,vitelline membrane outer layer 1 homolog,0.3841099641431554,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TMPRSS11E,transmembrane serine protease 11E,0.3741155290420386,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LIPA,"lipase A, lysosomal acid type",0.372042363040767,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TOP1,DNA topoisomerase I,0.3701428444638605,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,IGF2R,insulin like growth factor 2 receptor,0.3689714431843373,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ATRAID,all-trans retinoic acid induced differentiation factor,0.3687135359407621,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ZHX3,zinc fingers and homeoboxes 3,0.36852261329990466,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,EPHA2,EPH receptor A2,0.36159309387324207,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ZDHHC18,zDHHC palmitoyltransferase 18,0.3583257868112416,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KLF14,KLF transcription factor 14,0.35548269197959925,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ZPR1,ZPR1 zinc finger,0.3537937849446514,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PKN3,protein kinase N3,0.35310744963743806,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SAMM50,SAMM50 sorting and assembly machinery component,0.3528257977750329,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PCOLCE2,procollagen C-endopeptidase enhancer 2,0.351683425155443,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PSRC1,proline and serine rich coiled-coil 1,0.35023487254664154,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,UBXN2B,UBX domain protein 2B,0.3453911075261679,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TDRD15,tudor domain containing 15,0.34286179739522404,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CALN1,calneuron 1,0.34011551756573016,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MIR6886,microRNA 6886,0.3400134663099256,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LMNA,lamin A/C,0.3400134663099256,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,BRI3,brain protein I3,0.3387413284120192,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TMEM255B,transmembrane protein 255B,0.3385835746002334,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PLCG1,phospholipase C gamma 1,0.3378321176619538,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PIP4K2A,phosphatidylinositol-5-phosphate 4-kinase type 2 alpha,0.3376729476864523,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HELZ,helicase with zinc finger,0.33593550601044764,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SOX6,SRY-box transcription factor 6,0.331901588787073,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SMARCA4,SWI/SNF related BAF chromatin remodeling complex subunit ATPase 4,0.33134848106093434,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SPOCK3,"SPARC (osteonectin), cwcv and kazal like domains proteoglycan 3",0.33046595794643424,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MGAT5,"alpha-1,6-mannosylglycoprotein 6-beta-N-acetylglucosaminyltransferase",0.3270262462821479,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,THOP1,thimet oligopeptidase 1,0.3245573493815197,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KCNU1,potassium calcium-activated channel subfamily U member 1,0.32341438051527616,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ARHGEF15,Rho guanine nucleotide exchange factor 15,0.32325965109537086,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TIMCC,TIM double twin CX3C motif chaperone,0.32309885310031605,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,BUD13,BUD13 spliceosome associated protein,0.32282494738601264,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,C20orf202,chromosome 20 open reading frame 202,0.32188457708493146,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PRAMEF17,PRAME family member 17,0.3215729374062014,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PJA2,praja ring finger ubiquitin ligase 2,0.32155905934035,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KLHL29,kelch like family member 29,0.32129456102816284,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TECPR1,tectonin beta-propeller repeat containing 1,0.31912336982735034,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PRKD1,protein kinase D1,0.3179415810193038,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,RPS6,ribosomal protein S6,0.31676201864525266,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,FAM117B,family with sequence similarity 117 member B,0.31562328838538917,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MINAR1,membrane integral NOTCH2 associated receptor 1,0.3156188286111025,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TFPI,tissue factor pathway inhibitor,0.3139789721565434,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,GRB14,growth factor receptor bound protein 14,0.3127939537377281,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,OCA2,OCA2 melanosomal transmembrane protein,0.3117028712472592,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SLITRK6,SLIT and NTRK like family member 6,0.3095011789257166,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,WNT5A,Wnt family member 5A,0.30909752546752406,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,FIGN,"fidgetin, microtubule severing factor",0.30800164289613347,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ABCA9,ATP binding cassette subfamily A member 9,0.3065033044172746,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ZNF521,zinc finger protein 521,0.30598736279551886,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,AP1M2,adaptor related protein complex 1 subunit mu 2,0.3045109348470122,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,DOCK7,dedicator of cytokinesis 7,0.3034636127797841,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LRRC70,leucine rich repeat containing 70,0.3018715029514813,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SPC25,SPC25 component of NDC80 kinetochore complex,0.30122934501872806,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SDC3,syndecan 3,0.30023345060749557,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KANK3,KN motif and ankyrin repeat domains 3,0.3002246391371137,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,AGPAT4,1-acylglycerol-3-phosphate O-acyltransferase 4,0.299991465602134,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PCCB,propionyl-CoA carboxylase subunit beta,0.299201435339278,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CLCN6,Cl-/H+ antiporter 6,0.29819662966421034,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,IGFBP7,insulin like growth factor binding protein 7,0.2975107503168562,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SOX9,SRY-box transcription factor 9,0.29723875837779745,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ASAP3,"ArfGAP with SH3 domain, ankyrin repeat and PH domain 3",0.2970924698178298,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MANBA,mannosidase beta,0.2956435887286044,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ARL15,ARF like GTPase 15,0.2940510788364319,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PGR,progesterone receptor,0.29350468139377645,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,NDST4,N-deacetylase and N-sulfotransferase 4,0.29350468139377645,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,BMPR2,bone morphogenetic protein receptor type 2,0.29264753438724195,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ZNF804A,zinc finger protein 804A,0.2923500924009669,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PEX2,peroxisomal biogenesis factor 2,0.2923500924009669,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SMARCA2,SWI/SNF related BAF chromatin remodeling complex subunit ATPase 2,0.2922759218490276,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KCNJ6,potassium inwardly rectifying channel subfamily J member 6,0.29172672492880297,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,EBF1,EBF transcription factor 1,0.2912821917552077,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HS6ST1,heparan sulfate 6-O-sulfotransferase 1,0.2911974639603172,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KLHL1,kelch like family member 1,0.29093047640774716,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MSL2,MSL complex subunit 2,0.2899984258511966,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,UNC13D,unc-13 homolog D,0.289611793863415,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,C8orf48,chromosome 8 open reading frame 48,0.2887220575859444,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KBTBD8,kelch repeat and BTB domain containing 8,0.2868143962769501,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,GALK1,galactokinase 1,0.28464617305778017,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,NIPAL2,NIPA like domain containing 2,0.2842390237710952,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ZFPM1,"zinc finger protein, FOG family member 1",0.283928419440135,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PAFAH1B2,platelet activating factor acetylhydrolase 1b catalytic subunit 2,0.28378484009140764,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,COL5A1,collagen type V alpha 1 chain,0.282916752496919,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,NDUFS4,NADH:ubiquinone oxidoreductase subunit S4,0.2826776163806707,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TMEM131L,transmembrane 131 like,0.2826106199871776,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TIMM21,translocase of inner mitochondrial membrane 21,0.2822530064617303,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PELO,pelota mRNA surveillance and ribosome rescue factor,0.2807880334247201,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,LNX1,ligand of numb-protein X 1,0.27917557840219365,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,HTR2A,5-hydroxytryptamine receptor 2A,0.2790314668040985,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SV2C,synaptic vesicle glycoprotein 2C,0.27735193446329026,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PAQR9,progestin and adipoQ receptor family member 9,0.27658012675820615,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TRDMT1,tRNA aspartic acid methyltransferase 1,0.27631456005523514,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ANGPTL8,angiopoietin like 8,0.2756397427063903,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CMIP,c-Maf inducing protein,0.27517014831071657,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOA4,apolipoprotein A4,0.27512721719726524,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TUBA3C,tubulin alpha 3c,0.27507184314140154,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,VEZT,"vezatin, adherens junctions transmembrane protein",0.27349420664408897,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ABCG2,ATP binding cassette subfamily G member 2 (JR blood group),0.27338783562164437,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PRKAB1,protein kinase AMP-activated non-catalytic subunit beta 1,0.27315256373247926,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SPATA6L,spermatogenesis associated 6 like,0.27265665435561826,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,NCOA1,nuclear receptor coactivator 1,0.27255371435288234,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,SNRK,SNF related kinase,0.27183771629832926,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,APOC2,apolipoprotein C2,0.27173859195337086,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ITGA1,integrin subunit alpha 1,0.27148527951173124,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,PROK1,prokineticin 1,0.27069967084116153,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,CELF2,CUGBP Elav-like family member 2,0.2706744920645454,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,MPPED1,metallophosphoesterase domain containing 1,0.27056864427658345,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,BCL11A,BCL11 transcription factor A,0.2703354487129278,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,KLHDC10,kelch domain containing 10,0.2693520665896375,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,ZNF285,zinc finger protein 285,0.26924774291069314,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,NYNRIN,NYN domain and retroviral integrase containing,0.26712771662938434,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,TRIO,trio Rho guanine nucleotide exchange factor,0.267099326071814,OpenTargets
+HP_0003124,Hypercholesterolemia,高胆固醇血症,AFF1,ALF transcription elongation factor 1,0.26630783574476447,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LDLR,low density lipoprotein receptor,0.9123440841271856,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PCSK9,proprotein convertase subtilisin/kexin type 9,0.8933766593524655,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOB,apolipoprotein B,0.8646207140701108,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LDLRAP1,low density lipoprotein receptor adaptor protein 1,0.8027245033861294,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HMGCR,3-hydroxy-3-methylglutaryl-CoA reductase,0.7097237512631577,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOE,apolipoprotein E,0.6542045802268249,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,NPC1L1,NPC1 like intracellular cholesterol transporter 1,0.6403998957254947,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ABCG8,ATP binding cassette subfamily G member 8,0.612900005399366,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ABCG5,ATP binding cassette subfamily G member 5,0.6123440791014395,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ANGPTL3,angiopoietin like 3,0.5823545769483126,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,MIR6886,microRNA 6886,0.5650031676055957,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,MTTP,microsomal triglyceride transfer protein,0.5474353533756364,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ACLY,ATP citrate lyase,0.5322830238769077,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,P4HB,prolyl 4-hydroxylase subunit beta,0.5300627497806842,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,GHR,growth hormone receptor,0.5101180566677589,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SPC24,SPC24 component of NDC80 kinetochore complex,0.509266920954709,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SORT1,sortilin 1,0.5018219671901595,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOA5,apolipoprotein A5,0.49535633744152063,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CELSR2,cadherin EGF LAG seven-pass G-type receptor 2,0.4908628790135347,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,DHPS,deoxyhypusine synthase,0.4608334017780077,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LPA,lipoprotein(a),0.4473515806801523,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,INPP4B,inositol polyphosphate-4-phosphatase type II B,0.4157773365202895,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PIP5K1B,phosphatidylinositol-4-phosphate 5-kinase type 1 beta,0.4157773365202895,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SAMD8,sterile alpha motif domain containing 8,0.4157773365202895,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CYP7A1,cytochrome P450 family 7 subfamily A member 1,0.3901367123948878,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TRIB1,tribbles pseudokinase 1,0.3893100953236722,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LPL,lipoprotein lipase,0.38488984507073887,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LIPA,"lipase A, lysosomal acid type",0.3812344915379252,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CACNA1C,calcium voltage-gated channel subunit alpha1 C,0.3784978165782436,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CETP,cholesteryl ester transfer protein,0.37468627039450275,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CACNA1S,calcium voltage-gated channel subunit alpha1 S,0.36994943453938645,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CACNA1D,calcium voltage-gated channel subunit alpha1 D,0.3695798546847018,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CACNA1F,calcium voltage-gated channel subunit alpha1 F,0.3695798546847018,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HP,haptoglobin,0.3629690311140632,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ABO,"ABO, alpha 1-3-N-acetylgalactosaminyltransferase and alpha 1-3-galactosyltransferase",0.361624482048979,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HGFAC,HGF activator,0.36058655961152347,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TIMD4,T cell immunoglobulin and mucin domain containing 4,0.3571142014494723,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HNF1A,HNF1 homeobox A,0.3563399863332009,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOA2,apolipoprotein A2,0.35197346896328957,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ABCA8,ATP binding cassette subfamily A member 8,0.3519243787749732,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LACTB,lactamase beta,0.351038987963375,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PLEKHA5,pleckstrin homology domain containing A5,0.3434390095880344,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,IKBKG,inhibitor of nuclear factor kappa B kinase regulatory subunit gamma,0.3418613655833491,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,AGPAT5,1-acylglycerol-3-phosphate O-acyltransferase 5,0.34088197896843464,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,G6PD,glucose-6-phosphate dehydrogenase,0.3408450209829662,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,FFAR1,free fatty acid receptor 1,0.3405382697035779,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CYP3A4,cytochrome P450 family 3 subfamily A member 4,0.3385095721061308,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ST3GAL4,"ST3 beta-galactoside alpha-2,3-sialyltransferase 4",0.33808631138500556,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SQLE,squalene epoxidase,0.33808620688612984,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ABCA5,ATP binding cassette subfamily A member 5,0.3344697684896551,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,DNAH11,dynein axonemal heavy chain 11,0.33327206810915055,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,MBTPS2,"membrane bound transcription factor peptidase, site 2",0.33299144907091627,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,RPS27L,ribosomal protein S27 like,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,B3GALT1,"beta-1,3-galactosyltransferase 1",0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,AGK,acylglycerol kinase,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CCKBR,cholecystokinin B receptor,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,INPP5F,inositol polyphosphate-5-phosphatase F,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,NAPEPLD,N-acyl phosphatidylethanolamine phospholipase D,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PLCB4,phospholipase C beta 4,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,OXSM,"3-oxoacyl-ACP synthase, mitochondrial",0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ST6GALNAC5,"ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 5",0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PHYHD1,phytanoyl-CoA dioxygenase domain containing 1,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ITPR2,"inositol 1,4,5-trisphosphate receptor type 2",0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ESCO2,establishment of sister chromatid cohesion N-acetyltransferase 2,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,AGMO,alkylglycerol monooxygenase,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,BPNT1,"3'(2'), 5'-bisphosphate nucleotidase 1",0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PLEKHA3,pleckstrin homology domain containing A3,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SPTLC2,serine palmitoyltransferase long chain base subunit 2,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,OCRL,OCRL inositol polyphosphate-5-phosphatase,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,FNTA,"farnesyltransferase, CAAX box, subunit alpha",0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ATP8A1,ATPase phospholipid transporting 8A1,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,RCHY1,ring finger and CHY zinc finger domain containing 1,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PLA1A,phospholipase A1 member A,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,DGKG,diacylglycerol kinase gamma,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,DGKH,diacylglycerol kinase eta,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HACL1,2-hydroxyacyl-CoA lyase 1,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,RBP3,retinol binding protein 3,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,UGGT1,UDP-glucose glycoprotein glucosyltransferase 1,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SPTY2D1,SPT2 chromatin protein domain containing 1,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,MIB1,MIB E3 ubiquitin protein ligase 1,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SLC27A2,solute carrier family 27 member 2,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PIBF1,progesterone immunomodulatory binding factor 1,0.3326218692162316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CACNA1A,calcium voltage-gated channel subunit alpha1 A,0.3283424970898141,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,EDNRA,endothelin receptor type A,0.3260272345227914,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TM6SF2,transmembrane 6 superfamily member 2,0.3204473649774377,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ZPR1,ZPR1 zinc finger,0.30573218301956717,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOC3,apolipoprotein C3,0.29816467567201405,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,GCKR,glucokinase regulator,0.2963842259226854,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,THRB,thyroid hormone receptor beta,0.2877065951703137,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SMARCA4,SWI/SNF related BAF chromatin remodeling complex subunit ATPase 4,0.28364773375145713,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ACTL9,actin like 9,0.2830195658347682,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HPR,haptoglobin-related protein,0.27844116437454247,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,FGF21,fibroblast growth factor 21,0.27602577924233485,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,STAP1,signal transducing adaptor family member 1,0.2712151336821794,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SUPT4H1,"SPT4 homolog, DSIF elongation factor subunit",0.26149463613470736,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TENM3,teneurin transmembrane protein 3,0.25521736666335426,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,FADS2,fatty acid desaturase 2,0.24291028147698718,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PSRC1,proline and serine rich coiled-coil 1,0.2417509238559219,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,EPHX2,epoxide hydrolase 2,0.23811530668373249,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CDKN2B,cyclin dependent kinase inhibitor 2B,0.23756306807943514,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ATRAID,all-trans retinoic acid induced differentiation factor,0.22403335269523159,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TDRD15,tudor domain containing 15,0.21674672179576873,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ADAMTS7,ADAM metallopeptidase with thrombospondin type 1 motif 7,0.21220479079728577,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,NFE2L1,NFE2 like bZIP transcription factor 1,0.19930966649564502,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PLEKHO2,pleckstrin homology domain containing O2,0.19330517811863795,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ABCA1,ATP binding cassette subfamily A member 1,0.19314394452106884,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PLG,plasminogen,0.19144369538254075,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,COPZ2,coat protein complex I subunit zeta 2,0.18070973192468384,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CTSH,cathepsin H,0.17370494326418603,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOC4,apolipoprotein C4,0.1704745706963244,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,INSIG2,insulin induced gene 2,0.16515048253144776,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,OR1M1,olfactory receptor family 1 subfamily M member 1,0.16404519276574392,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ADAMTS3,ADAM metallopeptidase with thrombospondin type 1 motif 3,0.16156726410797428,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CDKN2A,cyclin dependent kinase inhibitor 2A,0.15327388641733092,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOC1,apolipoprotein C1,0.14956656789232245,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PPP1R17,protein phosphatase 1 regulatory subunit 17,0.14898687891977042,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,AMPD1,adenosine monophosphate deaminase 1,0.1478319418738807,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PDE1C,phosphodiesterase 1C,0.1478319418738807,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,DNM2,dynamin 2,0.14646691684492025,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,NOS3,nitric oxide synthase 3,0.14201381996614407,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,FDFT1,farnesyl-diphosphate farnesyltransferase 1,0.13344934721596405,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ZDHHC18,zDHHC palmitoyltransferase 18,0.1273332918392304,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ILF3,interleukin enhancer binding factor 3,0.12281348114987498,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,MEFV,"MEFV innate immunity regulator, pyrin",0.11826555349910459,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOA1,apolipoprotein A1,0.11820809212041938,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOC2,apolipoprotein C2,0.11503180623919035,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,NFILZ,NFIL3 like basic leucine zipper,0.11353043567370621,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ADGRE5,adhesion G protein-coupled receptor E5,0.11310329586076741,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,UBE2W,ubiquitin conjugating enzyme E2 W,0.11267365957928645,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,DCTD,dCMP deaminase,0.11246994939839608,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,RGL3,ral guanine nucleotide dissociation stimulator like 3,0.11070650019333093,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,OR2Z1,olfactory receptor family 2 subfamily Z member 1,0.11030022807628433,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,MAFB,MAF bZIP transcription factor B,0.1081390063205316,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ASXL1,ASXL transcriptional regulator 1,0.10805643407673268,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TSPOAP1,TSPO associated protein 1,0.10716678797775629,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ZNF562,zinc finger protein 562,0.10587971902493057,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SCARB1,scavenger receptor class B member 1,0.1049678235208237,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,RTL9,retrotransposon Gag like 9,0.10452984532260827,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HNF4A,hepatocyte nuclear factor 4 alpha,0.09945078481857533,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOA4,apolipoprotein A4,0.09883758448469439,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LIPG,"lipase G, endothelial type",0.09684936069202625,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PAX6,paired box 6,0.09554864903331185,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,FOXE3,forkhead box E3,0.09510739005397979,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOF,apolipoprotein F,0.09206568837225007,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PPIP5K2,diphosphoinositol pentakisphosphate kinase 2,0.09171612870486032,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SREBF2,sterol regulatory element binding transcription factor 2,0.09162216659364551,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,APOC4-APOC2,APOC4-APOC2 readthrough (NMD candidate),0.09151449884840829,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TNFSF4,TNF superfamily member 4,0.09106385926160519,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LCAT,lecithin-cholesterol acyltransferase,0.09045097815572854,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ECHDC1,ethylmalonyl-CoA decarboxylase 1,0.08947097411307584,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LIPC,"lipase C, hepatic type",0.08859270348518977,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,GPIHBP1,glycosylphosphatidylinositol anchored high density lipoprotein binding protein 1,0.08775458702347591,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,FOXC1,forkhead box C1,0.08697110226000421,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TCHP,trichoplein keratin filament binding,0.08659465587266546,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,EIF3F,eukaryotic translation initiation factor 3 subunit F,0.0863165987815754,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LRP6,LDL receptor related protein 6,0.08621211169707804,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,GFPT1,glutamine--fructose-6-phosphate transaminase 1,0.08578350447984968,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CHRNA7,cholinergic receptor nicotinic alpha 7 subunit,0.0853472996434724,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LIPE,"lipase E, hormone sensitive type",0.08493983905837875,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PTPN23,protein tyrosine phosphatase non-receptor type 23,0.08434147780284092,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,RBL2,RB transcriptional corepressor like 2,0.08362500619010634,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,NOS1,nitric oxide synthase 1,0.08349051850309601,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,VLDLR,very low density lipoprotein receptor,0.08343476041228343,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PHF8,PHD finger protein 8,0.083251466302852,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HPN,hepsin,0.0831761356332645,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A2,cancer/testis antigen family 45 member A2,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A1,cancer/testis antigen family 45 member A1,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A9,cancer/testis antigen family 45 member A9,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SAGE1,sarcoma antigen 1,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A5,cancer/testis antigen family 45 member A5,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A6,cancer/testis antigen family 45 member A6,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A3,cancer/testis antigen family 45 member A3,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A10,cancer/testis antigen family 45 member A10,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A7,cancer/testis antigen family 45 member A7,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,CT45A8,cancer/testis antigen family 45 member A8,0.0831288445068432,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SGO1,shugoshin 1,0.08308117764682348,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,AWAT2,acyl-CoA wax alcohol acyltransferase 2,0.08304936087768974,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,MAP3K1,mitogen-activated protein kinase kinase kinase 1,0.0828522228939576,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TTLL4,tubulin tyrosine ligase like 4,0.08281355871438201,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ZEB1,zinc finger E-box binding homeobox 1,0.08253673706430945,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,AP2A2,adaptor related protein complex 2 subunit alpha 2,0.08237522384894873,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SLCO1B1,solute carrier organic anion transporter family member 1B1,0.08236622183884774,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,SERPINB2,serpin family B member 2,0.08233842069353511,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ARF3,ARF GTPase 3,0.08228653168193739,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,NR1H4,nuclear receptor subfamily 1 group H member 4,0.08198195408731786,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PDZK1,PDZ domain containing 1,0.08195516856082806,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,FAR2,fatty acyl-CoA reductase 2,0.08168236053825007,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,VEGFA,vascular endothelial growth factor A,0.08153724538163282,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,COL18A1,collagen type XVIII alpha 1 chain,0.0814644207012914,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,COL8A2,collagen type VIII alpha 2 chain,0.0814353109184676,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ENTR1,endosome associated trafficking regulator 1,0.08141663104575186,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,LEP,leptin,0.08124568910350415,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,KIF13B,kinesin family member 13B,0.0812064823999223,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ADAM17,ADAM metallopeptidase domain 17,0.08117352144853415,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,TXNIP,thioredoxin interacting protein,0.08099496182296874,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,PDZK1P1,PDZ domain containing 1 pseudogene 1,0.08098117165212773,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,HSF4,heat shock transcription factor 4,0.0809288370152102,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,RALGAPA2,Ral GTPase activating protein catalytic subunit alpha 2,0.08090876878199402,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ZC3H13,zinc finger CCCH-type containing 13,0.08089811050962924,OpenTargets
+MONDO_0005439,Familial hypercholesterolemia,家族性高胆固醇血症,ALDOC,"aldolase, fructose-bisphosphate C",0.08087324599829458,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,LDLR,low density lipoprotein receptor,0.6880955257085029,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PCSK9,proprotein convertase subtilisin/kexin type 9,0.6858606980839185,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ABCG8,ATP binding cassette subfamily G member 8,0.6101571006806096,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,APOE,apolipoprotein E,0.5998752231799331,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,HMGCR,3-hydroxy-3-methylglutaryl-CoA reductase,0.5944102826005748,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SORT1,sortilin 1,0.5812190649344839,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CETP,cholesteryl ester transfer protein,0.5770395749511328,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,LPA,lipoprotein(a),0.5761559679392138,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SH2B3,SH2B adaptor protein 3,0.5755486599870845,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,EDNRA,endothelin receptor type A,0.5727166204073895,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,LPL,lipoprotein lipase,0.5707575451583055,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ABCG5,ATP binding cassette subfamily G member 5,0.5600693852084764,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GRIN1,glutamate ionotropic receptor NMDA type subunit 1,0.5600232643393044,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CELSR2,cadherin EGF LAG seven-pass G-type receptor 2,0.5596161719558425,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GRIN2D,glutamate ionotropic receptor NMDA type subunit 2D,0.5594226970754417,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GRIN2A,glutamate ionotropic receptor NMDA type subunit 2A,0.5590993147025926,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GRIN2B,glutamate ionotropic receptor NMDA type subunit 2B,0.5587297348479079,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GRIN3A,glutamate ionotropic receptor NMDA type subunit 3A,0.5587297348479079,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GRIN2C,glutamate ionotropic receptor NMDA type subunit 2C,0.5587297348479079,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GRIN3B,glutamate ionotropic receptor NMDA type subunit 3B,0.5587297348479079,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ANGPTL4,angiopoietin like 4,0.5582309250692451,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FES,"FES proto-oncogene, tyrosine kinase",0.5572843414929438,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,HNF1A,HNF1 homeobox A,0.5519055128929806,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,JCAD,junctional cadherin 5 associated,0.5500507835290849,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ADAMTS7,ADAM metallopeptidase with thrombospondin type 1 motif 7,0.5393735971640673,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,HHIPL1,HHIP like 1,0.5344583100988118,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZC3HC1,zinc finger C3HC-type containing 1,0.530203209336155,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PHACTR1,phosphatase and actin regulator 1,0.5299507355994434,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CDKN2A,cyclin dependent kinase inhibitor 2A,0.5279097127072897,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,COL4A1,collagen type IV alpha 1 chain,0.5270814150060668,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CDH13,cadherin 13,0.5228982560011026,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TGFB1,transforming growth factor beta 1,0.5184121774338182,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,COL4A2,collagen type IV alpha 2 chain,0.5149753613609,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FN1,fibronectin 1,0.5139375134581468,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ADRB1,adrenoceptor beta 1,0.5138308757499,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SMOC1,SPARC related modular calcium binding 1,0.5123481090859655,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TCF7L2,transcription factor 7 like 2,0.508693093636407,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,IL6,interleukin 6,0.5085058440653505,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,IL6R,interleukin 6 receptor,0.5067377956215137,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SMAD3,SMAD family member 3,0.5030844549217602,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FTO,FTO alpha-ketoglutarate dependent dioxygenase,0.5020646950852954,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TCF21,transcription factor 21,0.5006346926848936,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ACLY,ATP citrate lyase,0.49854720961399873,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CDKN2B,cyclin dependent kinase inhibitor 2B,0.49699864851341113,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,REST,RE1 silencing transcription factor,0.4952518987576176,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,NPC1L1,NPC1 like intracellular cholesterol transporter 1,0.4952308895043412,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TWIST1,twist family bHLH transcription factor 1,0.49304361080374054,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SLC22A1,solute carrier family 22 member 1,0.4920853377853796,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ABCA1,ATP binding cassette subfamily A member 1,0.48781083010122356,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CDKN1A,cyclin dependent kinase inhibitor 1A,0.4866427671696646,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ABO,"ABO, alpha 1-3-N-acetylgalactosaminyltransferase and alpha 1-3-galactosyltransferase",0.48372437878482905,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PLPP3,phospholipid phosphatase 3,0.48305148284878663,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SCARB1,scavenger receptor class B member 1,0.48233062594083626,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,APOB,apolipoprotein B,0.4802929714139186,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ARHGAP42,Rho GTPase activating protein 42,0.4767679624727539,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GUCY1A1,guanylate cyclase 1 soluble subunit alpha 1,0.4717219017909749,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ADRB2,adrenoceptor beta 2,0.4708663778459123,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,APOA5,apolipoprotein A5,0.46844131772480685,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,RAB23,"RAB23, member RAS oncogene family",0.46713420452658044,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,WWP2,WW domain containing E3 ubiquitin protein ligase 2,0.46677339258332146,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,LIPA,"lipase A, lysosomal acid type",0.466573526929672,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MIA3,MIA SH3 domain ER export factor 3,0.4656487445003414,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SERPINA1,serpin family A member 1,0.46527612536869356,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SMAD7,SMAD family member 7,0.46417630520362896,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SERPINH1,serpin family H member 1,0.46399184917478475,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SLC22A3,solute carrier family 22 member 3,0.46056001200828306,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PRKCE,protein kinase C epsilon,0.4438099135380462,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TRIB1,tribbles pseudokinase 1,0.4430146856323015,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CTAGE1,cutaneous T cell lymphoma-associated antigen 1,0.4418704965513617,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CHRNA5,cholinergic receptor nicotinic alpha 5 subunit,0.43701997223875927,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TNS1,tensin 1,0.4363936447972281,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SLC2A12,solute carrier family 2 member 12,0.4343611870982655,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PCCB,propionyl-CoA carboxylase subunit beta,0.42820842426024375,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FURIN,"furin, paired basic amino acid cleaving enzyme",0.4232330305601078,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TBX5,T-box transcription factor 5,0.42124522837971795,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PRDM16,PR/SET domain 16,0.41766649507010606,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FHL1,four and a half LIM domains 1,0.4151692002865883,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PLD5,phospholipase D family member 5,0.41401005382996303,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,BEGAIN,brain enriched guanylate kinase associated,0.4135513449341516,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,HTRA1,HtrA serine peptidase 1,0.4123224879501425,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,HDGFL1,HDGF like 1,0.40994414823311015,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,KCNK5,potassium two pore domain channel subfamily K member 5,0.4092995069687075,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ATP1B1,ATPase Na+/K+ transporting subunit beta 1,0.4048726622636303,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MAP3K4,mitogen-activated protein kinase kinase kinase 4,0.4041053567565876,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,POLR2C,RNA polymerase II subunit C,0.4022474727460294,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SEMA5A,semaphorin 5A,0.4005362786382242,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZNF652,zinc finger protein 652,0.3978409721878904,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,DDI1,DDI proteasomal shuttling factor 1,0.39678695577176654,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MAP1S,microtubule associated protein 1S,0.3940183533620262,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MTAP,methylthioadenosine phosphorylase,0.39388976472349174,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MMP12,matrix metallopeptidase 12,0.38823360201259877,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PDE3A,phosphodiesterase 3A,0.387358004281915,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,STN1,STN1 subunit of CST complex,0.3869203081375974,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CCM2,CCM2 scaffold protein,0.3860458337469028,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PLG,plasminogen,0.3838852158939085,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MRAS,muscle RAS oncogene homolog,0.3825657717407731,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,UBASH3B,ubiquitin associated and SH3 domain containing B,0.38066338779272463,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PECAM1,platelet and endothelial cell adhesion molecule 1,0.37842628496358127,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,APOC1,apolipoprotein C1,0.37609643747410226,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,LIPC,"lipase C, hepatic type",0.37575650128993143,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ARHGAP15,Rho GTPase activating protein 15,0.37429682571120665,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,INPP5B,inositol polyphosphate-5-phosphatase B,0.37421394892109444,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SOS2,SOS Ras/Rho guanine nucleotide exchange factor 2,0.3727754261681146,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ATP2B1,ATPase plasma membrane Ca2+ transporting 1,0.3699251110726193,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PPARG,peroxisome proliferator activated receptor gamma,0.36690390724435257,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,DOCK5,dedicator of cytokinesis 5,0.36666146671076194,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CTRB1,chymotrypsinogen B1,0.36632972180568085,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PLAU,"plasminogen activator, urokinase",0.366242075758829,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PALLD,"palladin, cytoskeletal associated protein",0.362353764863711,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TSPAN14,tetraspanin 14,0.3620628197259957,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,UMPS,uridine monophosphate synthetase,0.36147072457831414,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZEB2,zinc finger E-box binding homeobox 2,0.35886853098183,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,LRP1,LDL receptor related protein 1,0.35742499180289317,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ITGB5,integrin subunit beta 5,0.3574160311224159,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SLC16A9,solute carrier family 16 member 9,0.35683926154488266,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PDGFD,platelet derived growth factor D,0.35665698389812217,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MMP3,matrix metallopeptidase 3,0.35543024864394984,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,IGF2R,insulin like growth factor 2 receptor,0.3546747155211897,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PML,PML nuclear body scaffold,0.35449302601436183,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,AGTR1,angiotensin II receptor type 1,0.3544706282288345,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GALNT2,polypeptide N-acetylgalactosaminyltransferase 2,0.35327327093626,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,WNT3,Wnt family member 3,0.35160277461605977,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TSHZ3,teashirt zinc finger homeobox 3,0.35121214641565424,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MASP1,MBL associated serine protease 1,0.3511380756205741,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CHRNA4,cholinergic receptor nicotinic alpha 4 subunit,0.35075759569621023,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MCF2L,MCF.2 cell line derived transforming sequence like,0.34996334002681173,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZFHX3,zinc finger homeobox 3,0.3493797685473084,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GLP1R,glucagon like peptide 1 receptor,0.34878009583186864,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,AFAP1,actin filament associated protein 1,0.345231030463835,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MPDZ,multiple PDZ domain crumbs cell polarity complex component,0.3439507678747043,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SLC5A2,solute carrier family 5 member 2,0.3432519193789809,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SVEP1,"sushi, von Willebrand factor type A, EGF and pentraxin domain containing 1",0.3426666855057316,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,LOXL4,lysyl oxidase like 4,0.3409042491070703,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MMP14,matrix metallopeptidase 14,0.33996001997865793,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PRIM1,DNA primase subunit 1,0.33954307213161994,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ADAM19,ADAM metallopeptidase domain 19,0.33894279071185646,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CXCL12,C-X-C motif chemokine ligand 12,0.33790243350066484,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CNTNAP2,contactin associated protein 2,0.3373301759814294,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ST3GAL1,"ST3 beta-galactoside alpha-2,3-sialyltransferase 1",0.3373155103904126,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FBN2,fibrillin 2,0.33639041614369825,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GRHL2,grainyhead like transcription factor 2,0.3319211511324677,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TENT5A,terminal nucleotidyltransferase 5A,0.3314787566079822,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MYO9B,myosin IXB,0.33051942705014514,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GMDS,"GDP-mannose 4,6-dehydratase",0.32958403990459095,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ARHGEF26,Rho guanine nucleotide exchange factor 26,0.3279677178382685,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CRTAC1,cartilage acidic protein 1,0.3276517647346093,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,HHAT,hedgehog acyltransferase,0.32690741725978995,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CTRB2,chymotrypsinogen B2,0.32676005176191225,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,NFAT5,nuclear factor of activated T cells 5,0.32438155644059163,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FGD5,"FYVE, RhoGEF and PH domain containing 5",0.32371252137383993,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FKBP1A,FKBP prolyl isomerase 1A,0.3233823728491141,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,DRD1,dopamine receptor D1,0.3226429324062983,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CYP4V2,cytochrome P450 family 4 subfamily V member 2,0.32123868454262894,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,IGF2BP1,insulin like growth factor 2 mRNA binding protein 1,0.32093662549974256,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CYTL1,cytokine like 1,0.3202168066276666,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZNF827,zinc finger protein 827,0.3195102713188524,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PID1,phosphotyrosine interaction domain containing 1,0.31886288157556,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,DOCK9,dedicator of cytokinesis 9,0.3186989767715461,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SLITRK1,SLIT and NTRK like family member 1,0.3182668296615798,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZNF479,zinc finger protein 479,0.31736433683639487,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CUX1,cut like homeobox 1,0.3173280235510403,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,REN,renin,0.31580301657657306,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,DOK7,docking protein 7,0.31563768515771967,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CDC123,cell division cycle 123,0.31549903667126133,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PGR,progesterone receptor,0.3154794209620354,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,GUCY1B1,guanylate cyclase 1 soluble subunit beta 1,0.3153516743248035,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZNF32,zinc finger protein 32,0.3145957245017124,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MFGE8,milk fat globule EGF and factor V/VIII domain containing,0.3138434618209628,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZC3H15,zinc finger CCCH-type containing 15,0.31364199725961067,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,DCLRE1B,DNA cross-link repair 1B,0.31304183803015917,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ADAMTS9,ADAM metallopeptidase with thrombospondin type 1 motif 9,0.31150067829387285,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,KIF1A,kinesin family member 1A,0.31149997286713516,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,LRATD2,LRAT domain containing 2,0.3114344595848461,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,OPRM1,opioid receptor mu 1,0.31129098681835365,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MAML3,mastermind like transcriptional coactivator 3,0.310411183529402,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,WNT2,Wnt family member 2,0.30911987381814143,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,NR3C1,nuclear receptor subfamily 3 group C member 1,0.3085384390045916,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,FLT1,fms related receptor tyrosine kinase 1,0.30624835426968894,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PSRC1,proline and serine rich coiled-coil 1,0.3049154910307675,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MYH11,myosin heavy chain 11,0.3048139917883378,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,HOPX,HOP homeobox,0.30465057462388856,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ST3GAL4,"ST3 beta-galactoside alpha-2,3-sialyltransferase 4",0.30457571446669623,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,SLC28A3,solute carrier family 28 member 3,0.3045412903624777,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,OSR1,odd-skipped related transcription factor 1,0.3025159141876801,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MAFB,MAF bZIP transcription factor B,0.30140972261292015,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TTC29,tetratricopeptide repeat domain 29,0.30091736797222607,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ABR,ABR activator of RhoGEF and GTPase,0.30022468319446566,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,IRAG1,"inositol 1,4,5-triphosphate receptor associated 1",0.29932119907886273,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PLTP,phospholipid transfer protein,0.2984835375948612,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ACE,angiotensin I converting enzyme,0.2984108564702569,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,BTBD16,BTB domain containing 16,0.29811816902762894,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TMEM41B,transmembrane protein 41B,0.29795783551256083,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,MYT1,myelin transcription factor 1,0.2977237015273095,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,WNT9B,Wnt family member 9B,0.29709890219120855,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,ZBTB46,zinc finger and BTB domain containing 46,0.29687474006403675,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TIAM1,TIAM Rac1 associated GEF 1,0.2966159463807264,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,TCF7L1,transcription factor 7 like 1,0.29564361576880416,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,CDON,"cell adhesion associated, oncogene regulated",0.29493846200186435,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PTGS2,prostaglandin-endoperoxide synthase 2,0.2930611149656187,OpenTargets
+MONDO_0005311,Atherosclerosis,动脉粥样硬化,PPL,periplakin,0.29219439371931955,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,APOE,apolipoprotein E,0.7847431549762712,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,LDLR,low density lipoprotein receptor,0.7644106180193571,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,GUCY1A1,guanylate cyclase 1 soluble subunit alpha 1,0.7374511552587268,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PCSK9,proprotein convertase subtilisin/kexin type 9,0.7372044215577419,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HMGCR,3-hydroxy-3-methylglutaryl-CoA reductase,0.7230943258635855,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,LRP6,LDL receptor related protein 6,0.7007106650123923,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,GUCY1B1,guanylate cyclase 1 soluble subunit beta 1,0.6911565949315539,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,GUCY1A2,guanylate cyclase 1 soluble subunit alpha 2,0.6911460852572078,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE3A,phosphodiesterase 3A,0.6782946202190312,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE5A,phosphodiesterase 5A,0.6723363741422376,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,APOB,apolipoprotein B,0.672061761211238,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CETP,cholesteryl ester transfer protein,0.6709601272246658,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,LPL,lipoprotein lipase,0.6559421167696583,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE1A,phosphodiesterase 1A,0.62766189715035,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SORT1,sortilin 1,0.6227546646291345,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBA3C,tubulin alpha 3c,0.6215039445437329,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CACNA1C,calcium voltage-gated channel subunit alpha1 C,0.618876613465804,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SH2B3,SH2B adaptor protein 3,0.61310251959501,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,APOA5,apolipoprotein A5,0.6120620095171441,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ABCA1,ATP binding cassette subfamily A member 1,0.609940029749061,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HNF1A,HNF1 homeobox A,0.6097524184645272,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CACNA1D,calcium voltage-gated channel subunit alpha1 D,0.6073809254352454,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,IL6R,interleukin 6 receptor,0.6070159889801413,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CACNA1S,calcium voltage-gated channel subunit alpha1 S,0.6062259883893557,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CACNA1F,calcium voltage-gated channel subunit alpha1 F,0.6062259883893557,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,MEF2A,myocyte enhancer factor 2A,0.6061660112003564,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE4B,phosphodiesterase 4B,0.6039702425531241,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,P2RY12,purinergic receptor P2Y12,0.6027089345295499,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ACE,angiotensin I converting enzyme,0.6025588430060667,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CELSR2,cadherin EGF LAG seven-pass G-type receptor 2,0.6002799625959206,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FES,"FES proto-oncogene, tyrosine kinase",0.5985536568981713,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PTGS2,prostaglandin-endoperoxide synthase 2,0.597985390635923,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FN1,fibronectin 1,0.5972416147188522,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,EDNRA,endothelin receptor type A,0.5944849458659505,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,LPA,lipoprotein(a),0.5942201029661476,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TGFB1,transforming growth factor beta 1,0.5909671294486366,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ANGPTL4,angiopoietin like 4,0.5903090408965147,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ZC3HC1,zinc finger C3HC-type containing 1,0.5901119729306288,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ADAMTS7,ADAM metallopeptidase with thrombospondin type 1 motif 7,0.5899054079872039,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PTGS1,prostaglandin-endoperoxide synthase 1,0.5892170355574862,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,JCAD,junctional cadherin 5 associated,0.5890615867044925,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FLT1,fms related receptor tyrosine kinase 1,0.5824268164215344,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SMAD3,SMAD family member 3,0.580838158979477,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FGF5,fibroblast growth factor 5,0.5805307234289184,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FURIN,"furin, paired basic amino acid cleaving enzyme",0.5793841675837129,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SCARB1,scavenger receptor class B member 1,0.5788198736758515,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,APOC3,apolipoprotein C3,0.5768638425288083,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HP,haptoglobin,0.57648567764486,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CDH13,cadherin 13,0.5720968837391163,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SERPINA1,serpin family A member 1,0.5701462565726885,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,LIPC,"lipase C, hepatic type",0.5701292834771224,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,COL4A1,collagen type IV alpha 1 chain,0.5697445616373473,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FTO,FTO alpha-ketoglutarate dependent dioxygenase,0.569636258077075,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ITGB5,integrin subunit beta 5,0.5686142348941454,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,REST,RE1 silencing transcription factor,0.5682058291489246,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PHACTR1,phosphatase and actin regulator 1,0.5679066194960376,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PPARG,peroxisome proliferator activated receptor gamma,0.5669446495597675,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HHIPL1,HHIP like 1,0.5667302816667337,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,LIPA,"lipase A, lysosomal acid type",0.5653952546242355,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TCF21,transcription factor 21,0.5639406497662837,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ABCG8,ATP binding cassette subfamily G member 8,0.563645252279482,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,COL4A2,collagen type IV alpha 2 chain,0.562196195708332,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TNS1,tensin 1,0.5617949782198861,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE2A,phosphodiesterase 2A,0.5617669033399306,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SERPINH1,serpin family H member 1,0.5601132475212508,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,F10,coagulation factor X,0.5584470284879341,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PLPP3,phospholipid phosphatase 3,0.5553326182888308,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CDKN2A,cyclin dependent kinase inhibitor 2A,0.5530189345694349,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SEMA5A,semaphorin 5A,0.5525843860227961,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE8A,phosphodiesterase 8A,0.5522448502937104,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE4D,phosphodiesterase 4D,0.5508995350012231,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CTAGE1,cutaneous T cell lymphoma-associated antigen 1,0.5504763560955255,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE3B,phosphodiesterase 3B,0.5473169664668197,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PROCR,protein C receptor,0.5462341873784771,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB,tubulin beta class I,0.5460737399559105,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE9A,phosphodiesterase 9A,0.5444065251111776,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE6B,phosphodiesterase 6B,0.5435287729563014,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE4A,phosphodiesterase 4A,0.5435287729563014,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE1C,phosphodiesterase 1C,0.5434774424209285,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB2A,tubulin beta 2A class IIa,0.5433923354491023,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE7B,phosphodiesterase 7B,0.543343983028959,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE4C,phosphodiesterase 4C,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE7A,phosphodiesterase 7A,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE10A,phosphodiesterase 10A,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE6D,phosphodiesterase 6D,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE6A,phosphodiesterase 6A,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE6C,phosphodiesterase 6C,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE6G,phosphodiesterase 6G,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE8B,phosphodiesterase 8B,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE6H,phosphodiesterase 6H,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PDE1B,phosphodiesterase 1B,0.5429744031742744,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SLC22A3,solute carrier family 22 member 3,0.5427962159552757,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SLC29A1,solute carrier family 29 member 1 (Augustine blood group),0.5427228835509473,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ADRB1,adrenoceptor beta 1,0.5424919960010763,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TCF7L2,transcription factor 7 like 2,0.5415541210956869,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBA4A,tubulin alpha 4a,0.5391421671202282,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB6,tubulin beta 6 class V,0.5387725872655434,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB2B,tubulin beta 2B class IIb,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBA1A,tubulin alpha 1a,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB1,tubulin beta 1 class VI,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBA3E,tubulin alpha 3e,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBA1C,tubulin alpha 1c,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB8,tubulin beta 8 class VIII,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB4A,tubulin beta 4A class IVa,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB4B,tubulin beta 4B class IVb,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBB3,tubulin beta 3 class III,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TUBA1B,tubulin alpha 1b,0.5382182174835164,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ABO,"ABO, alpha 1-3-N-acetylgalactosaminyltransferase and alpha 1-3-galactosyltransferase",0.5366916946707903,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CDKN2B,cyclin dependent kinase inhibitor 2B,0.5360518625411335,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ARHGAP42,Rho GTPase activating protein 42,0.5359755914835798,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PRDM16,PR/SET domain 16,0.5355109236440894,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SLC22A1,solute carrier family 22 member 1,0.532730079208,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ABCG5,ATP binding cassette subfamily G member 5,0.5325608398267465,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PECAM1,platelet and endothelial cell adhesion molecule 1,0.5301658691529608,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ZEB2,zinc finger E-box binding homeobox 2,0.5282809389928987,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PRKCE,protein kinase C epsilon,0.5257628510449679,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TRIM5,tripartite motif containing 5,0.5247640608118656,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,MRAS,muscle RAS oncogene homolog,0.5232300004549977,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TWIST1,twist family bHLH transcription factor 1,0.5230590272228145,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FBN2,fibrillin 2,0.5191016671185599,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,MPDZ,multiple PDZ domain crumbs cell polarity complex component,0.5176393379363138,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CTRB1,chymotrypsinogen B1,0.51728063086823,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,DAB2IP,DAB2 interacting protein,0.5164833609786637,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FIGN,"fidgetin, microtubule severing factor",0.5148485340558306,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,UMPS,uridine monophosphate synthetase,0.5114748879269926,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HDGFL1,HDGF like 1,0.509403070693721,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SMAD7,SMAD family member 7,0.5093746730946072,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,MIA3,MIA SH3 domain ER export factor 3,0.5087568705538628,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ADRB2,adrenoceptor beta 2,0.5086798280291895,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,C1S,complement C1s,0.5075046239666939,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,RGL3,ral guanine nucleotide dissociation stimulator like 3,0.5069435123092721,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CDKN1A,cyclin dependent kinase inhibitor 1A,0.5052705620838368,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PID1,phosphotyrosine interaction domain containing 1,0.504058427064759,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PLG,plasminogen,0.5019451789738798,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,KCNK5,potassium two pore domain channel subfamily K member 5,0.5013989866486024,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TRIB1,tribbles pseudokinase 1,0.5010301745501973,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,IGF2R,insulin like growth factor 2 receptor,0.4994119922149731,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FOXC1,forkhead box C1,0.4992556991179977,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PNPLA3,"patatin like domain 3, 1-acylglycerol-3-phosphate O-acyltransferase ",0.49690998067678027,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ATP1B1,ATPase Na+/K+ transporting subunit beta 1,0.4959513125404469,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SLC2A12,solute carrier family 2 member 12,0.49579513274282067,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ATP2B1,ATPase plasma membrane Ca2+ transporting 1,0.4954775621581708,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PARP12,poly(ADP-ribose) polymerase family member 12,0.49446556674610126,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HMBS,hydroxymethylbilane synthase,0.4943184123600396,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,RAB23,"RAB23, member RAS oncogene family",0.4927875976813653,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TENT5A,terminal nucleotidyltransferase 5A,0.492068731055117,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,F2,"coagulation factor II, thrombin",0.4905721842078339,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TSPAN14,tetraspanin 14,0.4904813510081358,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,C1R,complement C1r,0.48642139163213466,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HTRA1,HtrA serine peptidase 1,0.4863502943504503,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PCCB,propionyl-CoA carboxylase subunit beta,0.4861442058080247,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HGFAC,HGF activator,0.48598342055389543,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ZNF652,zinc finger protein 652,0.4843156676474761,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SVEP1,"sushi, von Willebrand factor type A, EGF and pentraxin domain containing 1",0.4829898841622258,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,RAPH1,Ras association (RalGDS/AF-6) and pleckstrin homology domains 1,0.48273899828925043,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TBX2,T-box transcription factor 2,0.48192481983211855,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CTRB2,chymotrypsinogen B2,0.4786319230900123,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CDC123,cell division cycle 123,0.4785624780819277,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CELA2A,chymotrypsin like elastase 2A,0.4770351974342788,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,IRS1,insulin receptor substrate 1,0.4759766085874561,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ADAM19,ADAM metallopeptidase domain 19,0.4758011162353786,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,DOK7,docking protein 7,0.47468670900630233,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SWAP70,switching B cell complex subunit SWAP70,0.47412788103828746,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,MCF2L,MCF.2 cell line derived transforming sequence like,0.47385359597159776,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FGD5,"FYVE, RhoGEF and PH domain containing 5",0.4738396950275616,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,COL6A3,collagen type VI alpha 3 chain,0.4730438441872084,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FHL1,four and a half LIM domains 1,0.4729824483504779,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CYP4V2,cytochrome P450 family 4 subfamily V member 2,0.4712901292566633,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,TBX5,T-box transcription factor 5,0.471085798982923,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FER,FER tyrosine kinase,0.4695377069336825,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,FDX1,ferredoxin 1,0.46933774908937825,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,AGPAT4,1-acylglycerol-3-phosphate O-acyltransferase 4,0.4682459786175754,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ZFHX3,zinc finger homeobox 3,0.46812331672304924,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SEMA3C,semaphorin 3C,0.46805635193324235,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PALLD,"palladin, cytoskeletal associated protein",0.4678534863434109,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,AFAP1,actin filament associated protein 1,0.46741451827718716,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,NGF,nerve growth factor,0.467402425765059,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,WWP2,WW domain containing E3 ubiquitin protein ligase 2,0.4664536913956923,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PHB1,prohibitin 1,0.4634998891705306,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,CCM2,CCM2 scaffold protein,0.4624341988586427,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,MTAP,methylthioadenosine phosphorylase,0.4622287203046257,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,GALNT2,polypeptide N-acetylgalactosaminyltransferase 2,0.4610606757228567,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,DCLRE1B,DNA cross-link repair 1B,0.460660026384732,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,GMDS,"GDP-mannose 4,6-dehydratase",0.45877309433882213,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,LIPG,"lipase G, endothelial type",0.4576853558409939,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,HPR,haptoglobin-related protein,0.456480387397793,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,NAT2,N-acetyltransferase 2,0.4543586544441126,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ZNF827,zinc finger protein 827,0.45409423239529073,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,STN1,STN1 subunit of CST complex,0.45372925570441386,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,DOCK5,dedicator of cytokinesis 5,0.45355154219696203,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SHROOM3,shroom family member 3,0.45328659469559596,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,PLEKHG1,pleckstrin homology and RhoGEF domain containing G1,0.4529158916758246,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,IRX1,iroquois homeobox 1,0.4521913326475307,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,VEGFA,vascular endothelial growth factor A,0.4504316822364628,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ITGB3,integrin subunit beta 3,0.4500836640706181,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,MAP1S,microtubule associated protein 1S,0.4498484971930947,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,ITGA2B,integrin subunit alpha 2b,0.44883815505832075,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,SOS2,SOS Ras/Rho guanine nucleotide exchange factor 2,0.44571531583569296,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,MYH11,myosin heavy chain 11,0.44509803253770497,OpenTargets
+MONDO_0005010,Coronary artery disorder,冠状动脉疾病,INPP5B,inositol polyphosphate-5-phosphatase B,0.4424953496365692,OpenTargets

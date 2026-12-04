@@ -1,0 +1,227 @@
+{
+  "ligand": "GalNAc (N-acetyl-D-galactosamine, PDB CCD: NGA)",
+  "receptor": "ASGPR CRD, PDB 5JPV chain A (GAL site)",
+  "best_affinity_kcal_mol": -5.832,
+  "poses": [
+    {
+      "pose": 1,
+      "affinity_kcal_mol": -5.832,
+      "rmsd_lb": 0.0,
+      "rmsd_ub": 0.0
+    },
+    {
+      "pose": 2,
+      "affinity_kcal_mol": -5.117,
+      "rmsd_lb": 1.879,
+      "rmsd_ub": 1.973
+    },
+    {
+      "pose": 3,
+      "affinity_kcal_mol": -5.018,
+      "rmsd_lb": 1.924,
+      "rmsd_ub": 3.389
+    },
+    {
+      "pose": 4,
+      "affinity_kcal_mol": -4.938,
+      "rmsd_lb": 1.45,
+      "rmsd_ub": 1.628
+    },
+    {
+      "pose": 5,
+      "affinity_kcal_mol": -4.842,
+      "rmsd_lb": 2.07,
+      "rmsd_ub": 4.122
+    },
+    {
+      "pose": 6,
+      "affinity_kcal_mol": -4.811,
+      "rmsd_lb": 3.143,
+      "rmsd_ub": 4.114
+    },
+    {
+      "pose": 7,
+      "affinity_kcal_mol": -4.675,
+      "rmsd_lb": 1.611,
+      "rmsd_ub": 5.255
+    },
+    {
+      "pose": 8,
+      "affinity_kcal_mol": -4.671,
+      "rmsd_lb": 2.998,
+      "rmsd_ub": 4.048
+    },
+    {
+      "pose": 9,
+      "affinity_kcal_mol": -4.491,
+      "rmsd_lb": 2.838,
+      "rmsd_ub": 5.236
+    }
+  ],
+  "contact_residues": [
+    {
+      "chain": "A",
+      "resname": "GLU",
+      "resi": 252,
+      "min_dist": 2.783975035807613,
+      "ligand_atom": "O"
+    },
+    {
+      "chain": "A",
+      "resname": "ASN",
+      "resi": 264,
+      "min_dist": 2.838073466279546,
+      "ligand_atom": "O"
+    },
+    {
+      "chain": "A",
+      "resname": "ASP",
+      "resi": 241,
+      "min_dist": 2.842284116692065,
+      "ligand_atom": "O"
+    },
+    {
+      "chain": "A",
+      "resname": "GLN",
+      "resi": 239,
+      "min_dist": 2.945448352967676,
+      "ligand_atom": "O"
+    },
+    {
+      "chain": "A",
+      "resname": "HIS",
+      "resi": 256,
+      "min_dist": 3.198407416199507,
+      "ligand_atom": "O"
+    },
+    {
+      "chain": "A",
+      "resname": "ASP",
+      "resi": 266,
+      "min_dist": 3.4184982082780144,
+      "ligand_atom": "O"
+    },
+    {
+      "chain": "A",
+      "resname": "THR",
+      "resi": 258,
+      "min_dist": 3.507150552799237,
+      "ligand_atom": "O"
+    },
+    {
+      "chain": "A",
+      "resname": "ASN",
+      "resi": 208,
+      "min_dist": 3.579473844016744,
+      "ligand_atom": "C"
+    },
+    {
+      "chain": "A",
+      "resname": "ASP",
+      "resi": 265,
+      "min_dist": 3.5875976641758474,
+      "ligand_atom": "O"
+    },
+    {
+      "chain": "A",
+      "resname": "TRP",
+      "resi": 243,
+      "min_dist": 3.9587575070973977,
+      "ligand_atom": "C"
+    }
+  ],
+  "hbonds": [
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "OE1",
+      "residue": "GLU252",
+      "chain": "A",
+      "distance": 2.783975035807613
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "ND2",
+      "residue": "ASN264",
+      "chain": "A",
+      "distance": 2.838073466279546
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "OD1",
+      "residue": "ASP241",
+      "chain": "A",
+      "distance": 2.842284116692065
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "OE1",
+      "residue": "GLN239",
+      "chain": "A",
+      "distance": 2.945448352967676
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "OE2",
+      "residue": "GLU252",
+      "chain": "A",
+      "distance": 2.977818832635727
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "OD1",
+      "residue": "ASN264",
+      "chain": "A",
+      "distance": 3.056107491565047
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "NE2",
+      "residue": "GLN239",
+      "chain": "A",
+      "distance": 3.1016648755144383
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "OD2",
+      "residue": "ASP241",
+      "chain": "A",
+      "distance": 3.17904356686095
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "ND2",
+      "residue": "ASN264",
+      "chain": "A",
+      "distance": 3.2871315763139126
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "OD1",
+      "residue": "ASN264",
+      "chain": "A",
+      "distance": 3.3071880805300435
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "NE2",
+      "residue": "GLN239",
+      "chain": "A",
+      "distance": 3.316095746506725
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "OD1",
+      "residue": "ASP266",
+      "chain": "A",
+      "distance": 3.4184982082780144
+    },
+    {
+      "ligand_atom": "O",
+      "receptor_atom": "ND2",
+      "residue": "ASN264",
+      "chain": "A",
+      "distance": 3.422411722747571
+    }
+  ],
+  "center_distance_to_crystal_GAL_A": 2.9301255690615564
+}
