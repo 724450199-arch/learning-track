@@ -1,29 +1,86 @@
 # 写作AI模版
 
-> 用途：用户说“写英文文章 / 写英文论文 / 帮我出英文稿”时，优先调用本目录模板。  
-> 更新：2026-12-05
+> 用途：用户说“写英文/中文文章、论文、出稿”时调用本目录。
+> 更新：2026-12-06
 
-## 1. 外部参考（已记录）
+本目录只有 **两个模板**。
 
-- **Technion-Kishony-lab/data-to-paper**（MIT，836★，v1.1.22，NEJM AI 对应项目）
-  - GitHub：https://github.com/Technion-Kishony-lab/data-to-paper
-  - 论文：*Autonomous LLM-Driven Research — from Data to Human-Verifiable Research Papers*（NEJM AI, DOI: 10.1056/AIoa2400555）
-  - 定位：从**原始表格数据**出发，自动完成“探索→假设→统计分析→写作”全流程，产出可回溯的**英文论文**（data-chained）。
-  - 适用：表格数据 + 统计假设检验类研究。
-  - 不适用：中文论文；网络药理学多数据库拼装流水线（TCMSP/STRING/对接/MD 仍需自有脚本）；需要 OpenAI/Semantic Scholar API + pandoc + LaTeX。
+---
 
-## 2. 本仓库配套（数据驱动出稿）
+## 模板①　`英文论文模板.md`
 
-- `网络药理学/paper_generator/generate_paper.py`
-  - 输入：`summary.json`（+ 可选 CSV/figures）
-  - 输出：`manuscript_zh.md` / `manuscript_en.md`（可选 docx/pdf）
-  - 原则：**不编造数据**，缺失值标 `【待补】/[TBD]`
+**给人用的填空提纲**，不是代码。
 
-## 3. 使用规则（给 AI）
+- IMRaD 骨架：Title → Authors → Abstract → Introduction → Materials and Methods → Results → Discussion → Conclusion → Data/Code Availability → Conflicts of Interest
+- 每节都是 `[TBD]`，照着填；缺失事实一律留 `[TBD]`，不编数据、不编文献
+- 适合：手上只有主题、要点、零散结果的场合；或作为写作前的自查清单
 
-当用户提出“写英文文章/论文”时：
-1. 先确认**材料类型**：A) 有结构化数据/结果；B) 只有主题/要点；C) 要改写润色已有中文稿。
-2. A 类：优先用 `paper_generator` 生成英文骨架（`--lang en`），再润色；不得虚构数值。
-3. B/C 类：使用 `英文论文模板.md` 的 IMRaD 结构起草；事实/数据缺失处写 `[TBD]` 并向用户列清单。
-4. 默认输出：英文；除非用户要求，不擅自改成中文。
-5. 网络药理学英文稿：术语保持领域规范（e.g., hub targets, enrichment analysis, molecular docking, MM-PBSA, RMSD）。
+---
+
+## 模板②　`writing_engine/`
+
+**给机器用的写作引擎**，主要基于以下三个仓库的写作脚本重实现：
+
+| 来源 | 借鉴的部分 |
+|---|---|
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 分节写作循环、引用键校验、`pdflatex→bibtex→pdflatex` 编译修错流程 |
+| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | 同上 + LLM 评审回改、图表接入、页面控制 |
+| [HKUDS/AI-Researcher](https://github.com/HKUDS/AI-Researcher) | 分节 composer 思路、结构迭代、写作 checklist |
+
+**没有逐行复制**：AI-Scientist 为自定义许可（要求披露 AI 生成并附许可证），HKUDS 仓库无 LICENSE，故按 clean-room 方式重写，来源与许可写在 `writing_engine/PROVENANCE.md`。
+
+### 流程
+
+```
+results.json  →  分节草稿 / 外部 .tex  →  可选 LLM 改写
+              →  六类校验  →  LaTeX + Markdown 组装  →  docx / pdf
+```
+
+六类校验：数字可追溯、引用键存在、图片存在、占位符、过度断言、AI 披露。
+
+### 用法
+
+```powershell
+cd writing_engine
+python engine.py --results <results.json> --outdir <outdir> ^
+  --bib <refs.bib> --compile all --allow-tbd ^
+  [--author "..."] [--disclosure "..."]
+```
+
+`--compile` 取值：`md | docx | pdf | both | all`。本机无 LaTeX 引擎时 PDF 由 Word 导出。
+
+### 内部组成（不是另外的模板）
+
+| 文件 | 作用 |
+|---|---|
+| `templates/article.tex` | LaTeX 外壳：版式 + 章节顺序，可整体替换成目标期刊模板 |
+| `templates/results_template.json` | 空白数据契约：meta / numbers / text / findings / tables / figures |
+| `templates/refs.bib` | 空 BibTeX 壳 |
+| `bib.py` | BibTeX 解析 + 按首次出现编号（md/docx/tex 三端统一带参考文献） |
+| `validate.py` | 六类校验 |
+
+中文稿同样走这个引擎：`meta` 里配 `abstract_title` / `figure_label` / `table_label` / `section_titles` / `disclosure_title` / `references_title`，正文放 `sections_zh/`。
+
+### 现状
+
+- 空白模板已跑通（`templates/out/`）
+- 示例已跑通（`example/`）
+- 实战：英克司兰 FAERS 中英文稿各一篇（`E:\learning-track\FAERS\paper\out`、`out_zh`），均 0 error / 0 warning
+
+---
+
+## 使用规则（给 AI）
+
+1. 用户说“写文章/论文/出稿”：
+   - 有结构化数据/结果 → **模板②**（`writing_engine`），数字进 `numbers` 白名单
+   - 只有主题/要点/要润色 → **模板①**（`英文论文模板.md`）起草
+2. 不得虚构数值、文献、统计量；缺失写 `[TBD]`（中文写 `【待补】`）并列出待补清单。
+3. 默认语言跟随用户要求；用户没说就按中文提问习惯出中文，投稿英文刊再出英文。
+4. 术语保持领域规范（如 hub targets、enrichment analysis、molecular docking；中文用“报告比例失衡/首选语/系统器官分类”等规范译名）。
+
+---
+
+## 不在本目录
+
+- `网络药理学/paper_generator/`：另一套独立工具，输入网药专用 `summary.json`，直接出中英文 md/docx，不走本目录的引擎与校验。
+- 外部参考 [Technion-Kishony-lab/data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)（MIT，NEJM AI）：从原始表格数据出发做“探索→假设→统计→写作”的完整流水线，仅作方法论参考，未引入本仓库。

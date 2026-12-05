@@ -19,6 +19,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import bib
 import evidence
 import latex
 import llm
@@ -88,15 +89,18 @@ def build_parts(data: dict, backend: str, review: bool) -> tuple[dict[str, str],
     return parts, used_llm
 
 
-def compile_outputs(tex_path: Path, outdir: Path, mode: str) -> list[str]:
+def compile_outputs(tex_path: Path, outdir: Path, mode: str, md_path: Path | None = None) -> list[str]:
     logs = []
     pandoc = shutil.which("pandoc")
     if mode in ("docx", "both", "all"):
         if pandoc:
+            # Prefer Markdown: it carries explicit "Table 1." / "Figure 1." captions,
+            # which the LaTeX -> docx path loses.
+            source = md_path if (md_path and md_path.exists()) else tex_path
             docx = outdir / "manuscript.docx"
             try:
                 subprocess.run(
-                    [pandoc, str(tex_path), "-o", str(docx)],
+                    [pandoc, str(source), "-o", str(docx)],
                     check=True,
                     capture_output=True,
                     text=True,
@@ -137,7 +141,7 @@ def main(argv: list[str] | None = None) -> int:
         default="docx",
         help="md = editable markdown, docx = Word, pdf = needs a LaTeX engine, all = md+docx+pdf",
     )
-    ap.add_argument("--author", default="Anonymous")
+    ap.add_argument("--author", default=None)
     ap.add_argument("--disclosure", default="", help="Disclosure text (required for LLM mode)")
     ap.add_argument("--allow-tbd", action="store_true", help="Downgrade remaining [TBD] to warnings (draft mode)")
     args = ap.parse_args(argv)
@@ -151,10 +155,19 @@ def main(argv: list[str] | None = None) -> int:
     bib_path = Path(args.bib) if args.bib else Path(__file__).parent / "templates" / "refs.bib"
     bib_text = bib_path.read_text(encoding="utf-8") if bib_path.exists() else ""
 
+    parts_raw = dict(parts)
+    entries = bib.parse(bib_text)
+    parts, references = bib.number(parts, entries)
+
     meta = dict(data.get("meta", {}))
-    meta.setdefault("author", args.author)
+    if args.author:
+        meta["author"] = args.author
+    meta.setdefault("author", "Anonymous")
 
     figures = []
+    for f in data.get("figures", []) if isinstance(data.get("figures"), list) else []:
+        if f.get("path"):
+            figures.append({"path": Path(f["path"]), "caption": f.get("caption", Path(f["path"]).stem)})
     if args.figdir:
         for p in sorted(Path(args.figdir).glob("*")):
             if p.suffix.lower() in {".png", ".jpg", ".jpeg", ".pdf"}:
@@ -162,7 +175,13 @@ def main(argv: list[str] | None = None) -> int:
 
     tables = []
     for t in data.get("tables", []) if isinstance(data.get("tables"), list) else []:
-        tables.append({"path": t.get("path", ""), "caption": t.get("caption", "")})
+        tables.append(
+            {
+                "path": t.get("path", ""),
+                "caption": t.get("caption", ""),
+                "max_rows": t.get("max_rows", 20),
+            }
+        )
 
     disclosure = args.disclosure
     if used_llm and not disclosure:
@@ -173,21 +192,37 @@ def main(argv: list[str] | None = None) -> int:
             "authors remain responsible for the content."
         )
 
-    tex = latex.build(meta, parts, tables=tables, figures=figures, disclosure=disclosure)
+    tex = latex.build(
+        meta, parts, tables=tables, figures=figures, disclosure=disclosure, references=references
+    )
     tex_path = outdir / "manuscript.tex"
     tex_path.write_text(tex, encoding="utf-8")
 
-    if args.compile in ("md", "all"):
-        md_text = md.build(meta, parts, tables=tables, figures=figures, disclosure=disclosure)
-        (outdir / "manuscript.md").write_text(md_text, encoding="utf-8")
-        print(f"[OK] {outdir / 'manuscript.md'}")
+    md_path = outdir / "manuscript.md"
+    if args.compile in ("md", "docx", "both", "all"):
+        md_text = md.build(
+            meta, parts, tables=tables, figures=figures, disclosure=disclosure, references=references
+        )
+        md_path.write_text(md_text, encoding="utf-8")
+        print(f"[OK] {md_path}")
 
-    rep = validate.validate(tex, data, bib_text, outdir, used_llm, allow_tbd=args.allow_tbd)
+    tex_check = latex.build(
+        meta, parts, tables=tables, figures=figures, disclosure=disclosure, references=None
+    )
+    rep = validate.validate(
+        tex_check,
+        data,
+        bib_text,
+        outdir,
+        used_llm,
+        allow_tbd=args.allow_tbd,
+        cite_text="\n".join(parts_raw.values()),
+    )
     (outdir / "validation_report.md").write_text(validate.as_markdown(rep), encoding="utf-8")
 
     print(f"[OK] {tex_path}")
     print(f"[{'PASS' if rep.ok else 'FAIL'}] validation: {len(rep.errors)} errors, {len(rep.warnings)} warnings")
-    for line in compile_outputs(tex_path, outdir, args.compile):
+    for line in compile_outputs(tex_path, outdir, args.compile, md_path=md_path):
         print(line)
     return 0 if rep.ok else 1
 

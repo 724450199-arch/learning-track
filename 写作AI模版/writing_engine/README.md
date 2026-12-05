@@ -23,8 +23,10 @@ writing_engine/
   sections.py      # 确定性章节草稿（无 LLM 也能跑）
   llm.py           # OpenAI 兼容接口（stdlib，无依赖）
   latex.py         # LaTeX 组装、表格、图、转义
+  md.py            # Markdown 组装（docx 由它生成，保留 Table 1./Figure 1. 编号）
+  bib.py           # BibTeX 解析 + 按首次出现编号（md/docx/tex 三端统一）
   validate.py      # 数字/引用/图/占位符/过度断言/披露 校验
-  templates/       # article.tex + refs.bib
+  templates/       # article.tex + results_template.json + refs.bib
   example/         # 演示数据与产物（DEMO，非真实结果）
 ```
 
@@ -63,7 +65,6 @@ python engine.py --results templates/results_template.json --outdir templates/ou
 `--allow-tbd` 表示"这是草稿"，把 `[TBD]` 从 error 降为 warning，方便先看结构。
 
 ## results.json 约定
-
 ```json
 {
   "meta": {"title": "...", "drug": "...", "disease": "...", "date": "..."},
@@ -79,6 +80,39 @@ python engine.py --results templates/results_template.json --outdir templates/ou
 - 引用键必须在 `refs.bib`；
 - 图片必须存在；
 - 缺事实写 `[TBD]`，**不允许编造**。
+
+## 中文稿与实战配置
+
+中文稿走同一引擎，不改代码，只改 `results.json`：
+
+```json
+{
+  "meta": {
+    "title": "中文标题",
+    "author": "作者署名",
+    "abstract_title": "摘要",
+    "figure_label": "图",
+    "table_label": "表",
+    "disclosure_title": "利益冲突与致谢",
+    "references_title": "参考文献",
+    "section_titles": {
+      "introduction": "引言",
+      "related_work": "研究背景",
+      "methods": "资料与方法",
+      "results": "结果",
+      "discussion": "讨论",
+      "conclusion": "结论"
+    }
+  },
+  "sections_dir": "path/to/sections_zh"
+}
+```
+
+- `sections_dir`：正文放外部 `.tex`，按 `abstract/introduction/related_work/methods/results/discussion/conclusion` 命名，直接编辑，不经过确定性草稿
+- `--author`：命令行覆盖 `meta.author`
+- `--disclosure`：覆盖默认披露文本（中文稿用中文）
+
+实战：`E:\learning-track\FAERS\paper\results_faers.json`（英）与 `results_faers_zh.json`（中），两版数字完全一致，均 0 error / 0 warning。
 
 ## 校验规则（validate.py）
 

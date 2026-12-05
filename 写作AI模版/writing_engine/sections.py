@@ -7,6 +7,7 @@ LLM is asked to improve without changing facts. All values come from results.jso
 """
 from __future__ import annotations
 
+from pathlib import Path
 from typing import Any
 
 TBD = "[TBD]"
@@ -35,6 +36,15 @@ def val(nums: dict, key: str, default: str = TBD) -> str:
 
 
 def draft(name: str, data: dict) -> str:
+    custom = data.get("sections", {})
+    if isinstance(custom, dict) and custom.get(name):
+        return str(custom[name])
+    sdir = data.get("sections_dir")
+    if sdir:
+        p = Path(sdir) / f"{name}.tex"
+        if p.exists():
+            return p.read_text(encoding="utf-8").strip()
+
     m = data.get("meta", {})
     n = data.get("numbers", {}) if isinstance(data.get("numbers"), dict) else {}
     findings = data.get("findings", []) if isinstance(data.get("findings"), list) else []

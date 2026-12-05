@@ -55,9 +55,15 @@ def _strip_tex(text: str) -> str:
 
 def check_numbers(text: str, data: dict, rep: Report) -> None:
     allowed = number_set(data)
-    body = _strip_tex(text)
+    body = re.split(r"\\section\*?\{References\}", text)[0]
+    body = _strip_tex(body)
     body = CITE_RE.sub(" ", body)
     body = FIG_RE.sub(" ", body)
+    body = body.replace("--", " ").replace("\u2013", " ").replace("\u2014", " ")
+    # scientific notation (e.g. q = 4.06e-48) would otherwise leak its exponent
+    body = re.sub(r"\d+(?:\.\d+)?\s*[eE]\s*[-+]?\d+", " NUM ", body)
+    # Chinese-style dates (2021 年 12 月 5 日) are not results
+    body = re.sub(r"\d{4}\s*年(?:\s*\d{1,2}\s*月)?(?:\s*\d{1,2}\s*日)?", " DATE ", body)
     for m in NUM_RE.finditer(body):
         token = m.group(0)
         if YEAR_RE.match(token):
@@ -116,10 +122,11 @@ def validate(
     base_dir: Path,
     llm_used: bool,
     allow_tbd: bool = False,
+    cite_text: str | None = None,
 ) -> Report:
     rep = Report()
     check_numbers(tex_text, data, rep)
-    check_citations(tex_text, bib_text, rep)
+    check_citations(cite_text if cite_text is not None else tex_text, bib_text, rep)
     check_figures(tex_text, base_dir, rep)
     check_placeholders(tex_text, rep, allow=allow_tbd)
     check_overclaim(tex_text, rep)
