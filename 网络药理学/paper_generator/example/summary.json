@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title_zh": "黄葵胶囊治疗糖尿病肾病的网络药理学机制研究（示例骨架）",
+    "title_en": "Network Pharmacology-Based Mechanistic Study of Huangkui Capsule in Diabetic Nephropathy (Template Example)",
+    "drug": "黄葵胶囊（黄蜀葵花醇提物）",
+    "drug_mode": "TCM_formula_single_herb",
+    "disease": "糖尿病肾病",
+    "disease_scope": "主分析 DN；CKD/CGN 作补充（方案默认）",
+    "date": "2026-12-05",
+    "author_note": "示例占位：所有数值/靶点/通路均为 TBD，不是真实分析结果"
+  },
+  "sources": {
+    "TCMSP": {"url": "https://old.tcmspe.com/tcmsp.php", "version": "old site", "query_date": "TBD"},
+    "SwissADME": {"url": "http://www.swissadme.ch/", "version": "TBD", "query_date": "TBD"},
+    "SwissTargetPrediction": {"url": "http://www.swisstargetprediction.ch/", "version": "TBD", "query_date": "TBD"},
+    "GeneCards": {"url": "https://www.genecards.org/", "version": "TBD", "query_date": "TBD"},
+    "OMIM": {"url": "https://omim.org/", "version": "TBD", "query_date": "TBD"},
+    "DisGeNET": {"url": "https://www.disgenet.org/", "version": "TBD", "query_date": "TBD"},
+    "STRING": {"url": "https://string-db.org/", "version": "v12.0", "query_date": "TBD"},
+    "Metascape_or_clusterProfiler": {"url": "TBD", "version": "TBD", "query_date": "TBD"},
+    "PDB_or_AlphaFold": {"url": "TBD", "version": "TBD", "query_date": "TBD"},
+    "GEO": {"url": "https://www.ncbi.nlm.nih.gov/geo/", "version": "TBD", "query_date": "TBD", "datasets": ["GSE96804 (planned)", "GSE131882 (planned)"]}
+  },
+  "stage0_1_compounds": {
+    "note": "口服中成药：输出 A 全成分 + B 高置信暴露成分；苷与苷元平行分析",
+    "total": "TBD",
+    "set_A_all": ["Hyperoside", "Isoquercitrin", "Rutin", "Quercetin", "Myricetin", "Hibifolin", "TBD"],
+    "set_B_exposed": ["Quercetin (aglycone)", "Myricetin (aglycone)", "TBD"],
+    "table_csv": "example/compounds.csv"
+  },
+  "stage2_drug_targets": {
+    "total": "TBD",
+    "method": "SwissTargetPrediction (SMILES input, Probability>0; sensitivity at >=0.1)",
+    "top_targets": ["TBD"]
+  },
+  "stage3_disease_targets": {
+    "total": "TBD",
+    "keywords": ["diabetic nephropathy", "chronic kidney disease", "proteinuria"],
+    "top_targets": ["TBD"]
+  },
+  "stage4_intersection": {
+    "count": "TBD",
+    "genes": ["TBD"],
+    "table_csv": "example/targets_intersection.csv"
+  },
+  "stage5_ppi": {
+    "nodes": "TBD",
+    "edges": "TBD",
+    "confidence": "0.4 (default, sensitivity 0.7)",
+    "hub_top10": [
+      {"gene": "TBD", "degree": "TBD", "betweenness": "TBD", "closeness": "TBD"}
+    ]
+  },
+  "stage6_enrichment": {
+    "go_bp_top": ["TBD"],
+    "go_cc_top": ["TBD"],
+    "go_mf_top": ["TBD"],
+    "kegg_top": [{"pathway": "TBD", "p_adjust": "TBD", "genes": "TBD"}],
+    "table_csv": "example/enrichment.csv"
+  },
+  "stage7_docking": {
+    "software": "AutoDock Vina 1.2.x",
+    "params": {"exhaustiveness": "16-32", "num_modes": "9-20", "seed": "fixed"},
+    "note": "Flavonoid glycosides reported separately; binding score is not IC50.",
+    "top_results": [
+      {"target": "TBD", "pdb": "TBD", "ligand": "TBD", "affinity_kcal_mol": "TBD", "key_residues": "TBD"}
+    ],
+    "table_csv": "example/docking.csv"
+  },
+  "stage8_md": {
+    "enabled": true,
+    "systems": ["TBD (3-5 complexes, aglycones prioritized)"],
+    "forcefield": "AMBER99SB-ILDN + GAFF2 (AM1-BCC/RESP) + TIP3P",
+    "duration_ns": 100,
+    "replicates": 3,
+    "metrics": ["RMSD", "RMSF", "Rg", "H-bond occupancy", "MM-PBSA (last 20 ns)"],
+    "result_summary": "TBD"
+  },
+  "stage9_multiomics": {
+    "enabled": true,
+    "transcriptome": {"dataset": "GSE96804 (DN glomeruli)", "deg_threshold": "|log2FC|>1 & adj.P<0.05", "deg_count": "TBD"},
+    "single_cell": {"dataset": "GSE131882 / KPMP", "finding": "TBD"},
+    "wgcna": {"result": "TBD"},
+    "ml": {"methods": ["LASSO", "SVM-RFE", "Random Forest"], "core_genes": ["TBD"]},
+    "immune": {"method": "CIBERSORT/ssGSEA", "finding": "TBD"}
+  },
+  "conclusions": {
+    "key_findings_zh": ["TBD：请在真实分析完成后填写，不得使用占位值发表。"],
+    "key_findings_en": ["TBD: fill after real analysis; do not publish placeholders."]
+  },
+  "limitations": [
+    "数据库覆盖与假阳性（TCMSP/SwissTargetPrediction）",
+    "体外成分表不等于体内暴露（口服苷类需苷/苷元平行）",
+    "对接/MD 为计算预测，不等同抑制活性；黄酮苷打分可靠性需单独讨论",
+    "公共组学样本量与批次效应",
+    "所有结论需湿实验验证"
+  ]
+}
