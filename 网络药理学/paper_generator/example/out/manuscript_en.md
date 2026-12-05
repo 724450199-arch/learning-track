@@ -1,15 +1,15 @@
 # Network Pharmacology-Based Mechanistic Study of Huangkui Capsule in Diabetic Nephropathy (Template Example)
 
-> Date: 2026-12-05 | Drug: 黄葵胶囊（黄蜀葵花醇提物） | Disease: 糖尿病肾病  
-> Mode: TCM_formula_single_herb | Scope: 主分析 DN；CKD/CGN 作补充（方案默认）  
+> Date: 2026-12-05 | Drug: 黄葵胶囊（黄蜀葵花醇提物） | Disease: 糖尿病肾病
+> Mode: TCM_formula_single_herb | Scope: 主分析 DN；CKD/CGN 作补充（方案默认）
 > Note: 示例占位：所有数值/靶点/通路均为 TBD，不是真实分析结果
 
 ---
 
 ## Abstract
-**Objective:** To investigate the potential mechanism of 黄葵胶囊（黄蜀葵花醇提物） against 糖尿病肾病 using network pharmacology with molecular dynamics and multi-omics integration.  
-**Methods:** We performed compound screening, target prediction, disease target collection, intersection/PPI, enrichment, molecular docking , molecular dynamics simulation, and multi-omics integration.  
-**Results:** Active compounds: [TBD]; drug targets: [TBD]; disease targets: [TBD]; intersection targets: [TBD]; PPI nodes/edges: [TBD]/[TBD].  
+**Objective:** To investigate the potential mechanism of 黄葵胶囊（黄蜀葵花醇提物） against 糖尿病肾病 using network pharmacology with molecular dynamics and multi-omics integration.
+**Methods:** We performed compound screening, target prediction, disease target collection, intersection/PPI, enrichment, molecular docking , molecular dynamics simulation, and multi-omics integration.
+**Results:** Active compounds: [TBD]; drug targets: [TBD]; disease targets: [TBD]; intersection targets: [TBD]; PPI nodes/edges: [TBD]/[TBD].
 **Conclusion:** TBD: fill after real analysis; do not publish placeholders.
 
 **Keywords:** 黄葵胶囊（黄蜀葵花醇提物）; 糖尿病肾病; network pharmacology; molecular docking ; molecular dynamics; multi-omics
@@ -17,8 +17,8 @@
 ---
 
 ## 1. Introduction
-Clinical burden of 糖尿病肾病: [TBD].  
-Pharmacological background of 黄葵胶囊（黄蜀葵花醇提物）: [TBD].  
+Clinical burden of 糖尿病肾病: [TBD].
+Pharmacological background of 黄葵胶囊（黄蜀葵花醇提物）: [TBD].
 Objective: to predict active compounds, core targets and pathways, and provide computational evidence for subsequent experimental validation.
 
 ## 2. Materials and Methods
@@ -94,38 +94,41 @@ Objective: to predict active compounds, core targets and pathways, and provide c
 
 ## 3. Results
 ### 3.1 Compounds and targets
-(Insert compound/target tables; data file: example/compounds.csv)
+> [TBD]（未找到 CSV：example/compounds.csv）
 
 ### 3.2 Intersection and PPI
-(Insert Venn and PPI figures; intersection table: example/targets_intersection.csv)
+> [TBD]（未找到 CSV：example/targets_intersection.csv）
 
 ### 3.3 Enrichment
-(Insert GO/KEGG plots; enrichment table: example/enrichment.csv)
+> [TBD]（未找到 CSV：example/enrichment.csv）
 
 ### 3.4 Molecular docking
-(Insert affinity heatmap and 2D/3D interaction diagrams; docking table: example/docking.csv)
+> [TBD]（未找到 CSV：example/docking.csv）
 
 ### 3.5 Molecular dynamics
-(Insert RMSD/RMSF/Rg/H-bond/MM-PBSA plots)  
+(Insert RMSD/RMSF/Rg/H-bond/MM-PBSA plots)
 Summary: [TBD]
 
 ### 3.6 Multi-omics integration
 (Insert volcano, WGCNA module-trait heatmap, ROC, immune infiltration, single-cell UMAP/violin plots)
 
-## 4. Discussion
+## 4. Figures
+> [TBD]（未提供图片目录或目录为空）
+
+## 5. Discussion
 - Key findings: TBD: fill after real analysis; do not publish placeholders.
 - Mechanistic interpretation (with literature): [TBD]
 - Consistency/difference with reported pharmacology: [TBD]
 - Translational implication: [TBD]
 
-## 5. Limitations
+## 6. Limitations
 - 数据库覆盖与假阳性（TCMSP/SwissTargetPrediction）
 - 体外成分表不等于体内暴露（口服苷类需苷/苷元平行）
 - 对接/MD 为计算预测，不等同抑制活性；黄酮苷打分可靠性需单独讨论
 - 公共组学样本量与批次效应
 - 所有结论需湿实验验证
 
-## 6. Conclusion
+## 7. Conclusion
 TBD: fill after real analysis; do not publish placeholders.
 
 ## Data and code availability

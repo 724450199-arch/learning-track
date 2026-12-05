@@ -22,22 +22,29 @@ paper_generator/
 
 ## 用法
 ```powershell
-# 生成中文 + 英文
+# 生成中文 + 英文（最小）
 python .\generate_paper.py --data .\example\summary.json --lang both --outdir .\example\out
 
-# 只生成中文
-python .\generate_paper.py --data .\example\summary.json --lang zh --outdir .\example\out
+# 绑定 CSV 表目录 + 图片目录 + 自动导出 docx
+python .\generate_paper.py --data .\example\summary.json --lang both --outdir .\example\out `
+  --datadir .\data --figdir .\figures --export docx
 
-# 只生成英文
-python .\generate_paper.py --data .\example\summary.json --lang en --outdir .\example\out
+# 导出 docx + pdf（pdf 需要本机有 LaTeX/pdf 引擎）
+python .\generate_paper.py --data .\example\summary.json --lang both --outdir .\example\out --export both
 ```
+
+参数：
+- `--data`：summary.json（必填）
+- `--lang`：`zh|en|both`（默认 both）
+- `--outdir`：输出目录
+- `--datadir`：CSV 表目录（默认取 summary.json 所在目录）；会把 summary 里 `table_csv` 指向的表自动嵌入为 Markdown 表
+- `--figdir`：图片目录（png/jpg/svg/webp）；按文件名数字排序自动编号插入“图1/2/3…”
+- `--export`：`none|docx|pdf|both`，调用 `pandoc`（找不到则跳过并提示）
+- `--max-rows`：每张 CSV 最多嵌入行数（默认 30）
 
 输出：
 - `manuscript_zh.md` / `manuscript_en.md`
-- 若本机有 `pandoc`，可自行转 docx/pdf：
-  ```powershell
-  pandoc manuscript_zh.md -o manuscript_zh.docx
-  ```
+- （可选）`manuscript_zh.docx` / `manuscript_en.docx` / `.pdf`
 
 ## 数据约定（summary.json）
 见 `example/summary.json`。核心字段：
