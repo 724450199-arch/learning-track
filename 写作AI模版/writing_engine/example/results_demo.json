@@ -1,0 +1,30 @@
+{
+  "demo": true,
+  "meta": {
+    "title": "Network Pharmacology of Huangkui Capsule in Diabetic Nephropathy (DEMO)",
+    "drug": "Huangkui Capsule",
+    "disease": "diabetic nephropathy",
+    "date": "2026-12-05",
+    "note": "DEMO DATA for pipeline testing only. Replace with real analysis outputs."
+  },
+  "numbers": {
+    "compounds_total": 9,
+    "drug_targets": 312,
+    "disease_targets": 1842,
+    "intersection": 87,
+    "ppi_nodes": 84,
+    "ppi_edges": 611,
+    "kegg_significant": 121
+  },
+  "text": {
+    "context": "Diabetic nephropathy affects roughly one third of patients with diabetes and remains the leading cause of end-stage kidney disease worldwide",
+    "gap": "the contribution of individual flavonoid components and their target spectrum has not been resolved",
+    "prior_work": "total flavonoids of Abelmoschus manihot reduce proteinuria in randomised trials, but the underlying network has not been mapped systematically",
+    "mechanism_note": "including podocyte protection and inhibition of TGF-beta/Smad signalling"
+  },
+  "findings": [
+    "Enrichment was dominated by the PI3K-AKT, TNF, and AGE-RAGE signalling pathways."
+  ],
+  "tables": [],
+  "figures": []
+}
