@@ -48,9 +48,19 @@ python engine.py --results <results.json> --figdir figures --bib refs.bib --outd
 
 产物：
 - `manuscript.tex`
+- `manuscript.md`（`--compile md` 或 `all`，可直接编辑）
 - `manuscript.docx`（有 pandoc 时）
 - `manuscript.pdf`（有 xelatex/pdflatex 时）
 - `validation_report.md`
+
+## 空白模版（从这里开始）
+
+```powershell
+# templates/results_template.json 是空白可填的数据模版
+python engine.py --results templates/results_template.json --outdir templates/out --compile all --allow-tbd
+```
+
+`--allow-tbd` 表示"这是草稿"，把 `[TBD]` 从 error 降为 warning，方便先看结构。
 
 ## results.json 约定
 

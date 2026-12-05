@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{natbib}
+\bibliographystyle{plainnat}
+
+\title{[TBD] Manuscript title}
+\author{[TBD: author list]}
+\date{2026-12-05}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{Objective.} To investigate the mechanism of [TBD: drug or formula name] against [TBD: disease name] using network pharmacology and computational validation. \textbf{Methods.} Active compounds ([TBD]), drug targets ([TBD]), disease targets ([TBD]), and their intersection ([TBD]) were analysed; a protein--protein interaction network ([TBD] nodes, [TBD] edges) and enrichment analysis were constructed. \textbf{Results.} [TBD: one-sentence key finding, must come from real results] \textbf{Conclusion.} The predicted targets and pathways provide hypotheses for experimental validation; computational findings alone do not establish efficacy.
+\end{abstract}
+
+\section{Introduction}
+[TBD: disease name] remains a major clinical burden with substantial unmet need [TBD: disease burden / background]. [TBD: drug or formula name] has been used clinically, but its multi-target mechanism is incompletely characterised [TBD: research gap]. In this study, we integrated compound--target prediction, disease target collection, network analysis, and pathway enrichment to generate testable hypotheses. The work is exploratory and all predictions require experimental validation.
+
+\section{Related Work}
+Previous network pharmacology studies of [TBD: drug or formula name] or related preparations have reported anti-inflammatory and anti-fibrotic effects [TBD: what previous studies reported]. However, database coverage, compound identification, and target prediction thresholds differ across studies, limiting direct comparison. We therefore report all thresholds and query dates explicitly.
+
+\section{Materials and Methods}
+\subsection{Compound collection and screening} Compounds were collected from public databases and the literature; only compounds with a PubChem CID and canonical SMILES were retained. Oral exposure was assessed with SwissADME, and glycosides were analysed in parallel with their aglycones. \subsection{Target prediction and disease targets} Drug targets were predicted with SwissTargetPrediction using SMILES input; disease targets were collected from GeneCards, OMIM, DisGeNET, and Open Targets. \subsection{Network and enrichment} Intersection targets were mapped to STRING (Homo sapiens, confidence $>0.4$) and analysed in Cytoscape. GO and KEGG enrichment used clusterProfiler with Benjamini--Hochberg correction ($q<0.05$). \subsection{Docking and dynamics} Molecular docking used AutoDock Vina with a grid box defined by the co-crystallised ligand; molecular dynamics used GROMACS with the AMBER99SB-ILDN force field and TIP3P water. \subsection{Statistics} Enrichment $q$ values were computed with Benjamini--Hochberg correction; a two-sided threshold of $0.05$ was used.
+
+\section{Results}
+A total of [TBD] compounds, [TBD] drug targets, and [TBD] disease targets were obtained, yielding [TBD] intersection targets. The PPI network contained [TBD] nodes and [TBD] edges. Enrichment identified [TBD] significant KEGG pathways ($q<0.05$). [TBD: one-sentence key finding, must come from real results]
+
+
+
+\section{Discussion}
+The predicted hub targets and pathways are consistent with the reported anti-inflammatory and anti-fibrotic activity of [TBD: drug or formula name] [TBD: known mechanism, e.g. anti-inflammatory / anti-fibrotic]. However, target prediction is based on ligand similarity and does not prove binding or efficacy. Oral exposure, first-pass metabolism, and glycoside hydrolysis may further limit the translational relevance of in silico predictions.
+
+\section{Conclusion}
+This study provides a reproducible, data-traceable map of the predicted targets and pathways of [TBD: drug or formula name] in [TBD: disease name]. The findings are hypothesis-generating and require experimental validation.
+
+
+
+\bibliography{refs}
+
+\end{document}

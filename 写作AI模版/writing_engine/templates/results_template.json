@@ -1,0 +1,41 @@
+{
+  "_instructions": [
+    "把本文件复制为 results.json 后逐项填写；不要删除键名。",
+    "numbers 里的值必须是真实分析结果；没有就保留 [TBD]，不要编造。",
+    "text 用于引言/讨论的背景句；没有就保留 [TBD]。",
+    "tables 指向 CSV（相对路径或绝对路径），引擎会自动转成 LaTeX 表格。",
+    "填完运行：python engine.py --results results.json --outdir out --compile docx"
+  ],
+  "meta": {
+    "title": "[TBD] Manuscript title",
+    "drug": "[TBD: drug or formula name]",
+    "disease": "[TBD: disease name]",
+    "date": "2026-12-05",
+    "author": "[TBD: author list]"
+  },
+  "numbers": {
+    "compounds_total": "[TBD]",
+    "drug_targets": "[TBD]",
+    "disease_targets": "[TBD]",
+    "intersection": "[TBD]",
+    "ppi_nodes": "[TBD]",
+    "ppi_edges": "[TBD]",
+    "kegg_significant": "[TBD]"
+  },
+  "text": {
+    "context": "[TBD: disease burden / background]",
+    "gap": "[TBD: research gap]",
+    "prior_work": "[TBD: what previous studies reported]",
+    "mechanism_note": "[TBD: known mechanism, e.g. anti-inflammatory / anti-fibrotic]"
+  },
+  "findings": [
+    "[TBD: one-sentence key finding, must come from real results]"
+  ],
+  "tables": [
+    {
+      "path": "data/table1.csv",
+      "caption": "[TBD] Table 1 caption"
+    }
+  ],
+  "figures": []
+}

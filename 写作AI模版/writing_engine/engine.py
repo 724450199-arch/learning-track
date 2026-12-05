@@ -22,6 +22,7 @@ from pathlib import Path
 import evidence
 import latex
 import llm
+import md
 import sections
 import validate
 
@@ -90,7 +91,7 @@ def build_parts(data: dict, backend: str, review: bool) -> tuple[dict[str, str],
 def compile_outputs(tex_path: Path, outdir: Path, mode: str) -> list[str]:
     logs = []
     pandoc = shutil.which("pandoc")
-    if mode in ("docx", "both"):
+    if mode in ("docx", "both", "all"):
         if pandoc:
             docx = outdir / "manuscript.docx"
             try:
@@ -105,7 +106,7 @@ def compile_outputs(tex_path: Path, outdir: Path, mode: str) -> list[str]:
                 logs.append(f"[WARN] docx failed: {(e.stderr or '')[:200]}")
         else:
             logs.append("[WARN] pandoc not found; skipped docx")
-    if mode in ("pdf", "both"):
+    if mode in ("pdf", "both", "all"):
         engine = shutil.which("xelatex") or shutil.which("pdflatex")
         if not engine:
             logs.append("[WARN] no LaTeX engine (xelatex/pdflatex); skipped pdf")
@@ -130,7 +131,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--bib", default=None, help="refs.bib (default: bundled empty)")
     ap.add_argument("--backend", choices=["template", "openai"], default="template")
     ap.add_argument("--review", action="store_true", help="one LLM review/rewrite pass")
-    ap.add_argument("--compile", choices=["none", "docx", "pdf", "both"], default="docx")
+    ap.add_argument(
+        "--compile",
+        choices=["none", "md", "docx", "pdf", "both", "all"],
+        default="docx",
+        help="md = editable markdown, docx = Word, pdf = needs a LaTeX engine, all = md+docx+pdf",
+    )
     ap.add_argument("--author", default="Anonymous")
     ap.add_argument("--disclosure", default="", help="Disclosure text (required for LLM mode)")
     ap.add_argument("--allow-tbd", action="store_true", help="Downgrade remaining [TBD] to warnings (draft mode)")
@@ -170,6 +176,11 @@ def main(argv: list[str] | None = None) -> int:
     tex = latex.build(meta, parts, tables=tables, figures=figures, disclosure=disclosure)
     tex_path = outdir / "manuscript.tex"
     tex_path.write_text(tex, encoding="utf-8")
+
+    if args.compile in ("md", "all"):
+        md_text = md.build(meta, parts, tables=tables, figures=figures, disclosure=disclosure)
+        (outdir / "manuscript.md").write_text(md_text, encoding="utf-8")
+        print(f"[OK] {outdir / 'manuscript.md'}")
 
     rep = validate.validate(tex, data, bib_text, outdir, used_llm, allow_tbd=args.allow_tbd)
     (outdir / "validation_report.md").write_text(validate.as_markdown(rep), encoding="utf-8")
