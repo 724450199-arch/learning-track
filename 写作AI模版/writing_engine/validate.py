@@ -58,6 +58,8 @@ def check_numbers(text: str, data: dict, rep: Report) -> None:
     body = re.split(r"\\section\*?\{References\}", text)[0]
     body = _strip_tex(body)
     body = CITE_RE.sub(" ", body)
+    # numeric citation markers produced by bib.number() are generated, not data
+    body = re.sub(r"\[\d+(?:\s*[,;\u2013-]\s*\d+)*\]", " ", body)
     body = FIG_RE.sub(" ", body)
     body = body.replace("--", " ").replace("\u2013", " ").replace("\u2014", " ")
     # scientific notation (e.g. q = 4.06e-48) would otherwise leak its exponent

@@ -1,0 +1,88 @@
+{
+  "_note": "人工/agent 撰写部分。分析数字仍由 summary.json 提供；本文件只补充正文、图表与文字性数字。",
+  "meta": {
+    "title": "英克司兰的生物学适配网络药理学分析：从 GalNAc-siRNA 实体到胆固醇代谢网络",
+    "author": "作者署名待定",
+    "drug": "英克司兰（inclisiran）",
+    "disease": "高胆固醇血症",
+    "keywords": ["英克司兰", "小干扰 RNA", "网络药理学", "分子对接", "胆固醇代谢", "PCSK9"]
+  },
+  "sections_dir": "E:/learning-track/网络药理学/英克司兰_核心分析/paper_inputs/sections_zh",
+  "numbers": {
+    "opentargets_top": 200,
+    "string_conf_drug": 0.7,
+    "string_conf_ppi": 0.4,
+    "enrichment_alpha": 0.05,
+    "kegg_cholesterol_p": "4.16e-21",
+    "kegg_cholesterol_hits": 12,
+    "kegg_cholesterol_query": 20,
+    "go_cholesterol_process_hits": 13,
+    "go_cholesterol_process_query": 23,
+    "go_cholesterol_process_p": "6.45e-20",
+    "hub_max_degree": 22,
+    "hub_degree_2": 20,
+    "hub_degree_3": 19,
+    "hub_degree_4": 18,
+    "hub_degree_5": 16,
+    "hub_closeness_min": 0.78,
+    "sirna_antisense_nt": 23,
+    "sirna_core_nt": 21,
+    "mrna_length": 3637,
+    "target_start": 3531,
+    "target_end": 3551,
+    "duplex_dg": -33.6,
+    "duplex_dg_abs": 33.6,
+    "duplex_tm": 62.3,
+    "gc_percent": 38.1,
+    "dock_box_angstrom": 22,
+    "dock_exhaustiveness": 16,
+    "dock_modes": 9,
+    "dock_seed": 42,
+    "dock_energy_abs": 5.832,
+    "dock_offset": 2.93,
+    "contact_cutoff_angstrom": 4,
+    "hbonds": 13
+  },
+  "tables": [
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/paper_inputs/table1_targets.csv",
+      "caption": "交集靶点的网络拓扑参数（按连接度排序，前 10 位）",
+      "max_rows": 11
+    },
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/paper_inputs/table2_enrichment.csv",
+      "caption": "GO 与 KEGG 富集分析前 10 位条目",
+      "max_rows": 11
+    }
+  ],
+  "figures": [
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/figures/fig1_venn.png",
+      "caption": "药物侧靶点与疾病靶点的交集"
+    },
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/figures/fig2_ppi.png",
+      "caption": "交集靶点的蛋白质-蛋白质相互作用网络"
+    },
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/figures/fig3_enrichment.png",
+      "caption": "GO 与 KEGG 富集分析结果"
+    },
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/figures/fig4_dtp.png",
+      "caption": "药物-靶点-通路网络"
+    },
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/figures/fig8_sirna_hybridization.png",
+      "caption": "反义链与 PCSK9 mRNA 靶位点的互补配对"
+    },
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/figures/fig5_dock_affinity.png",
+      "caption": "GalNAc 与 ASGPR 对接的构象结合能分布"
+    },
+    {
+      "path": "E:/learning-track/网络药理学/英克司兰_核心分析/figures/fig7_dock_pocket.png",
+      "caption": "GalNAc 在 ASGPR 碳水化合物识别域中的结合口袋"
+    }
+  ]
+}

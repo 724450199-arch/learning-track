@@ -1,0 +1,20 @@
+\subsection{药物实体确认}
+英克司兰（LEQVIO）由三部分组成：21 nt 正义链与 23 nt 反义链构成的 siRNA 双链、经 L96 连接子偶联于正义链 3$'$ 端的三价 GalNAc 配体，以及 2$'$-F、2$'$-OMe、少量 2$'$-脱氧与硫代磷酸骨架构成的化学修饰。与中药及小分子不同，其药物侧不存在可枚举的“成分群”，故本研究不进行口服生物利用度与类药性筛选。
+
+\subsection{靶点获取}
+药物侧靶点直接确认为 PCSK9，并补充 PCSK9 在 STRING 数据库中置信度 $>0.7$ 的一阶互作蛋白\cite{szklarczyk2023string}，合并去重后构成药物侧靶点集。疾病侧以高胆固醇血症、家族性高胆固醇血症、动脉粥样硬化与冠状动脉疾病为疾病端，Open Targets 每种疾病取前 200 位靶点\cite{ochoa2023opentargets}，并以 DisGeNET 基因集补充\cite{pinero2020disgenet}，合并去重后构成疾病靶点集。两侧取交集得到共同靶点。
+
+\subsection{网络构建与拓扑分析}
+交集靶点导入 STRING 构建 PPI 网络，物种限定为 Homo sapiens，最低置信度设为 0.4\cite{szklarczyk2023string}。以 Cytoscape 的 CytoNCA 插件计算连接度、介数中心性与接近中心性\cite{shannon2003cytoscape,tang2015cytonca}，按连接度排序识别枢纽靶点。
+
+\subsection{富集分析}
+以 g:Profiler 对交集靶点开展 GO（生物过程、细胞组分、分子功能）与 KEGG 通路富集\cite{raudvere2019gprofiler}，显著性阈值取 $P<0.05$，报告条目来源、命中基因数与输入基因数。
+
+\subsection{序列互补与杂交热力学}
+从 NCBI RefSeq 获取 PCSK9 mRNA 序列（NM\_174936.4，3637 nt）\cite{oleary2016refseq}。将英克司兰反义链的 21 nt 互补核心与 mRNA 全长做序列比对，定位靶位点；以最近邻模型计算双链自由能（ΔG）、熔解温度（Tm）与 GC 含量\cite{lorenz2011vienna}。
+
+\subsection{分子对接}
+选取 ASGPR 碳水化合物识别域晶体结构（PDB 5JPV，A 链）作为受体，GalNAc（配体代码 NGA）作为配体。对接盒以晶体中 GAL 位点为中心，尺寸 22 Å × 22 Å × 22 Å；采用 AutoDock Vina 1.2.5 执行对接\cite{eberhardt2021vina}，exhaustiveness 设为 16，输出 9 个构象，随机种子固定为 42。以最佳构象的结合能评价结合潜力，并统计 4 Å 内的接触残基与氢键数目，同时计算最佳构象与晶体 GAL 位点的空间偏差。
+
+\subsection{统计与软件}
+序列处理、网络拓扑与对接结果汇总使用 Python 完成，富集分析由 g:Profiler 在线服务返回。全部阈值、版本与随机种子在分析前设定并完整报告，以保证结果可复现。

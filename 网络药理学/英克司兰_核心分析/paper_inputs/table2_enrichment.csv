@@ -1,0 +1,11 @@
+﻿来源,条目,命中基因数,输入基因数,P 值
+KEGG,Cholesterol metabolism,12,20,4.16e-21
+GO:BP,cholesterol metabolic process,13,23,6.45e-20
+GO:BP,cholesterol homeostasis,12,23,7.14e-20
+GO:BP,sterol homeostasis,12,23,8.16e-20
+GO:BP,secondary alcohol metabolic process,13,23,1.75e-19
+GO:BP,sterol metabolic process,13,23,1.91e-19
+GO:BP,cholesterol transport,12,23,1.99e-19
+GO:BP,sterol transport,12,23,5.72e-19
+GO:BP,regulation of plasma lipoprotein particle levels,11,23,1.78e-18
+GO:BP,lipid homeostasis,12,23,1.03e-16

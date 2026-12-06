@@ -1,0 +1,22 @@
+\textbf{目的} 构建适用于核酸类药物的生物学适配网络药理学流程，并以英克司兰为例，从药物实体、靶点网络到结构层面系统验证其作用链条。
+
+\textbf{方法} 确认英克司兰的 GalNAc-siRNA 结构与已知靶点 PCSK9；以 Open Targets（每种疾病取前 200 位）联合 DisGeNET 获取疾病靶点；以 PCSK9 及其 STRING 一阶互作蛋白（置信度 $>0.7$）构成药物侧靶点并取交集。用 STRING 构建蛋白质-蛋白质相互作用（PPI）网络，以连接度、介数中心性、接近中心性筛选枢纽靶点；以 g:Profiler 完成 GO 与 KEGG 富集分析（$P<0.05$）。采用序列比对与双链热力学计算验证反义链与 PCSK9 mRNA 的互补性，并以 AutoDock Vina 对 GalNAc 与 ASGPR 碳水化合物识别域（CRD）进行分子对接。
+
+\textbf{结果} 获得疾病靶点 2045 个、药物侧靶点 29 个、交集靶点 23 个；PPI 网络含 23 个节点、145 条边，枢纽靶点为 PCSK9（连接度 22）、LDLR（20）与 APOE（20）。富集分析共获 270 条显著条目，KEGG 以胆固醇代谢最显著（$P = 4.16e-21$，命中 12/20）。反义链 21 nt 核心与 PCSK9 mRNA 3$'$ UTR 3531～3551 位完全互补（ΔG = -33.6 kcal/mol，Tm 62.3 ℃，GC 含量 38.1\%）；GalNAc 与 ASGPR CRD 的最佳结合能为 $-5.832$ kcal/mol，与晶体 GAL 位点相距 2.93 Å，形成 13 个氢键。
+
+\textbf{结论} 生物学适配流程可在核酸类药物上完整复现“实体—靶点—网络—结构”证据链，结果高度聚焦胆固醇代谢。全部结论来自公共数据库与计算模拟，尚需细胞与动物实验验证。
+
+\textbf{关键词} 英克司兰；小干扰 RNA；网络药理学；分子对接；胆固醇代谢；PCSK9
+
+\par\bigskip
+\noindent\textbf{Abstract}
+
+\textbf{OBJECTIVE} To establish a biologically adapted network pharmacology workflow for nucleic-acid therapeutics and to validate it with inclisiran, tracing the evidence chain from drug entity through target network to structure.
+
+\textbf{METHODS} The GalNAc-conjugated siRNA structure of inclisiran and its established target PCSK9 were confirmed. Disease targets were retrieved from Open Targets (top 200 per disease) and DisGeNET; drug-side targets comprised PCSK9 and its high-confidence first-order interactors in STRING (confidence $>0.7$); the two sets were intersected. A protein-protein interaction (PPI) network was built in STRING, and hubs were ranked by degree, betweenness and closeness. GO and KEGG enrichment were performed with g:Profiler ($P<0.05$). Sequence alignment and nearest-neighbour thermodynamics assessed complementarity between the antisense strand and PCSK9 mRNA. GalNAc was docked into the carbohydrate recognition domain (CRD) of ASGPR with AutoDock Vina.
+
+\textbf{RESULTS} A total of 2045 disease targets, 29 drug-side targets and 23 intersecting targets were obtained. The PPI network contained 23 nodes and 145 edges, with PCSK9 (degree 22), LDLR (20) and APOE (20) as hubs. Enrichment yielded 270 significant terms; KEGG cholesterol metabolism was the most significant ($P = 4.16e-21$, 12/20). The 21-nt core of the antisense strand was fully complementary to positions 3531-3551 in the 3'-UTR of PCSK9 mRNA ($\Delta G = -33.6$ kcal/mol; Tm 62.3 °C; GC content 38.1\%). GalNAc bound the ASGPR CRD with a best affinity of -5.832 kcal/mol, 2.93 Å from the crystallographic GAL site, forming 13 hydrogen bonds.
+
+\textbf{CONCLUSIONS} The biologically adapted workflow reproduces the full entity-target-network-structure chain for a nucleic-acid drug, with results converging on cholesterol metabolism. All findings derive from public databases and computational simulation and require experimental validation.
+
+\textbf{KEYWORDS} inclisiran; small interfering RNA; network pharmacology; molecular docking; cholesterol metabolism; PCSK9
