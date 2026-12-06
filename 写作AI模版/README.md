@@ -3,7 +3,7 @@
 > 用途：用户说“写英文/中文文章、论文、出稿”时调用本目录。
 > 更新：2026-12-06
 
-本目录有三个模板。
+本目录有三个模板，另有一份写作技能库。
 
 ---
 
@@ -84,12 +84,32 @@ python engine.py --results <results.json> --outdir <outdir> ^
 
 ---
 
+## 配套　`英文写技巧-AIPOCH-writing-skills/`
+
+**14 个生物医学写作 / 投稿技能**，来源 [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills)，2026-12-06 安装。
+
+| 分组 | 技能 |
+|---|---|
+| 正文写作（7） | `introduction-logic-builder`、`introduction-section-writer`、`methods-section-writer`、`results-section-structurer`、`results-section-writer`、`discussion-composer`、`title-and-abstract-optimizer` |
+| 质量核查（3） | `reporting-guideline-compliance-checker`、`reference-integrity-checker`、`medical-english-precision-editor` |
+| 投稿审稿（3） | `target-journal-matcher`、`peer-review`、`peer-review-response-drafter` |
+| 边界写作（1） | `study-limitations-drafter` |
+
+- 每技能 = `SKILL.md`（主指令）+ `references/`（细则）+ 可选 `scripts/`；共 104 个文件
+- 详细说明、使用顺序、脚本运行方式见该目录 `INDEX.md`
+- **注意**：本目录是归档副本，OpenCode 实际从 `C:\Users\yang\.config\opencode\skills\` 加载；改这里不生效，需同步回原目录
+
+**与模板②的分工**：技能管论证、措辞、证据边界（判断层），模板② 管数字溯源、图表、格式、导出（确定性层）。
+
+---
+
 ## 使用规则（给 AI）
 
 1. 用户说“写文章/论文/出稿”：
    - 有结构化数据/结果 → **模板②**（`writing_engine`），数字进 `numbers` 白名单
    - 只有主题/要点/要润色 → **模板①**（`英文论文模板.md`）起草
    - 投《中国药房》或做 FAERS+网药 → **模板③**（`中国药房论文模板.md`）定结构，必要时接模板②出稿
+   - 需要判断论证结构、改写某节、查报告合规或选刊 → 加载 `英文写技巧-AIPOCH-writing-skills` 中对应技能（清单见其 `INDEX.md`）
 2. 不得虚构数值、文献、统计量；缺失写 `[TBD]`（中文写 `【待补】`）并列出待补清单。
 3. 默认语言跟随用户要求；用户没说就按中文提问习惯出中文，投稿英文刊再出英文。
 4. 术语保持领域规范（如 hub targets、enrichment analysis、molecular docking；中文用“报告比例失衡/首选语/系统器官分类”等规范译名）。
