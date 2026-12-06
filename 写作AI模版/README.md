@@ -3,7 +3,7 @@
 > 用途：用户说“写英文/中文文章、论文、出稿”时调用本目录。
 > 更新：2026-12-06
 
-本目录有三个模板，另有一份写作技能库。
+本目录有三个模板，另有三套配套技能库。
 
 ---
 
@@ -116,6 +116,29 @@ python engine.py --results <results.json> --outdir <outdir> ^
 
 ---
 
+## 配套　`faers-signal-mining/`
+
+**本地自建的 FAERS 挖掘技能**，解决「换一个药就要改三处硬编码、再凭记忆重跑一遍」的问题。
+
+| 阶段 | 脚本 | 关键判断 |
+|---|---|---|
+| 0 名称探测 | `probe_drug.py` | **硬门**：别名是否齐全、是否混入他药、报告数 ≥ 100 |
+| 1 队列构建 | `make_cohort.py` | `--role` 无默认值，必须显式写 `PS` 或 `all` |
+| 2 信号检测 | `signal.py` | ROR + PRR + BCPNN 三法，BH-FDR 校正 |
+| 3 SOC 归类 | `soc.py` | MedDRA 主要 SOC，未匹配 PT 单列 |
+| 4 临床特征 | `clinical.py` | 人口学、严重结局、TTO、病例上下文 |
+| 5 敏感性分析 | 重跑 1–2 | 角色 / 活性对照 / 限定适应症 |
+| 6 产物校验 | `figures.py` + `export_results.py` + `run_pipeline.py` | 自检 11 项，全 PASS 才交接 |
+
+- **主库只读**：4 GB 的 `faers_all.duckdb` 从不写入，队列写在 `<workdir>/cohort.duckdb`，换药无需重建库
+- **原流程不动**：`E:\learning-track\FAERS\*.py` 保持原样，本目录是独立实现
+- **出口契约**：`results_faers.json`（meta / numbers / tables / figures），字段见 `references/output-contract.md`
+- **回归**：英克司兰 `--role all` 与原 `output\` 逐 PT 对比，1215 行四格表差 0，信号集完全相同
+- 说「挖一下 XX 的 FAERS 信号 / ROR 信号 / 做个 FAERS 的稿」即触发；挖掘完接 `submission-ready-paper` 出稿
+- 实际加载路径 `C:\Users\yang\.config\opencode\skills\faers-signal-mining\`，本目录为归档副本
+
+---
+
 ## 使用规则（给 AI）
 
 1. 用户说“写文章/论文/出稿”：
@@ -123,6 +146,7 @@ python engine.py --results <results.json> --outdir <outdir> ^
    - 只有主题/要点/要润色 → **模板①**（`英文论文模板.md`）起草
    - 投《中国药房》或做 FAERS+网药 → **模板③**（`中国药房论文模板.md`）定结构，必要时接模板②出稿
    - 需要判断论证结构、改写某节、查报告合规或选刊 → 加载 `英文写技巧-AIPOCH-writing-skills` 中对应技能（清单见其 `INDEX.md`）
+   - 要挖 FAERS 信号 → 加载 `faers-signal-mining`，产出 `results_faers.json` 后再走模板②或 `submission-ready-paper`
 2. 不得虚构数值、文献、统计量；缺失写 `[TBD]`（中文写 `【待补】`）并列出待补清单。
 3. 默认语言跟随用户要求；用户没说就按中文提问习惯出中文，投稿英文刊再出英文。
 4. 术语保持领域规范（如 hub targets、enrichment analysis、molecular docking；中文用“报告比例失衡/首选语/系统器官分类”等规范译名）。
