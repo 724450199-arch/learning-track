@@ -5,11 +5,11 @@
 
 ## Abstract
 
-**Objective.** To investigate the mechanism of [TBD: drug or formula name] against [TBD: disease name] using network pharmacology and computational validation. **Methods.** Active compounds ([TBD]), drug targets ([TBD]), disease targets ([TBD]), and their intersection ([TBD]) were analysed; a protein--protein interaction network ([TBD] nodes, [TBD] edges) and enrichment analysis were constructed. **Results.** [TBD: one-sentence key finding, must come from real results] **Conclusion.** The predicted targets and pathways provide hypotheses for experimental validation; computational findings alone do not establish efficacy.
+**Background.** [TBD: drug or formula name] is established in the management of [TBD: disease name], but its real-world safety profile and mechanistic basis remain incompletely characterised [TBD: disease burden / background]. **Objective.** To characterise the reporting and target–pathway profile of [TBD: drug or formula name] in [TBD: disease name] and to generate testable mechanistic hypotheses. **Methods.** Active compounds ([TBD]), drug targets ([TBD]), disease targets ([TBD]) and their intersection ([TBD]) were analysed. A protein–protein interaction network ([TBD] nodes, [TBD] edges) was constructed and subjected to functional enrichment analysis. **Results.** [TBD: one-sentence key finding, must come from real results] Enrichment identified [TBD] pathways at q<0.05, and the network comprised [TBD] nodes and [TBD] edges. **Conclusions.** The integrated analysis yields a testable set of targets and pathways for [TBD: drug or formula name] in [TBD: disease name]. Because all evidence is computational, these findings are hypothesis-generating and require experimental validation.
 
 ## 1. Introduction
 
-[TBD: disease name] remains a major clinical burden with substantial unmet need [TBD: disease burden / background]. [TBD: drug or formula name] has been used clinically, but its multi-target mechanism is incompletely characterised [TBD: research gap]. In this study, we integrated compound--target prediction, disease target collection, network analysis, and pathway enrichment to generate testable hypotheses. The work is exploratory and all predictions require experimental validation.
+[TBD: disease name] remains a major clinical burden with substantial unmet need [TBD: disease burden / background]. [TBD: drug or formula name] has been used clinically, but its multi-target mechanism is incompletely characterised [TBD: research gap]. In this study, we integrated compound–target prediction, disease target collection, network analysis, and pathway enrichment to generate testable hypotheses. The work is exploratory and all predictions require experimental validation.
 
 ## 2. Related Work
 
@@ -27,7 +27,7 @@ Drug targets were predicted with SwissTargetPrediction using SMILES input; disea
 
 ### Network and enrichment
 
-Intersection targets were mapped to STRING (Homo sapiens, confidence >0.4) and analysed in Cytoscape. GO and KEGG enrichment used clusterProfiler with Benjamini--Hochberg correction (q<0.05).
+Intersection targets were mapped to STRING (Homo sapiens, confidence >0.4) and analysed in Cytoscape. GO and KEGG enrichment used clusterProfiler with Benjamini–Hochberg correction (q<0.05).
 
 ### Docking and dynamics
 
@@ -35,7 +35,7 @@ Molecular docking used AutoDock Vina with a grid box defined by the co-crystalli
 
 ### Statistics
 
-Enrichment q values were computed with Benjamini--Hochberg correction; a two-sided threshold of 0.05 was used.
+Enrichment q values were computed with Benjamini–Hochberg correction; a two-sided threshold of 0.05 was used.
 
 ## 4. Results
 
